@@ -1,0 +1,12 @@
+{
+  "executable_sha256": "e57d049212e8a0b5833456549059a1e09b039df6d29d1e618f616adcb9f08953",
+  "framework_api_loaded": true,
+  "framework_version": "155.0.8059.40",
+  "independent_profile_requested": false,
+  "initialization": "probe_timed_out",
+  "key_material_exported": false,
+  "profile_isolation_verified": false,
+  "real_arc_profile_requested": false,
+  "test_keychain": true,
+  "timeout_seconds": 60
+}

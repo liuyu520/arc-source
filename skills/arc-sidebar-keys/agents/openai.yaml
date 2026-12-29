@@ -1,0 +1,4 @@
+interface:
+  display_name: "侧栏快捷键与键盘走行"
+  short_description: "排查 ⌘S 保存冲突与侧栏节流，维护方向键走行、预览和焦点环"
+  default_prompt: "使用 $arc-sidebar-keys 排查侧栏快捷键或方向键的行为，复用现有命令和对应的窗口回归场景。"

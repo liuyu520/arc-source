@@ -1,0 +1,426 @@
+{
+  "checks" : [
+    {
+      "name" : "Display name uses bundled metadata",
+      "passed" : true
+    },
+    {
+      "name" : "Version uses bundled metadata",
+      "passed" : true
+    },
+    {
+      "name" : "Bundle identifier is present",
+      "passed" : true
+    },
+    {
+      "name" : "Executable name is a filename",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: eye",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: xmark.circle.fill",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: plus",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: archivebox",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: arrow.right",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: chevron.left",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: briefcase",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: xmark",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: chevron.down",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: scribble.variable",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: return",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: star",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: scope",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: folder",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: chevron.right",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: globe",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: clock",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: info.circle",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: wrench.and.screwdriver",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: key",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: ellipsis.circle",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: speaker.slash.fill",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: network.slash",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: folder.badge.plus",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: arrow.up.right",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: pin",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: speaker.wave.2.fill",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: person.crop.circle",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: qrcode",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: arrow.clockwise",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: magnifyingglass",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: lock",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: slider.horizontal.3",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: sidebar.left",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: rectangle",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: square.stack",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: sparkle",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: rectangle.split.2x1",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: rectangle.split.1x2",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: tag.fill",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: trash",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: circle",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: chevron.up",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: camera",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: eyeglasses",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: note.text",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: character.book.closed",
+      "passed" : true
+    },
+    {
+      "name" : "Control symbol: tray",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias exists: code",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias resolves: code",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias exists: colorPallete",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias resolves: colorPallete",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias exists: fileTrayFull",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias resolves: fileTrayFull",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias exists: flash",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias resolves: flash",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias exists: grid",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias resolves: grid",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias exists: layers",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias resolves: layers",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias exists: planet",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias resolves: planet",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias exists: server",
+      "passed" : true
+    },
+    {
+      "name" : "Imported alias resolves: server",
+      "passed" : true
+    },
+    {
+      "name" : "Unknown imported symbol preserves valid fallback",
+      "passed" : true
+    },
+    {
+      "name" : "Unknown fallback resolves to globe",
+      "passed" : true
+    },
+    {
+      "name" : "Valid symbol is unchanged",
+      "passed" : true
+    },
+    {
+      "name" : "PNG dimensions: 16",
+      "passed" : true
+    },
+    {
+      "name" : "PNG alpha channel: 16",
+      "passed" : true
+    },
+    {
+      "name" : "PNG corner transparency: 16",
+      "passed" : true
+    },
+    {
+      "name" : "PNG artwork is visible: 16",
+      "passed" : true
+    },
+    {
+      "name" : "PNG dimensions: 32",
+      "passed" : true
+    },
+    {
+      "name" : "PNG alpha channel: 32",
+      "passed" : true
+    },
+    {
+      "name" : "PNG corner transparency: 32",
+      "passed" : true
+    },
+    {
+      "name" : "PNG artwork is visible: 32",
+      "passed" : true
+    },
+    {
+      "name" : "PNG dimensions: 1024",
+      "passed" : true
+    },
+    {
+      "name" : "PNG alpha channel: 1024",
+      "passed" : true
+    },
+    {
+      "name" : "PNG corner transparency: 1024",
+      "passed" : true
+    },
+    {
+      "name" : "PNG artwork is visible: 1024",
+      "passed" : true
+    },
+    {
+      "name" : "PNG background is a bright deep green: 160,512",
+      "passed" : true
+    },
+    {
+      "name" : "PNG background is a bright deep green: 512,512",
+      "passed" : true
+    },
+    {
+      "name" : "PNG background is a bright deep green: 864,512",
+      "passed" : true
+    },
+    {
+      "name" : "PNG letter is red: 397,512",
+      "passed" : true
+    },
+    {
+      "name" : "PNG letter is red: 625,512",
+      "passed" : true
+    },
+    {
+      "name" : "Invalid PNG size rejected: 0",
+      "passed" : true
+    },
+    {
+      "name" : "Invalid PNG size rejected: 4097",
+      "passed" : true
+    },
+    {
+      "name" : "Iconset member dimensions: icon_16x16.png",
+      "passed" : true
+    },
+    {
+      "name" : "Iconset member dimensions: icon_16x16@2x.png",
+      "passed" : true
+    },
+    {
+      "name" : "Iconset member dimensions: icon_32x32.png",
+      "passed" : true
+    },
+    {
+      "name" : "Iconset member dimensions: icon_32x32@2x.png",
+      "passed" : true
+    },
+    {
+      "name" : "Iconset member dimensions: icon_128x128.png",
+      "passed" : true
+    },
+    {
+      "name" : "Iconset member dimensions: icon_128x128@2x.png",
+      "passed" : true
+    },
+    {
+      "name" : "Iconset member dimensions: icon_256x256.png",
+      "passed" : true
+    },
+    {
+      "name" : "Iconset member dimensions: icon_256x256@2x.png",
+      "passed" : true
+    },
+    {
+      "name" : "Iconset member dimensions: icon_512x512.png",
+      "passed" : true
+    },
+    {
+      "name" : "Iconset member dimensions: icon_512x512@2x.png",
+      "passed" : true
+    },
+    {
+      "name" : "SVG is valid XML",
+      "passed" : true
+    },
+    {
+      "name" : "SVG letter is not white",
+      "passed" : true
+    },
+    {
+      "name" : "SVG letter stroke is red",
+      "passed" : true
+    },
+    {
+      "name" : "PDF has one page",
+      "passed" : true
+    },
+    {
+      "name" : "PDF has vector canvas size",
+      "passed" : true
+    }
+  ],
+  "failed" : 0,
+  "passed" : 105
+}

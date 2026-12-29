@@ -1,0 +1,26 @@
+{
+  "ghidra": {
+    "version": "12.2",
+    "url": "https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip",
+    "sha256": "2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67",
+    "release": "https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build"
+  },
+  "jdk": {
+    "version": "25.0.5+100000002.0.LTS",
+    "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_aarch64_mac_hotspot_25.0.5.1_2.tar.gz",
+    "sha256": "248353ea41be39d5d2c1c67c7ce0ae4d1668966aacd0c5308464bc1be42f677b"
+  },
+  "decompiler_native": {
+    "sha256": "a3ef80b1afe7789e90e9723ee0005fe9f349f16a677f900bb6bcabbdf2343519",
+    "build_command": [
+      "make",
+      "-j",
+      "4",
+      "ghidra_opt",
+      "ARCH_TYPE=-arch arm64",
+      "ADDITIONAL_FLAGS=-mmacosx-version-min=14.0",
+      "OSDIR=mac_arm_64"
+    ]
+  },
+  "swift": "Apple Swift version 6.3.2 (swiftlang-6.3.2.1.108 clang-2100.1.1.101)\nTarget: arm64-apple-macosx26.0"
+}

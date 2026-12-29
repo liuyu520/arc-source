@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "name": "A resting sidebar settles at half width without changing its saved preference",
+      "passed": true
+    },
+    {
+      "name": "Entering the sidebar restores its preferred width",
+      "passed": true
+    },
+    {
+      "name": "Leaving the sidebar returns it to half width after a short pause",
+      "passed": true
+    },
+    {
+      "artifacts": [
+        "sidebar-hover-checks.sidebar-hover-compact.png",
+        "sidebar-hover-checks.sidebar-hover-expanded.png",
+        "sidebar-hover-checks.sidebar-hover-collapsed.png"
+      ],
+      "name": "Dense sidebar controls simplify at half width and return while hovering",
+      "passed": true
+    }
+  ],
+  "executable_path": "/Volumes/T7Shield/work/git/ghidra/projects/arc-replica/source/.build/Arc Replica.app/Contents/MacOS/ArcReplica",
+  "executable_sha256": "ef6a3f7a25a92052bc452fc3076789cc4c192d821f66dc07a96c1bde187cdf43",
+  "failed": 0,
+  "passed": 4
+}

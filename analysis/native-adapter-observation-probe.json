@@ -1,0 +1,28 @@
+{
+  "contextDirectory" : "Default",
+  "contextIncognito" : false,
+  "fixtureCookiePresent" : true,
+  "fixtureTitleMatched" : true,
+  "forcedExit" : false,
+  "nativeRunLoopExitCode" : 0,
+  "nativeRunLoopReturned" : true,
+  "nativeTerminationAccepted" : true,
+  "nativeTerminationCallback" : true,
+  "nativeTerminationReply" : 2,
+  "observedPropertyChanges" : {
+    "canGoBack" : 3,
+    "canGoForward" : 3,
+    "isLoading" : 3,
+    "loadProgress" : 3,
+    "title" : 2,
+    "url" : 1
+  },
+  "stage" : "render",
+  "temporaryProfileEntries" : [
+    "User Data"
+  ],
+  "temporaryProfileFilesPresent" : false,
+  "title" : "ArcCore Native Fixture",
+  "version" : "155.0.8059.40",
+  "viewMounted" : 1
+}

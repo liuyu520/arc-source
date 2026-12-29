@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arc Replica 网站自动化"
+  short_description: "排查网站自动化未执行、规则恢复、录制、变量与命令栏重复触发"
+  default_prompt: "使用 $arc-website-automation 排查 Arc Replica 内网站自动化未执行的原因，复用现有执行器和隔离夹具验证修复。"

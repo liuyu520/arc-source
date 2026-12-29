@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent 验收"
+  short_description: "用现有夹具、场景目录和失败探针扩展或排查界面自动化，不另起运行器"
+  default_prompt: "使用 $arc-agent-checks 为这次改动补一条可单跑的验收。复用 source/Fixtures、稳定 identifier 和现有 Runner，失败时先读检查字段和 probe。"

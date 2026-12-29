@@ -1,0 +1,10 @@
+{
+  "displayName": "Arc Replica",
+  "bundleIdentifier": "local.arcreplica.browser",
+  "executableName": "ArcReplica",
+  "version": "0.6.2",
+  "build": "8",
+  "iconName": "AppIcon",
+  "minimumSystemVersion": "14.0",
+  "copyright": "Independent Arc interaction replica. Original implementation."
+}

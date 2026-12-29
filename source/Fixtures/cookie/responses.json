@@ -1,0 +1,30 @@
+{
+  "/login": {
+    "body": "login-issued",
+    "cookies": [
+      "auth={{TOKEN}}; HttpOnly; SameSite=Lax; Path=/",
+      "short=A; Max-Age=2678400; Path=/",
+      "long=A; Max-Age=20736000; Path=/"
+    ]
+  },
+  "/switch": {
+    "body": "switch-issued",
+    "cookies": ["auth=B{{TOKEN}}; HttpOnly; SameSite=Lax; Path=/"]
+  },
+  "/rotate": {
+    "body": "expiry-reset",
+    "cookies": ["short=B; Max-Age=172800; Path=/"]
+  },
+  "/logout": {
+    "body": "logout-issued",
+    "cookies": ["auth=; Max-Age=0; HttpOnly; SameSite=Lax; Path=/"]
+  },
+  "/space-a": {
+    "body": "space-a",
+    "cookies": ["space_auth=a; Max-Age=86400; HttpOnly; Path=/"]
+  },
+  "/space-b": {
+    "body": "space-b",
+    "cookies": ["space_auth=b; Max-Age=86400; HttpOnly; Path=/"]
+  }
+}

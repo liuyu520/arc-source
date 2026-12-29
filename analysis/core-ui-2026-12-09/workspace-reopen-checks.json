@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "name": "Design resources load from the packaged application",
+      "passed": true
+    },
+    {
+      "name": "Application identity matches bundled Info.plist",
+      "passed": true
+    },
+    {
+      "name": "Relaunch restores the selected Space, Today tab and rendered page",
+      "passed": true
+    },
+    {
+      "name": "The archive offers the closed page for restoration after relaunch",
+      "passed": true
+    },
+    {
+      "name": "Restore in the library reopens the archived page in its Space",
+      "passed": true
+    },
+    {
+      "name": "Command-W closes the restored Today tab",
+      "passed": true
+    },
+    {
+      "name": "Command-Shift-T reopens the last closed page",
+      "passed": true
+    },
+    {
+      "name": "History hides unrelated results",
+      "passed": true
+    },
+    {
+      "name": "The matching history entry can be opened",
+      "passed": true
+    },
+    {
+      "name": "Opening a history result selects its live tab without duplicating it",
+      "passed": true
+    },
+    {
+      "name": "The first Space restores its original pin and selection",
+      "passed": true
+    },
+    {
+      "name": "Re-entering an open URL switches Spaces and reuses the live page",
+      "passed": true
+    }
+  ],
+  "engine": "WKWebView",
+  "executable_path": "/Volumes/T7Shield/work/git/ghidra/projects/arc-replica/source/.build/Arc Replica.app/Contents/MacOS/ArcReplica",
+  "executable_sha256": "33f07288971ba95fb3f9fb6dba296acd5f7e4840b6e09dc425a2d8f369d6c85e",
+  "failed": 0,
+  "fixture": "http://127.0.0.1:52933",
+  "os": "Version 26.6.2 (Build 25G83)",
+  "passed": 12,
+  "timestamp": "2026-12-08T23:09:08Z",
+  "workspace_stage": "reopen"
+}

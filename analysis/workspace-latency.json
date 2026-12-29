@@ -1,0 +1,1081 @@
+{
+  "measured_at": "2026-12-03T13:09:58+08:00",
+  "executable_sha256": "96f4702fc1a89f078df314008e2df5b7bd27cc9ca07d1e3d443c81a5c69095b3",
+  "os": "Version 26.6.2 (Build 25G83)",
+  "architecture": "arm64",
+  "engine": "WKWebView",
+  "launches": 10,
+  "tabs": 100,
+  "seeded_history_entries": 1000,
+  "space_activation": "window_mouse_down_up",
+  "space_ready": "trusted_keydown_in_target_document",
+  "cold": "first interaction of each fresh process",
+  "percentile_method": "nearest_rank",
+  "metrics": {
+    "command_to_editor": {
+      "cold": {
+        "samples": 10,
+        "median_ms": 395.7942708293558,
+        "p95_ms": 525.8730833302252
+      },
+      "warm": {
+        "samples": 30,
+        "median_ms": 176.1599583333009,
+        "p95_ms": 206.7594583350001
+      }
+    },
+    "input_to_candidate": {
+      "cold": {
+        "samples": 10,
+        "median_ms": 354.83122916775756,
+        "p95_ms": 417.2980000003008
+      },
+      "warm": {
+        "samples": 30,
+        "median_ms": 77.69795833155513,
+        "p95_ms": 95.00645834486932
+      }
+    },
+    "space_to_interactive_page": {
+      "cold": {
+        "samples": 10,
+        "median_ms": 914.6016874947236,
+        "p95_ms": 960.795875012991
+      },
+      "warm": {
+        "samples": 30,
+        "median_ms": 476.1886249980307,
+        "p95_ms": 509.74733334442135
+      }
+    },
+    "launch_to_editor": {
+      "cold": {
+        "samples": 10,
+        "median_ms": 1031.41188621521,
+        "p95_ms": 1340.162992477417
+      }
+    }
+  },
+  "observations": [
+    {
+      "launch": 1,
+      "metric": "command_to_editor",
+      "mode": "cold",
+      "ms": 525.8730833302252
+    },
+    {
+      "launch": 1,
+      "metric": "launch_to_editor",
+      "mode": "cold",
+      "ms": 1340.162992477417
+    },
+    {
+      "launch": 1,
+      "metric": "input_to_candidate",
+      "mode": "cold",
+      "ms": 375.2169166546082
+    },
+    {
+      "launch": 1,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 939.6845416777069,
+        "mouse_down_received": 46.092000004136935,
+        "selection_published": 59.927458336460404,
+        "space_selected": 638.3757916773902
+      },
+      "mode": "cold",
+      "ms": 960.795875012991
+    },
+    {
+      "launch": 1,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 176.12716666189954
+    },
+    {
+      "launch": 1,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 101.5237500105286
+    },
+    {
+      "launch": 1,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 480.578874994535,
+        "mouse_down_received": 30.1575833291281,
+        "selection_published": 35.79229165916331,
+        "space_selected": 449.08720832609106
+      },
+      "mode": "warm",
+      "ms": 523.272916660062
+    },
+    {
+      "launch": 1,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 187.35858333820943
+    },
+    {
+      "launch": 1,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 75.82804166304413
+    },
+    {
+      "launch": 1,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 500.42454166396055,
+        "mouse_down_received": 36.339666665298864,
+        "selection_published": 41.58537500188686,
+        "space_selected": 460.3003749944037
+      },
+      "mode": "warm",
+      "ms": 502.2363333264366
+    },
+    {
+      "launch": 1,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 172.64337500091642
+    },
+    {
+      "launch": 1,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 68.41866666218266
+    },
+    {
+      "launch": 1,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 508.10820833430625,
+        "mouse_down_received": 36.03250000742264,
+        "selection_published": 39.227166678756475,
+        "space_selected": 469.1992916777963
+      },
+      "mode": "warm",
+      "ms": 509.74733334442135
+    },
+    {
+      "launch": 2,
+      "metric": "command_to_editor",
+      "mode": "cold",
+      "ms": 418.27950000879355
+    },
+    {
+      "launch": 2,
+      "metric": "launch_to_editor",
+      "mode": "cold",
+      "ms": 1094.1157341003418
+    },
+    {
+      "launch": 2,
+      "metric": "input_to_candidate",
+      "mode": "cold",
+      "ms": 357.22083333530463
+    },
+    {
+      "launch": 2,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 901.2861250084825,
+        "mouse_down_received": 54.15095834177919,
+        "selection_published": 59.275666673784144,
+        "space_selected": 626.7869166622404
+      },
+      "mode": "cold",
+      "ms": 917.2515833342914
+    },
+    {
+      "launch": 2,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 188.06620834220666
+    },
+    {
+      "launch": 2,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 78.33166666387115
+    },
+    {
+      "launch": 2,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 475.0147916638525,
+        "mouse_down_received": 34.53237499343231,
+        "selection_published": 41.08254166203551,
+        "space_selected": 436.11650000093505
+      },
+      "mode": "warm",
+      "ms": 477.41183332982473
+    },
+    {
+      "launch": 2,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 174.7507500112988
+    },
+    {
+      "launch": 2,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 68.43274999118876
+    },
+    {
+      "launch": 2,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 473.9011250057956,
+        "mouse_down_received": 29.68683333892841,
+        "selection_published": 34.86820834223181,
+        "space_selected": 434.56970833358355
+      },
+      "mode": "warm",
+      "ms": 475.8775000082096
+    },
+    {
+      "launch": 2,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 181.59987500985153
+    },
+    {
+      "launch": 2,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 74.88966667733621
+    },
+    {
+      "launch": 2,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 473.3070416696137,
+        "mouse_down_received": 34.49525000178255,
+        "selection_published": 39.78274999826681,
+        "space_selected": 434.5177499926649
+      },
+      "mode": "warm",
+      "ms": 475.0612916686805
+    },
+    {
+      "launch": 3,
+      "metric": "command_to_editor",
+      "mode": "cold",
+      "ms": 384.0767916699406
+    },
+    {
+      "launch": 3,
+      "metric": "launch_to_editor",
+      "mode": "cold",
+      "ms": 1002.2461414337158
+    },
+    {
+      "launch": 3,
+      "metric": "input_to_candidate",
+      "mode": "cold",
+      "ms": 321.0397499933606
+    },
+    {
+      "launch": 3,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 905.3890416689683,
+        "mouse_down_received": 92.82054167124443,
+        "selection_published": 97.16491667495575,
+        "space_selected": 638.7958333361894
+      },
+      "mode": "cold",
+      "ms": 948.0793333350448
+    },
+    {
+      "launch": 3,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 165.52900000533555
+    },
+    {
+      "launch": 3,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 94.56208332267124
+    },
+    {
+      "launch": 3,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 469.31729165953584,
+        "mouse_down_received": 31.618374996469356,
+        "selection_published": 34.859791659982875,
+        "space_selected": 428.1316666601924
+      },
+      "mode": "warm",
+      "ms": 477.76791665819474
+    },
+    {
+      "launch": 3,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 146.62112499354407
+    },
+    {
+      "launch": 3,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 94.2068333242787
+    },
+    {
+      "launch": 3,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 472.2725833271397,
+        "mouse_down_received": 30.69162499741651,
+        "selection_published": 36.04724998876918,
+        "space_selected": 430.2449583337875
+      },
+      "mode": "warm",
+      "ms": 479.49416666233446
+    },
+    {
+      "launch": 3,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 181.32350000087172
+    },
+    {
+      "launch": 3,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 74.11916666023899
+    },
+    {
+      "launch": 3,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 474.9826666666195,
+        "mouse_down_received": 34.97370834520552,
+        "selection_published": 40.86395833292045,
+        "space_selected": 435.0934583344497
+      },
+      "mode": "warm",
+      "ms": 476.479291668511
+    },
+    {
+      "launch": 4,
+      "metric": "command_to_editor",
+      "mode": "cold",
+      "ms": 390.9669583226787
+    },
+    {
+      "launch": 4,
+      "metric": "launch_to_editor",
+      "mode": "cold",
+      "ms": 1043.7719821929932
+    },
+    {
+      "launch": 4,
+      "metric": "input_to_candidate",
+      "mode": "cold",
+      "ms": 417.2980000003008
+    },
+    {
+      "launch": 4,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 880.2005416655447,
+        "mouse_down_received": 68.09170833730604,
+        "selection_published": 72.37724999140482,
+        "space_selected": 599.98641666607
+      },
+      "mode": "cold",
+      "ms": 885.0978749978822
+    },
+    {
+      "launch": 4,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 198.51229166670237
+    },
+    {
+      "launch": 4,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 82.93249999405816
+    },
+    {
+      "launch": 4,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 476.6794583410956,
+        "mouse_down_received": 33.077500003855675,
+        "selection_published": 38.20779167290311,
+        "space_selected": 436.0971249989234
+      },
+      "mode": "warm",
+      "ms": 478.94020834064577
+    },
+    {
+      "launch": 4,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 154.93129166134167
+    },
+    {
+      "launch": 4,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 78.43858332489617
+    },
+    {
+      "launch": 4,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 466.8212083342951,
+        "mouse_down_received": 30.615499999839813,
+        "selection_published": 33.39133333065547,
+        "space_selected": 427.8901666693855
+      },
+      "mode": "warm",
+      "ms": 468.7017916585319
+    },
+    {
+      "launch": 4,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 159.58066667371895
+    },
+    {
+      "launch": 4,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 95.00645834486932
+    },
+    {
+      "launch": 4,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 444.5195416628849,
+        "mouse_down_received": 29.922208326752298,
+        "selection_published": 35.13033333001658,
+        "space_selected": 426.63433332927525
+      },
+      "mode": "warm",
+      "ms": 466.56099999381695
+    },
+    {
+      "launch": 5,
+      "metric": "command_to_editor",
+      "mode": "cold",
+      "ms": 404.30454166198615
+    },
+    {
+      "launch": 5,
+      "metric": "launch_to_editor",
+      "mode": "cold",
+      "ms": 1025.3329277038574
+    },
+    {
+      "launch": 5,
+      "metric": "input_to_candidate",
+      "mode": "cold",
+      "ms": 352.4416250002105
+    },
+    {
+      "launch": 5,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 880.9234166546958,
+        "mouse_down_received": 79.3311250017723,
+        "selection_published": 83.85029165947344,
+        "space_selected": 602.6100833259989
+      },
+      "mode": "cold",
+      "ms": 888.9222916623112
+    },
+    {
+      "launch": 5,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 214.55029166827444
+    },
+    {
+      "launch": 5,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 80.58970833371859
+    },
+    {
+      "launch": 5,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 464.178833324695,
+        "mouse_down_received": 28.644708334468305,
+        "selection_published": 33.395416670828126,
+        "space_selected": 426.76312499679625
+      },
+      "mode": "warm",
+      "ms": 466.5873333287891
+    },
+    {
+      "launch": 5,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 175.51579166320153
+    },
+    {
+      "launch": 5,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 64.80258333613165
+    },
+    {
+      "launch": 5,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 452.43845832010265,
+        "mouse_down_received": 33.545916667208076,
+        "selection_published": 39.274999988265336,
+        "space_selected": 434.9943749984959
+      },
+      "mode": "warm",
+      "ms": 474.5522083248943
+    },
+    {
+      "launch": 5,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 167.30199998710304
+    },
+    {
+      "launch": 5,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 91.99875000922475
+    },
+    {
+      "launch": 5,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 474.2519583378453,
+        "mouse_down_received": 32.21812500851229,
+        "selection_published": 35.554416666855104,
+        "space_selected": 435.3678333427524
+      },
+      "mode": "warm",
+      "ms": 475.7696250017034
+    },
+    {
+      "launch": 6,
+      "metric": "command_to_editor",
+      "mode": "cold",
+      "ms": 387.95833333279006
+    },
+    {
+      "launch": 6,
+      "metric": "launch_to_editor",
+      "mode": "cold",
+      "ms": 1003.814697265625
+    },
+    {
+      "launch": 6,
+      "metric": "input_to_candidate",
+      "mode": "cold",
+      "ms": 299.53833333274815
+    },
+    {
+      "launch": 6,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 922.8104166686535,
+        "mouse_down_received": 49.948541665798984,
+        "selection_published": 54.26508333766833,
+        "space_selected": 671.6158333292697
+      },
+      "mode": "cold",
+      "ms": 930.9484583354788
+    },
+    {
+      "launch": 6,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 191.24612500309013
+    },
+    {
+      "launch": 6,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 80.2701666689245
+    },
+    {
+      "launch": 6,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 477.0367500022985,
+        "mouse_down_received": 31.366916664410383,
+        "selection_published": 36.90962499240413,
+        "space_selected": 437.28741665836424
+      },
+      "mode": "warm",
+      "ms": 479.0475000045262
+    },
+    {
+      "launch": 6,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 169.2873333377065
+    },
+    {
+      "launch": 6,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 78.74504165374674
+    },
+    {
+      "launch": 6,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 464.5976666652132,
+        "mouse_down_received": 31.95320833765436,
+        "selection_published": 34.92512500088196,
+        "space_selected": 426.47037499409635
+      },
+      "mode": "warm",
+      "ms": 466.7607083247276
+    },
+    {
+      "launch": 6,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 168.5445833427366
+    },
+    {
+      "launch": 6,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 90.5532500037225
+    },
+    {
+      "launch": 6,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 465.09374999732245,
+        "mouse_down_received": 33.33358334202785,
+        "selection_published": 36.538166663376614,
+        "space_selected": 427.0012083434267
+      },
+      "mode": "warm",
+      "ms": 466.78566666378174
+    },
+    {
+      "launch": 7,
+      "metric": "command_to_editor",
+      "mode": "cold",
+      "ms": 383.23649999802
+    },
+    {
+      "launch": 7,
+      "metric": "launch_to_editor",
+      "mode": "cold",
+      "ms": 1001.6717910766602
+    },
+    {
+      "launch": 7,
+      "metric": "input_to_candidate",
+      "mode": "cold",
+      "ms": 367.5068333395757
+    },
+    {
+      "launch": 7,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 899.3054999882588,
+        "mouse_down_received": 79.38049999938812,
+        "selection_published": 86.1144166556187,
+        "space_selected": 611.1032916523982
+      },
+      "mode": "cold",
+      "ms": 911.9517916551558
+    },
+    {
+      "launch": 7,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 176.19275000470225
+    },
+    {
+      "launch": 7,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 81.38770834193565
+    },
+    {
+      "launch": 7,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 472.9126250022091,
+        "mouse_down_received": 33.55970833217725,
+        "selection_published": 39.597875002073124,
+        "space_selected": 435.40204166492913
+      },
+      "mode": "warm",
+      "ms": 475.32766667427495
+    },
+    {
+      "launch": 7,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 195.44220833631698
+    },
+    {
+      "launch": 7,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 74.56399999500718
+    },
+    {
+      "launch": 7,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 471.90641667111777,
+        "mouse_down_received": 33.91675000602845,
+        "selection_published": 37.50366666645277,
+        "space_selected": 430.19966666179243
+      },
+      "mode": "warm",
+      "ms": 479.44604167423677
+    },
+    {
+      "launch": 7,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 172.87129166652448
+    },
+    {
+      "launch": 7,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 76.98416666244157
+    },
+    {
+      "launch": 7,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 464.6224583266303,
+        "mouse_down_received": 32.6364583306713,
+        "selection_published": 35.781624988885596,
+        "space_selected": 427.63416665547993
+      },
+      "mode": "warm",
+      "ms": 466.25329165544827
+    },
+    {
+      "launch": 8,
+      "metric": "command_to_editor",
+      "mode": "cold",
+      "ms": 485.76995833718684
+    },
+    {
+      "launch": 8,
+      "metric": "launch_to_editor",
+      "mode": "cold",
+      "ms": 1128.6909580230713
+    },
+    {
+      "launch": 8,
+      "metric": "input_to_candidate",
+      "mode": "cold",
+      "ms": 384.9486666586017
+    },
+    {
+      "launch": 8,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 779.7562916675815,
+        "mouse_down_received": 46.20374999649357,
+        "selection_published": 51.16795832873322,
+        "space_selected": 582.3609583312646
+      },
+      "mode": "cold",
+      "ms": 816.090541658923
+    },
+    {
+      "launch": 8,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 203.91749999544118
+    },
+    {
+      "launch": 8,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 83.83108333509881
+    },
+    {
+      "launch": 8,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 474.12745832116343,
+        "mouse_down_received": 34.88458332139999,
+        "selection_published": 40.71333332103677,
+        "space_selected": 435.7704166613985
+      },
+      "mode": "warm",
+      "ms": 476.3094583322527
+    },
+    {
+      "launch": 8,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 182.0888750080485
+    },
+    {
+      "launch": 8,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 75.6133333343314
+    },
+    {
+      "launch": 8,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 468.17554166773334,
+        "mouse_down_received": 29.202458332292736,
+        "selection_published": 34.525791663327254,
+        "space_selected": 421.9100000045728
+      },
+      "mode": "warm",
+      "ms": 470.18591666710563
+    },
+    {
+      "launch": 8,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 184.0682083275169
+    },
+    {
+      "launch": 8,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 75.86545833328273
+    },
+    {
+      "launch": 8,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 474.166875006631,
+        "mouse_down_received": 34.3107500084443,
+        "selection_published": 39.74437499709893,
+        "space_selected": 435.46100000094157
+      },
+      "mode": "warm",
+      "ms": 476.01383333676495
+    },
+    {
+      "launch": 9,
+      "metric": "command_to_editor",
+      "mode": "cold",
+      "ms": 400.6215833360329
+    },
+    {
+      "launch": 9,
+      "metric": "launch_to_editor",
+      "mode": "cold",
+      "ms": 1037.4908447265625
+    },
+    {
+      "launch": 9,
+      "metric": "input_to_candidate",
+      "mode": "cold",
+      "ms": 308.27225001121406
+    },
+    {
+      "launch": 9,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 921.2447500030976,
+        "mouse_down_received": 48.724208332714625,
+        "selection_published": 53.14208334311843,
+        "space_selected": 682.8776250040391
+      },
+      "mode": "cold",
+      "ms": 932.0193750027101
+    },
+    {
+      "launch": 9,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 173.97750000236556
+    },
+    {
+      "launch": 9,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 77.06424999923911
+    },
+    {
+      "launch": 9,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 474.8974999965867,
+        "mouse_down_received": 31.733999989228323,
+        "selection_published": 35.242624988313764,
+        "space_selected": 435.22341665811837
+      },
+      "mode": "warm",
+      "ms": 477.57016666582786
+    },
+    {
+      "launch": 9,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 192.38945833058096
+    },
+    {
+      "launch": 9,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 67.18179165909532
+    },
+    {
+      "launch": 9,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 481.3595000014175,
+        "mouse_down_received": 36.8143333325861,
+        "selection_published": 39.93616666411981,
+        "space_selected": 444.0385000052629
+      },
+      "mode": "warm",
+      "ms": 483.14374999608845
+    },
+    {
+      "launch": 9,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 167.85562499717344
+    },
+    {
+      "launch": 9,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 75.42137500422541
+    },
+    {
+      "launch": 9,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 476.62766666326206,
+        "mouse_down_received": 33.44591666245833,
+        "selection_published": 36.566208320437,
+        "space_selected": 430.5262916604988
+      },
+      "mode": "warm",
+      "ms": 478.2606666558422
+    },
+    {
+      "launch": 10,
+      "metric": "command_to_editor",
+      "mode": "cold",
+      "ms": 371.6088333312655
+    },
+    {
+      "launch": 10,
+      "metric": "launch_to_editor",
+      "mode": "cold",
+      "ms": 978.518009185791
+    },
+    {
+      "launch": 10,
+      "metric": "input_to_candidate",
+      "mode": "cold",
+      "ms": 302.8642083372688
+    },
+    {
+      "launch": 10,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 851.8105833354639,
+        "mouse_down_received": 70.39158332918305,
+        "selection_published": 76.7069583380362,
+        "space_selected": 625.0975000002654
+      },
+      "mode": "cold",
+      "ms": 860.7007499958854
+    },
+    {
+      "launch": 10,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 206.7594583350001
+    },
+    {
+      "launch": 10,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 80.53583333094139
+    },
+    {
+      "launch": 10,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 476.03595833061263,
+        "mouse_down_received": 30.22200000123121,
+        "selection_published": 35.47316665935796,
+        "space_selected": 436.18200000491925
+      },
+      "mode": "warm",
+      "ms": 478.1609583296813
+    },
+    {
+      "launch": 10,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 166.22545833524782
+    },
+    {
+      "launch": 10,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 74.4692500011297
+    },
+    {
+      "launch": 10,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 451.4824583311565,
+        "mouse_down_received": 33.66524999728426,
+        "selection_published": 39.15679166675545,
+        "space_selected": 434.05966667342
+      },
+      "mode": "warm",
+      "ms": 473.4117916668765
+    },
+    {
+      "launch": 10,
+      "metric": "command_to_editor",
+      "mode": "warm",
+      "ms": 195.11595834046602
+    },
+    {
+      "launch": 10,
+      "metric": "input_to_candidate",
+      "mode": "warm",
+      "ms": 75.07312500092667
+    },
+    {
+      "launch": 10,
+      "metric": "space_to_interactive_page",
+      "milestones_ms": {
+        "document_focused": 468.7924999889219,
+        "mouse_down_received": 31.891749997157604,
+        "selection_published": 37.53945832431782,
+        "space_selected": 426.1750000005122
+      },
+      "mode": "warm",
+      "ms": 476.06779166380875
+    }
+  ]
+}

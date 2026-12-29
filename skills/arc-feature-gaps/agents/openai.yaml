@@ -1,0 +1,4 @@
+interface:
+  display_name: "原版功能缺口"
+  short_description: "审查 Arc 功能迁移的回归和剩余任务，复用现有模型、会话与本地夹具"
+  default_prompt: "使用 $arc-feature-gaps 审查这批功能迁移提交，指出影响用户的回归、可复用的实现和仍待验收的行为。"

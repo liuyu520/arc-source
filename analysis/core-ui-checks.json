@@ -1,0 +1,108 @@
+{
+  "run_id": "9de4bf20-d14b-4bd1-b45f-c38dc06e4408",
+  "started_at": "2026-12-03T13:09:58+08:00",
+  "configuration": "release",
+  "commands": [
+    {
+      "target": "build",
+      "exit_code": 0,
+      "log": "build.command.log"
+    },
+    {
+      "target": "workspace-ui-checks",
+      "exit_code": 0,
+      "log": "workspace-ui-checks.command.log"
+    },
+    {
+      "target": "web-ui-checks",
+      "exit_code": 0,
+      "log": "web-ui-checks.command.log"
+    },
+    {
+      "target": "window-ui-checks",
+      "exit_code": 0,
+      "log": "window-ui-checks.command.log"
+    },
+    {
+      "target": "cookie-ui-checks",
+      "exit_code": 0,
+      "log": "cookie-ui-checks.command.log"
+    },
+    {
+      "target": "download-checks",
+      "exit_code": 0,
+      "log": "download-checks.command.log"
+    }
+  ],
+  "first_failure": null,
+  "version": "0.6.2",
+  "build": "8",
+  "finished_at": "2026-12-03T13:11:32+08:00",
+  "executable_sha256": "96f4702fc1a89f078df314008e2df5b7bd27cc9ca07d1e3d443c81a5c69095b3",
+  "suites": [
+    {
+      "name": "workspace-browse-checks",
+      "status": "passed",
+      "passed": 15,
+      "failed": 0,
+      "report": "workspace-browse-checks.json"
+    },
+    {
+      "name": "workspace-reopen-checks",
+      "status": "passed",
+      "passed": 12,
+      "failed": 0,
+      "report": "workspace-reopen-checks.json"
+    },
+    {
+      "name": "integration-checks",
+      "status": "passed",
+      "passed": 70,
+      "failed": 0,
+      "report": "integration-checks.json"
+    },
+    {
+      "name": "runtime-ui-checks",
+      "status": "passed",
+      "passed": 103,
+      "failed": 0,
+      "report": "runtime-ui-checks.json"
+    },
+    {
+      "name": "cookie-lifetime-ui-checks",
+      "status": "passed",
+      "passed": 89,
+      "failed": 0,
+      "report": "cookie-lifetime-ui-checks.json"
+    },
+    {
+      "name": "download-ui-checks",
+      "status": "passed",
+      "passed": 37,
+      "failed": 0,
+      "report": "download-ui-checks.json"
+    },
+    {
+      "name": "download-shutdown-checks",
+      "status": "passed",
+      "passed": 3,
+      "failed": 0,
+      "report": "download-shutdown-checks.json"
+    },
+    {
+      "name": "download-reopen-checks",
+      "status": "passed",
+      "passed": 4,
+      "failed": 0,
+      "report": "download-reopen-checks.json"
+    }
+  ],
+  "stage_counts": {
+    "passed": 8,
+    "failed": 0,
+    "not_run": 0
+  },
+  "passed": 333,
+  "failed": 0,
+  "status": "passed"
+}

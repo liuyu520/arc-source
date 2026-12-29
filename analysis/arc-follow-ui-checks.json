@@ -1,0 +1,136 @@
+{
+  "checks": [
+    {
+      "name": "Timer automatically follows native source edits",
+      "passed": true
+    },
+    {
+      "name": "Automatic follow preserves independent local edits",
+      "passed": true
+    },
+    {
+      "name": "Independent edits create no conflict",
+      "passed": true
+    },
+    {
+      "name": "Concurrent same-field edits surface a conflict",
+      "passed": true
+    },
+    {
+      "name": "Conflict keeps the local value before resolution",
+      "passed": true
+    },
+    {
+      "name": "Unchanged pending conflict does not rewrite the session",
+      "passed": true
+    },
+    {
+      "name": "Native UI conflict resolution adopts Arc value",
+      "passed": true
+    },
+    {
+      "name": "Conflict resolution makes a recoverable backup",
+      "passed": true
+    },
+    {
+      "name": "Disabled following leaves the local workspace alone",
+      "passed": true
+    },
+    {
+      "name": "Re-enabling follows the latest Arc value",
+      "passed": true
+    },
+    {
+      "name": "Malformed source reports a non-destructive error",
+      "passed": true
+    },
+    {
+      "name": "Source recovery clears its transient error",
+      "passed": true
+    },
+    {
+      "name": "Following state survives session reload",
+      "passed": true
+    },
+    {
+      "name": "Saved independent choice disables following on restart",
+      "passed": true
+    },
+    {
+      "name": "Independent session ignores later source changes",
+      "passed": true
+    },
+    {
+      "name": "Independent edits leave source data unchanged",
+      "passed": true
+    },
+    {
+      "name": "Follow validation performs no website navigation",
+      "passed": true
+    },
+    {
+      "name": "Unchanged source skips decoding and merge",
+      "passed": true
+    },
+    {
+      "name": "Following detects newly created optional configuration files",
+      "passed": true
+    },
+    {
+      "name": "Following detects removal of optional configuration files",
+      "passed": true
+    },
+    {
+      "name": "Background source I/O leaves the main actor responsive",
+      "passed": true
+    },
+    {
+      "name": "Local edits remain enabled while the source reader is blocked",
+      "passed": true
+    },
+    {
+      "name": "Background read merges against the latest local workspace",
+      "passed": true
+    },
+    {
+      "name": "Disabling following discards an in-flight read",
+      "passed": true
+    },
+    {
+      "name": "Manual background inheritance keeps the independent configuration policy",
+      "passed": true
+    },
+    {
+      "name": "Manual background inheritance writes a backup before replacing the session",
+      "passed": true
+    },
+    {
+      "name": "Disposed stores reject late source results",
+      "passed": true
+    },
+    {
+      "name": "Disposed stores reject configuration mode changes",
+      "passed": true
+    },
+    {
+      "name": "Manual inheritance supersedes an outstanding source poll",
+      "passed": true
+    },
+    {
+      "name": "Disposal prevents a late manual import from replacing the workspace",
+      "passed": true
+    },
+    {
+      "name": "Shutdown flushes without waiting for a blocked source read",
+      "passed": true
+    },
+    {
+      "name": "A late source result cannot replace the sealed exit snapshot",
+      "passed": true
+    }
+  ],
+  "executable_path": "/Volumes/T7Shield/work/git/ghidra/projects/arc-replica/source/.build/Arc Replica.app/Contents/MacOS/ArcReplica",
+  "executable_sha256": "1f5ab136495e759c2b01a8acc60453c400af4f771300455911dc3bac85a4e6fd",
+  "failed": 0,
+  "passed": 32
+}

@@ -1,0 +1,30 @@
+{
+  "requests": [
+    {
+      "authorized": true,
+      "range_offset": 0,
+      "payload_bytes": 1048576
+    },
+    {
+      "authorized": true,
+      "range_offset": 20480,
+      "payload_bytes": 1048576
+    },
+    {
+      "authorized": true,
+      "range_offset": 0,
+      "payload_bytes": 1048576
+    },
+    {
+      "authorized": true,
+      "range_offset": 0,
+      "payload_bytes": 1048576
+    },
+    {
+      "authorized": true,
+      "range_offset": 20480,
+      "payload_bytes": 1048576
+    }
+  ],
+  "run_id": "9de4bf20-d14b-4bd1-b45f-c38dc06e4408"
+}

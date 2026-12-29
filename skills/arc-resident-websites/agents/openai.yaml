@@ -1,0 +1,4 @@
+interface:
+  display_name: "一直保持打开"
+  short_description: "按网站地址或网址前缀保留文档，核对压力下的挂起和恢复"
+  default_prompt: "使用 $arc-resident-websites 为用户点名的网站地址或网址前缀增减「一直保持打开」。只改 residentWebsites 和已经在读这份名单的挂起、隐藏、保留与重新载入。"

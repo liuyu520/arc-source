@@ -1,0 +1,4 @@
+interface:
+  display_name: "设置反馈：撤销与作用范围"
+  short_description: "改了配色、快捷键或分流规则后出现可撤销的提示；章节标题和控件说明设置作用在哪个范围"
+  default_prompt: "使用 $arc-settings-feedback 给设置里的一处改动加撤销提示或作用范围标签。只扩展现有的撤销条和范围标签，不做多步历史；用户没要求看到窗口时不要编译或打包。"

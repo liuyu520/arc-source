@@ -1,0 +1,4 @@
+interface:
+  display_name: "动态分块加载失败"
+  short_description: "ChunkLoadError 或动态 import 失败时，只扩展现有的从源站重载标记"
+  default_prompt: "使用 $arc-chunk-load 排查 ChunkLoadError 或动态 import() 失败。只扩展现有失败标记，不按域名列例外，不吞掉拒绝，不自动刷新。"

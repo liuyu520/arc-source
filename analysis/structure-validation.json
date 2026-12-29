@@ -1,0 +1,50 @@
+{
+  "application_executable_sha256": "ad0b9615a166733b4b251a4822959803f2f0eec2759b0f7525b4c7a4d29d8811",
+  "checks": {
+    "arc-follow-ui-checks": {
+      "failed": 0,
+      "passed": 17
+    },
+    "arc-import-ui-checks": {
+      "failed": 0,
+      "passed": 25
+    },
+    "core-checks": {
+      "failed": 0,
+      "passed": 92
+    },
+    "design-checks": {
+      "failed": 0,
+      "passed": 86
+    },
+    "integration-checks": {
+      "failed": 0,
+      "passed": 21
+    },
+    "profile-clone-unit-checks": {
+      "failed": 0,
+      "passed": 13
+    },
+    "relocated-app-checks": {
+      "failed": 0,
+      "passed": 21
+    }
+  },
+  "configuration_policy": "complete inheritance, then independent persistence",
+  "engine": "WebKit",
+  "external_swift_packages": 0,
+  "library_products": [
+    "ArcReplicaCore",
+    "ArcReplicaDesign",
+    "ArcReplicaKit"
+  ],
+  "local_documentation_links_verified": 71,
+  "original_arc_configuration_unchanged": true,
+  "package_manifest_sha256": "419ca4163256d6a93f59fce6ce5ffca23cdae86991246b3ebfc6b11de789da0e",
+  "packaged_design_resources_verified": true,
+  "relocated_application_verified": true,
+  "timestamp": "2026-11-23T00:18:33.657700+00:00",
+  "total_failed": 0,
+  "total_passed": 275,
+  "version": "0.5.0"
+}

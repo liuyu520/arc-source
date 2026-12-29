@@ -1,0 +1,91 @@
+{
+  "imported" : {
+    "archivedTabs" : 9,
+    "containerItems" : 7,
+    "folders" : 10,
+    "preservedItems" : 4,
+    "profiles" : 1,
+    "sourceItems" : 158,
+    "spaces" : 3,
+    "splitGroups" : 1,
+    "tabs" : 136,
+    "visitedItems" : 158,
+    "warnings" : [
+      "Easel\/非网页项目的原始配置与顺序已完整保留；WebKit 版不提供原版 Easel 编辑器。"
+    ]
+  },
+  "verification" : {
+    "checks" : [
+      {
+        "name" : "All native Space IDs preserved",
+        "passed" : true
+      },
+      {
+        "name" : "All native tab IDs preserved",
+        "passed" : true
+      },
+      {
+        "name" : "All native folder IDs preserved",
+        "passed" : true
+      },
+      {
+        "name" : "All native split group IDs preserved",
+        "passed" : true
+      },
+      {
+        "name" : "Native tab URLs and custom titles preserved",
+        "passed" : true
+      },
+      {
+        "name" : "Folder hierarchy preserved",
+        "passed" : true
+      },
+      {
+        "name" : "Native custom tab icons preserved",
+        "passed" : true
+      },
+      {
+        "name" : "Root and nested item ordering preserved",
+        "passed" : true
+      },
+      {
+        "name" : "Split child ordering and orientation preserved",
+        "passed" : true
+      },
+      {
+        "name" : "Opaque native items retained losslessly",
+        "passed" : true
+      },
+      {
+        "name" : "No source sidebar item discarded",
+        "passed" : true
+      },
+      {
+        "name" : "Native themes retained losslessly",
+        "passed" : true
+      },
+      {
+        "name" : "Space order preserved",
+        "passed" : true
+      },
+      {
+        "name" : "Focused Space preserved",
+        "passed" : true
+      },
+      {
+        "name" : "Sidebar width preserved",
+        "passed" : true
+      },
+      {
+        "name" : "Full state and unknown Arc fields survive JSON round trip",
+        "passed" : true
+      },
+      {
+        "name" : "State invariants valid",
+        "passed" : true
+      }
+    ],
+    "failed" : 0,
+    "passed" : 17
+  }
+}

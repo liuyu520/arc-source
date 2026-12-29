@@ -1,0 +1,11 @@
+{
+  "bytes": 387667621,
+  "critical_files_byte_identical": true,
+  "excluded_process_files": 4,
+  "files": 8284,
+  "independent": true,
+  "key_material_exported": false,
+  "reused_existing_copy": false,
+  "source_unchanged": true,
+  "sqlite_integrity_checked": 4
+}

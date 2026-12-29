@@ -1,0 +1,4 @@
+interface:
+  display_name: "策略里丢掉的 nonce"
+  short_description: "srcdoc 或 strict-dynamic 下动态脚本被内容安全策略拒绝时，只扩展现有 nonce 传递"
+  default_prompt: "使用 $arc-srcdoc-scripts 排查 about:srcdoc 上 Refused to execute a script，或 strict-dynamic 下 Failed to load Stripe.js。只扩展现有 nonce 传递，不放宽内容安全策略，不按域名列例外。"

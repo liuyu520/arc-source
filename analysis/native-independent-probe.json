@@ -1,0 +1,15 @@
+{
+  "contextDirectory" : "Default",
+  "contextIncognito" : false,
+  "fixtureCookiePresent" : true,
+  "fixtureTitleMatched" : true,
+  "stage" : "render",
+  "temporaryProfileEntries" : [
+    "User Data",
+    "ProfileImport.json"
+  ],
+  "temporaryProfileFilesPresent" : true,
+  "title" : "ArcCore Native Fixture",
+  "version" : "155.0.8059.40",
+  "viewMounted" : 1
+}

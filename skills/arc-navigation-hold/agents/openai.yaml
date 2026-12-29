@@ -1,0 +1,4 @@
+interface:
+  display_name: "导航按钮长按"
+  short_description: "后退和前进长按列出当前页会话记录，重新载入长按选择载入方式"
+  default_prompt: "使用 $arc-navigation-hold 调整左上角后退、前进或重新载入的长按。短按仍走原命令；长按、右键和按住 Control 共用同一份菜单。后退和前进列出当前页会话历史并按步数跳转，重新载入只提供已有的停止、重新载入和从源站重新载入。"

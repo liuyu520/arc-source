@@ -1,0 +1,404 @@
+[
+  {
+    "address": "0x1005a15b4",
+    "end": "0x1005a27d4",
+    "evidence": [
+      {
+        "string": "autoArchiveTimeThresholdsPerProfile",
+        "string_address": "0x10393a280",
+        "adrp": "0x1005a1f54",
+        "add": "0x1005a1f58",
+        "function_start": "0x1005a15b4",
+        "function_end": "0x1005a27d4",
+        "bytes": 4640
+      }
+    ]
+  },
+  {
+    "address": "0x1005a2938",
+    "end": "0x1005a41a8",
+    "evidence": [
+      {
+        "string": "autoArchiveTimeThresholdsPerProfile",
+        "string_address": "0x10393a280",
+        "adrp": "0x1005a2d18",
+        "add": "0x1005a2d1c",
+        "function_start": "0x1005a2938",
+        "function_end": "0x1005a41a8",
+        "bytes": 6256
+      }
+    ]
+  },
+  {
+    "address": "0x100cd4be8",
+    "end": "0x100cd4c78",
+    "evidence": [
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100cd4c44",
+        "add": "0x100cd4c48",
+        "function_start": "0x100cd4be8",
+        "function_end": "0x100cd4c78",
+        "bytes": 144
+      }
+    ]
+  },
+  {
+    "address": "0x100cd6400",
+    "end": "0x100cd657c",
+    "evidence": [
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100cd647c",
+        "add": "0x100cd6480",
+        "function_start": "0x100cd6400",
+        "function_end": "0x100cd657c",
+        "bytes": 380
+      }
+    ]
+  },
+  {
+    "address": "0x100cd747c",
+    "end": "0x100cd7548",
+    "evidence": [
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100cd7494",
+        "add": "0x100cd7498",
+        "function_start": "0x100cd747c",
+        "function_end": "0x100cd7548",
+        "bytes": 204
+      }
+    ]
+  },
+  {
+    "address": "0x100cd89e4",
+    "end": "0x100cd8bf4",
+    "evidence": [
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100cd8ae8",
+        "add": "0x100cd8aec",
+        "function_start": "0x100cd89e4",
+        "function_end": "0x100cd8bf4",
+        "bytes": 528
+      }
+    ]
+  },
+  {
+    "address": "0x100ce7a14",
+    "end": "0x100ce7aa4",
+    "evidence": [
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100ce7a70",
+        "add": "0x100ce7a74",
+        "function_start": "0x100ce7a14",
+        "function_end": "0x100ce7aa4",
+        "bytes": 144
+      }
+    ]
+  },
+  {
+    "address": "0x100cea280",
+    "end": "0x100cea42c",
+    "evidence": [
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100cea2e4",
+        "add": "0x100cea2e8",
+        "function_start": "0x100cea280",
+        "function_end": "0x100cea42c",
+        "bytes": 428
+      }
+    ]
+  },
+  {
+    "address": "0x100ceea7c",
+    "end": "0x100ceeb34",
+    "evidence": [
+      {
+        "string": "itemWidthFactors",
+        "string_address": "0x103954110",
+        "adrp": "0x100ceeaf0",
+        "add": "0x100ceeaf4",
+        "function_start": "0x100ceea7c",
+        "function_end": "0x100ceeb34",
+        "bytes": 184
+      },
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100ceeb08",
+        "add": "0x100ceeb0c",
+        "function_start": "0x100ceea7c",
+        "function_end": "0x100ceeb34",
+        "bytes": 184
+      }
+    ]
+  },
+  {
+    "address": "0x100cf071c",
+    "end": "0x100cf08e4",
+    "evidence": [
+      {
+        "string": "itemWidthFactors",
+        "string_address": "0x103954110",
+        "adrp": "0x100cf073c",
+        "add": "0x100cf0740",
+        "function_start": "0x100cf071c",
+        "function_end": "0x100cf08e4",
+        "bytes": 456
+      },
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100cf0794",
+        "add": "0x100cf0798",
+        "function_start": "0x100cf071c",
+        "function_end": "0x100cf08e4",
+        "bytes": 456
+      }
+    ]
+  },
+  {
+    "address": "0x100cf1a30",
+    "end": "0x100cf1bc0",
+    "evidence": [
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100cf1b3c",
+        "add": "0x100cf1b40",
+        "function_start": "0x100cf1a30",
+        "function_end": "0x100cf1bc0",
+        "bytes": 400
+      }
+    ]
+  },
+  {
+    "address": "0x100cf750c",
+    "end": "0x100cf7590",
+    "evidence": [
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100cf752c",
+        "add": "0x100cf7530",
+        "function_start": "0x100cf750c",
+        "function_end": "0x100cf7590",
+        "bytes": 132
+      }
+    ]
+  },
+  {
+    "address": "0x100cf7590",
+    "end": "0x100cf75f0",
+    "evidence": [
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100cf75a0",
+        "add": "0x100cf75a4",
+        "function_start": "0x100cf7590",
+        "function_end": "0x100cf75f0",
+        "bytes": 96
+      }
+    ]
+  },
+  {
+    "address": "0x100cf75f0",
+    "end": "0x100cf7670",
+    "evidence": [
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100cf760c",
+        "add": "0x100cf7610",
+        "function_start": "0x100cf75f0",
+        "function_end": "0x100cf7670",
+        "bytes": 128
+      }
+    ]
+  },
+  {
+    "address": "0x100cf767c",
+    "end": "0x100cf76c0",
+    "evidence": [
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100cf7680",
+        "add": "0x100cf7684",
+        "function_start": "0x100cf767c",
+        "function_end": "0x100cf76c0",
+        "bytes": 68
+      }
+    ]
+  },
+  {
+    "address": "0x100cf76c0",
+    "end": "0x100cf7700",
+    "evidence": [
+      {
+        "string": "timeLastActiveAt",
+        "string_address": "0x103953cd0",
+        "adrp": "0x100cf76c4",
+        "add": "0x100cf76c8",
+        "function_start": "0x100cf76c0",
+        "function_end": "0x100cf7700",
+        "bytes": 64
+      }
+    ]
+  },
+  {
+    "address": "0x100d8868c",
+    "end": "0x100d88c78",
+    "evidence": [
+      {
+        "string": "StorableSidebar.json",
+        "string_address": "0x103956910",
+        "adrp": "0x100d88894",
+        "add": "0x100d88898",
+        "function_start": "0x100d8868c",
+        "function_end": "0x100d88c78",
+        "bytes": 1516
+      }
+    ]
+  },
+  {
+    "address": "0x10158de44",
+    "end": "0x10158e15c",
+    "evidence": [
+      {
+        "string": "Auto archive threshold; 24 hours",
+        "string_address": "0x103997370",
+        "adrp": "0x10158ded4",
+        "add": "0x10158ded8",
+        "function_start": "0x10158de44",
+        "function_end": "0x10158e15c",
+        "bytes": 792
+      },
+      {
+        "string": "Auto archive threshold; 6 hours",
+        "string_address": "0x1039973d0",
+        "adrp": "0x10158df34",
+        "add": "0x10158df38",
+        "function_start": "0x10158de44",
+        "function_end": "0x10158e15c",
+        "bytes": 792
+      },
+      {
+        "string": "Auto archive threshold; 30 days",
+        "string_address": "0x103997330",
+        "adrp": "0x10158df84",
+        "add": "0x10158df88",
+        "function_start": "0x10158de44",
+        "function_end": "0x10158e15c",
+        "bytes": 792
+      },
+      {
+        "string": "Auto archive threshold; 1 hour",
+        "string_address": "0x1039973f0",
+        "adrp": "0x10158dfd8",
+        "add": "0x10158dfdc",
+        "function_start": "0x10158de44",
+        "function_end": "0x10158e15c",
+        "bytes": 792
+      },
+      {
+        "string": "Auto archive threshold; 7 days",
+        "string_address": "0x103997350",
+        "adrp": "0x10158e018",
+        "add": "0x10158e01c",
+        "function_start": "0x10158de44",
+        "function_end": "0x10158e15c",
+        "bytes": 792
+      },
+      {
+        "string": "Auto archive threshold; 12 hours",
+        "string_address": "0x1039973a0",
+        "adrp": "0x10158e078",
+        "add": "0x10158e07c",
+        "function_start": "0x10158de44",
+        "function_end": "0x10158e15c",
+        "bytes": 792
+      },
+      {
+        "string": "Auto archive threshold; never",
+        "string_address": "0x103997310",
+        "adrp": "0x10158e0cc",
+        "add": "0x10158e0d0",
+        "function_start": "0x10158de44",
+        "function_end": "0x10158e15c",
+        "bytes": 792
+      }
+    ]
+  },
+  {
+    "address": "0x1018c57b4",
+    "end": "0x1018c8e00",
+    "evidence": [
+      {
+        "string": "Auto archived %d tabs",
+        "string_address": "0x1039a8210",
+        "adrp": "0x1018c5944",
+        "add": "0x1018c5948",
+        "function_start": "0x1018c57b4",
+        "function_end": "0x1018c8e00",
+        "bytes": 13900
+      }
+    ]
+  },
+  {
+    "address": "0x1018ca204",
+    "end": "0x1018cb21c",
+    "evidence": [
+      {
+        "string": "Auto archived %d tabs",
+        "string_address": "0x1039a8210",
+        "adrp": "0x1018ca490",
+        "add": "0x1018ca494",
+        "function_start": "0x1018ca204",
+        "function_end": "0x1018cb21c",
+        "bytes": 4120
+      }
+    ]
+  },
+  {
+    "address": "0x101f619e4",
+    "end": "0x101f62b60",
+    "evidence": [
+      {
+        "string": "setAutoArchiveTabsTimeThresholdForProfile(state:profile:archiveType:threshold:)",
+        "string_address": "0x1039c52c0",
+        "adrp": "0x101f61cd8",
+        "add": "0x101f61cdc",
+        "function_start": "0x101f619e4",
+        "function_end": "0x101f62b60",
+        "bytes": 4476
+      }
+    ]
+  },
+  {
+    "address": "0x102e215b8",
+    "end": "0x102e22660",
+    "evidence": [
+      {
+        "string": "StorableSidebar.json",
+        "string_address": "0x103956910",
+        "adrp": "0x102e2242c",
+        "add": "0x102e22430",
+        "function_start": "0x102e215b8",
+        "function_end": "0x102e22660",
+        "bytes": 4264
+      }
+    ]
+  }
+]

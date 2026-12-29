@@ -1,0 +1,56 @@
+{
+  "checks": [
+    {
+      "name": "Without a cache rule a no-store resource is downloaded and not kept",
+      "passed": true
+    },
+    {
+      "name": "A cache rule can be saved for the site",
+      "passed": true
+    },
+    {
+      "name": "The first request under a cache rule is downloaded and then saved",
+      "passed": true
+    },
+    {
+      "name": "A new page in a throwaway store reads the resource without a request",
+      "passed": true
+    },
+    {
+      "name": "Removing the rule makes an open page download again",
+      "passed": true
+    },
+    {
+      "name": "Restoring the rule makes the same open page use the cache again",
+      "passed": true
+    },
+    {
+      "name": "Another origin cannot read the cached resource",
+      "passed": true
+    },
+    {
+      "name": "The resource cache chapter offers a prefix and a validity field",
+      "passed": true
+    },
+    {
+      "name": "A valid prefix and validity enable the Add rule button",
+      "passed": true
+    },
+    {
+      "name": "Settings normalizes and saves a static resource cache rule",
+      "passed": true
+    },
+    {
+      "name": "An invalid prefix is explained instead of saved",
+      "passed": true
+    },
+    {
+      "name": "Settings removes a static resource cache rule",
+      "passed": true
+    }
+  ],
+  "executable_path": "/Volumes/T7Shield/work/git/ghidra/projects/arc-replica/source/.build/Arc Replica.app/Contents/MacOS/ArcReplica",
+  "executable_sha256": "a00fc714b704cd0e5d215f840856997624f0d376fedc9e0f173da729cfd9788d",
+  "failed": 0,
+  "passed": 12
+}

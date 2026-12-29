@@ -1,0 +1,8 @@
+{
+  "application_executable_sha256": "6a668d115e066253ce8cabb4e8e329522da73fd217ccbaba48b70e2cc66bba86",
+  "exit_code": 2,
+  "page_checks_passed": 15,
+  "clean_shutdown_verified": false,
+  "failure": "ArcCore teardown watchdog expired after the native termination request; no host loop return was recorded",
+  "scope": "disposable native UI fixture with two profiles"
+}

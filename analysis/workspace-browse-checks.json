@@ -1,0 +1,173 @@
+{
+  "checks": [
+    {
+      "name": "Design resources load from the packaged application",
+      "passed": true
+    },
+    {
+      "name": "Application identity matches bundled Info.plist",
+      "passed": true
+    },
+    {
+      "name": "Command-T searches the configured engine and opens the result in Today",
+      "passed": true
+    },
+    {
+      "name": "The address bar shows the loopback IP and port",
+      "passed": true
+    },
+    {
+      "name": "Typing in Command-L replaces the URL in the same tab",
+      "passed": true
+    },
+    {
+      "name": "Toolbar Back returns to the first document",
+      "passed": true
+    },
+    {
+      "name": "Toolbar Forward returns to the second document",
+      "passed": true
+    },
+    {
+      "name": "A command query initially has no matching tab",
+      "passed": true
+    },
+    {
+      "name": "The open command bar picks up a new page title without retyping",
+      "passed": true
+    },
+    {
+      "name": "The open command bar removes a stale title match",
+      "passed": true
+    },
+    {
+      "name": "Command-L replaces the open search with the current address",
+      "passed": true
+    },
+    {
+      "name": "Command-T replaces the address with a fresh, focused search",
+      "passed": true
+    },
+    {
+      "name": "Escape returns to the same retitled tab",
+      "passed": true
+    },
+    {
+      "name": "Command-R reloads the document in place",
+      "passed": true
+    },
+    {
+      "name": "Find reports a missing phrase",
+      "passed": true
+    },
+    {
+      "name": "Find locates text in the current document",
+      "passed": true
+    },
+    {
+      "name": "Command-D pins the current page",
+      "passed": true
+    },
+    {
+      "name": "The second Space opens with its own empty sidebar",
+      "passed": true
+    },
+    {
+      "name": "An empty Space has no Web Inspector command target",
+      "passed": true
+    },
+    {
+      "name": "Edit address is disabled in an empty Space",
+      "passed": true
+    },
+    {
+      "name": "New tabs belong to the active Space",
+      "passed": true
+    },
+    {
+      "name": "A second address opens a separate Today tab",
+      "passed": true
+    },
+    {
+      "name": "Split View mounts both reading tabs in the same window",
+      "passed": true
+    },
+    {
+      "name": "The secondary pane owns keyboard focus before inspection",
+      "passed": true
+    },
+    {
+      "name": "Option-Command-I opens Web Inspector for the focused split pane",
+      "passed": true
+    },
+    {
+      "name": "The docked inspector and its page share the pane without overlap",
+      "passed": true
+    },
+    {
+      "name": "Option-Command-I closes the same inspector",
+      "passed": true
+    },
+    {
+      "name": "Inspect Element shows the customized shortcut and opens the clicked pane's inspector",
+      "passed": true
+    },
+    {
+      "name": "Remapping Web Inspector releases its default shortcut",
+      "passed": true
+    },
+    {
+      "name": "The customized shortcut closes an inspector opened by right-click",
+      "passed": true
+    },
+    {
+      "name": "The selected page accepts a click after Web Inspector closes",
+      "passed": true
+    },
+    {
+      "name": "The focused editor wraps the full URL across visible lines",
+      "passed": true
+    },
+    {
+      "name": "A blank address cannot be submitted",
+      "passed": true
+    },
+    {
+      "name": "Escape discards the address draft",
+      "passed": true
+    },
+    {
+      "name": "Return inserts a line break without navigating",
+      "passed": true
+    },
+    {
+      "name": "Command-Return opens the joined URL in the same split pane",
+      "passed": true
+    },
+    {
+      "name": "Clicking Go removes mixed line breaks and opens the other pane's URL in the edited tab",
+      "passed": true
+    },
+    {
+      "name": "Back restores the edited tab's previous URL",
+      "passed": true
+    },
+    {
+      "name": "Switching panes dismisses the editor for the previous tab",
+      "passed": true
+    },
+    {
+      "name": "Closing the active split pane archives it and keeps the other page visible",
+      "passed": true
+    }
+  ],
+  "engine": "WKWebView",
+  "executable_path": "/Volumes/T7Shield/work/git/ghidra/projects/arc-replica/source/.build/Arc Replica.app/Contents/MacOS/ArcReplica",
+  "executable_sha256": "46c764b13ebb471dfafb629ac0de381d224efea977eb44f3b2d520a0fcc9ceec",
+  "failed": 0,
+  "fixture": "http://127.0.0.1:52752",
+  "os": "Version 26.6.2 (Build 25G83)",
+  "passed": 40,
+  "timestamp": "2026-12-11T12:17:56Z",
+  "workspace_stage": "browse"
+}

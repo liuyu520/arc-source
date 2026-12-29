@@ -1,0 +1,58 @@
+{
+  "checks": [
+    {
+      "name": "Independent profile critical bytes verified",
+      "passed": true
+    },
+    {
+      "name": "Profile source remains unchanged",
+      "passed": true
+    },
+    {
+      "name": "Copied databases pass integrity check",
+      "passed": true
+    },
+    {
+      "name": "Source process lock is not inherited",
+      "passed": true
+    },
+    {
+      "name": "Copied profile files are private",
+      "passed": true
+    },
+    {
+      "name": "Profile provenance is private",
+      "passed": true
+    },
+    {
+      "name": "Repeated clone reuses the existing independent copy",
+      "passed": true
+    },
+    {
+      "name": "Later source changes do not overwrite independent edits",
+      "passed": true
+    },
+    {
+      "name": "Source divergence is reported without merging",
+      "passed": true
+    },
+    {
+      "name": "Explicit refresh preserves a backup",
+      "passed": true
+    },
+    {
+      "name": "Explicit refresh installs latest source bytes",
+      "passed": true
+    },
+    {
+      "name": "Overlapping profile destinations rejected",
+      "passed": true
+    },
+    {
+      "name": "Personal profiles cannot be copied into delivery sources",
+      "passed": true
+    }
+  ],
+  "passed": 13,
+  "failed": 0
+}

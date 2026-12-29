@@ -1,0 +1,13 @@
+{
+  "canvasSize": 1024,
+  "bounds": [60, 60, 904, 904],
+  "cornerRadius": 210,
+  "gradientStart": [0.46, 0.93, 0.40],
+  "gradientEnd": [0.12, 0.68, 0.20],
+  "gradientAngle": -65,
+  "strokeColor": [0.90, 0.15, 0.17],
+  "strokes": [
+    { "width": 68, "points": [[290, 300], [510, 735], [735, 300]] },
+    { "width": 55, "points": [[365, 417], [655, 417]] }
+  ]
+}

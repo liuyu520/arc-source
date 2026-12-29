@@ -1,0 +1,3328 @@
+{
+  "baseline_production_commit": "b44b0526bb38e1dae95b36d9083d13a1542a34c9",
+  "previous_round_commit": "cc70a166dc0ba1e0f72b319bec45b6886270eb40",
+  "machine": {
+    "cpu": "Apple M1 Pro",
+    "os": "macOS 26.6.2 (25G83)",
+    "architecture": "arm64",
+    "configuration": "release",
+    "engine": "WKWebView"
+  },
+  "method": {
+    "launches_per_sequence_per_build": 10,
+    "separate_processes_per_build": 20,
+    "first_space_clicks": 10,
+    "warm_space_clicks": 30,
+    "tabs": 100,
+    "spaces": 2,
+    "history_entries": 1000,
+    "percentile": "nearest rank",
+    "sequence_order": "alternate builds in reverse order on even pairs; restore the same isolated session bytes before every process",
+    "start": "immediately before spawning the executable for launch metrics; immediately before posting the AppKit mouse-down/up pair for Space metrics",
+    "finish": "Date.now() recorded by the trusted DOM input event in the expected note field on the expected loopback page, followed by verification of the accumulated field value",
+    "compound": "a separate fresh process clicks the other Space after resolving and hit-testing its accessible button; no initial page edit or load completion is required",
+    "baselines": "both release executables are on the same local volume and run the same diagnostic input probe; the baseline only received diagnostic instrumentation"
+  },
+  "executable_sha256": {
+    "baseline": "bb08e853e0e017de73471b2f9f1069a071bc623e0fad1b0227917861f199d451",
+    "candidate": "d087cd2eb01d29930df014c2a2112c9ef36acd8833a254f6218f56f1a1208ec3"
+  },
+  "metrics": {
+    "launch_to_page_input_cold": {
+      "baseline": {
+        "n": 10,
+        "median_ms": 1997.6025819778442,
+        "p95_ms": 2154.315948486328
+      },
+      "candidate": {
+        "n": 10,
+        "median_ms": 2022.745966911316,
+        "p95_ms": 5414.125919342041
+      },
+      "median_speedup": 0.9875696773866938,
+      "p95_speedup": 0.3979065098560054
+    },
+    "launch_then_space_to_page_input_cold": {
+      "baseline": {
+        "n": 10,
+        "median_ms": 2900.073528289795,
+        "p95_ms": 3131.024122238159
+      },
+      "candidate": {
+        "n": 10,
+        "median_ms": 2298.336982727051,
+        "p95_ms": 2415.570020675659
+      },
+      "median_speedup": 1.2618138898190483,
+      "p95_speedup": 1.2961843769539665
+    },
+    "space_to_page_input_cold": {
+      "baseline": {
+        "n": 10,
+        "median_ms": 845.7392454147339,
+        "p95_ms": 1018.0621147155762
+      },
+      "candidate": {
+        "n": 10,
+        "median_ms": 393.3990001678467,
+        "p95_ms": 674.4468212127686
+      },
+      "median_speedup": 2.1498256097597928,
+      "p95_speedup": 1.5094772229557398
+    },
+    "space_to_page_input_warm": {
+      "baseline": {
+        "n": 30,
+        "median_ms": 739.8824691772461,
+        "p95_ms": 804.4707775115967
+      },
+      "candidate": {
+        "n": 30,
+        "median_ms": 105.8650016784668,
+        "p95_ms": 202.98194885253906
+      },
+      "median_speedup": 6.988924171790194,
+      "p95_speedup": 3.9632626549271293
+    }
+  },
+  "source_counts": {
+    "extensions": [
+      ".swift",
+      ".m",
+      ".h",
+      ".py",
+      ".java"
+    ],
+    "method": "physical lines in repository-owned source, checks and tools; excludes build products",
+    "baseline": {
+      "files": 175,
+      "lines": 30022,
+      "production_source_lines": 23594,
+      "source_sha256": "34dc3452ac6d509ee163533f47f1c8b0224e271573a37e90c77acd461e1799ab"
+    },
+    "candidate": {
+      "files": 177,
+      "lines": 30016,
+      "production_source_lines": 23546,
+      "source_sha256": "8c99a4ed24e848ffe2845a483b4224facac31e932ca1e0f008d31f73277b15c3"
+    },
+    "net_reduction_lines": 6,
+    "net_reduction_percent": 0.01998534408100827
+  },
+  "checks": {
+    "core": {
+      "passed": 345,
+      "failed": 0
+    },
+    "design": {
+      "passed": 97,
+      "failed": 0
+    },
+    "webkit": {
+      "passed": 339,
+      "failed": 0,
+      "suites": [
+        {
+          "name": "workspace-browse-checks",
+          "passed": 15,
+          "failed": 0
+        },
+        {
+          "name": "workspace-reopen-checks",
+          "passed": 12,
+          "failed": 0
+        },
+        {
+          "name": "integration-checks",
+          "passed": 75,
+          "failed": 0
+        },
+        {
+          "name": "runtime-ui-checks",
+          "passed": 103,
+          "failed": 0
+        },
+        {
+          "name": "cookie-lifetime-ui-checks",
+          "passed": 89,
+          "failed": 0
+        },
+        {
+          "name": "download-ui-checks",
+          "passed": 37,
+          "failed": 0
+        },
+        {
+          "name": "download-shutdown-checks",
+          "passed": 3,
+          "failed": 0
+        },
+        {
+          "name": "download-reopen-checks",
+          "passed": 5,
+          "failed": 0
+        }
+      ]
+    },
+    "follow": {
+      "passed": 34,
+      "failed": 0
+    },
+    "extension_install": {
+      "passed": 14,
+      "failed": 0
+    },
+    "extension_restore": {
+      "passed": 13,
+      "failed": 0
+    },
+    "python": {
+      "passed": 9,
+      "failed": 0
+    },
+    "sidebar_cache": {
+      "outcome": "passed",
+      "cases": [
+        "bound of three retained lists",
+        "bottom for a new Space",
+        "saved offset after eviction",
+        "search result visible",
+        "one-time search reveal preserves manual scroll on revisits"
+      ]
+    },
+    "native": [
+      {
+        "functional_checks": {
+          "passed": 16,
+          "failed": 0
+        },
+        "failed_functional_assertions": [],
+        "reported_assertions": {
+          "passed": 17,
+          "failed": 0
+        },
+        "process_exit_success": true,
+        "run_loop_returned": true,
+        "reported_run_loop_code": 0,
+        "suite_command_status": 0
+      },
+      {
+        "functional_checks": {
+          "passed": 16,
+          "failed": 0
+        },
+        "failed_functional_assertions": [],
+        "reported_assertions": {
+          "passed": 17,
+          "failed": 0
+        },
+        "process_exit_success": true,
+        "run_loop_returned": true,
+        "reported_run_loop_code": 0,
+        "suite_command_status": 0
+      }
+    ],
+    "download_repetitions": [
+      {
+        "download-ui": {
+          "passed": 37,
+          "failed": 0
+        },
+        "download-shutdown": {
+          "passed": 3,
+          "failed": 0
+        },
+        "download-reopen": {
+          "passed": 5,
+          "failed": 0
+        }
+      },
+      {
+        "download-ui": {
+          "passed": 37,
+          "failed": 0
+        },
+        "download-shutdown": {
+          "passed": 3,
+          "failed": 0
+        },
+        "download-reopen": {
+          "passed": 5,
+          "failed": 0
+        }
+      }
+    ],
+    "framework_search": {
+      "fixture": "50 directories with 12 nested directories each, two staged test applications",
+      "cases": [
+        {
+          "case": "override",
+          "old_directory_scans": 1328,
+          "new_directory_scans": 0,
+          "old_ms": 19.469874998321757,
+          "new_ms": 0.02600002335384488
+        },
+        {
+          "case": "exclude override",
+          "old_directory_scans": 1328,
+          "new_directory_scans": 0,
+          "old_ms": 19.126500003039837,
+          "new_ms": 0.11233301484026015
+        },
+        {
+          "case": "private",
+          "old_directory_scans": 1328,
+          "new_directory_scans": 0,
+          "old_ms": 19.58729198668152,
+          "new_ms": 0.02741598291322589
+        },
+        {
+          "case": "exclude private selects first staged",
+          "old_directory_scans": 1328,
+          "new_directory_scans": 1328,
+          "old_ms": 20.30924998689443,
+          "new_ms": 20.50324997981079
+        },
+        {
+          "case": "first staged",
+          "old_directory_scans": 1328,
+          "new_directory_scans": 1328,
+          "old_ms": 19.366499996976927,
+          "new_ms": 19.4572500186041
+        },
+        {
+          "case": "exclude first staged",
+          "old_directory_scans": 1328,
+          "new_directory_scans": 1328,
+          "old_ms": 19.591666001360863,
+          "new_ms": 20.401874993694946
+        },
+        {
+          "case": "original fallback",
+          "old_directory_scans": 1328,
+          "new_directory_scans": 1328,
+          "old_ms": 18.8829580147285,
+          "new_ms": 19.68887500697747
+        },
+        {
+          "case": "no source",
+          "old_directory_scans": 1328,
+          "new_directory_scans": 1328,
+          "old_ms": 19.43141600349918,
+          "new_ms": 19.167874997947365
+        }
+      ]
+    }
+  },
+  "commands": {
+    "release-build": 0,
+    "signature": 0,
+    "ArcCoreChecks": 0,
+    "ArcDesignChecks": 0,
+    "paired-input": 0,
+    "core-ui": 0,
+    "extension-ui": 0,
+    "follow-ui": 0,
+    "native-ui": 0,
+    "sidebar-cache": 0,
+    "page-input-cli": 0,
+    "legacy-latency": 0,
+    "startup-trace": 0
+  },
+  "additional_commands": {
+    "native-repeat": 0,
+    "download-repeat-1": 0,
+    "download-repeat-2": 0,
+    "bare-reference": 0
+  },
+  "launch_services": {
+    "method": "macOS Launch Services opens the specified .app through open -n -W; start immediately before open; fresh instance and restored identical synthetic session; click different Space and type once; finish at trusted DOM input",
+    "failures": [],
+    "launches_per_build": 20,
+    "launches_per_sequence_per_build": 10,
+    "home_metrics": {
+      "original": {
+        "n": 10,
+        "median_ms": 2418.592929840088,
+        "p95_ms": 2760.162115097046
+      },
+      "tested": {
+        "n": 10,
+        "median_ms": 2244.822144508362,
+        "p95_ms": 2576.3258934020996
+      }
+    },
+    "home_and_space_observations": {
+      "original": [
+        {
+          "launch": 1,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2461.5349769592285
+        },
+        {
+          "launch": 1,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 655.3526250063442,
+            "mouse_down_received": 35.74195833061822,
+            "selection_published": 48.20645833387971,
+            "space_selected": 620.9019166708458
+          },
+          "mode": "cold",
+          "ms": 860.3079319000244
+        },
+        {
+          "launch": 1,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 639.4543750211596,
+            "mouse_down_received": 2.0792916766367853,
+            "selection_published": 6.071416690247133,
+            "space_selected": 421.05825000908226
+          },
+          "mode": "warm",
+          "ms": 693.2940483093262
+        },
+        {
+          "launch": 1,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 785.409083327977,
+            "mouse_down_received": 0.40737498784437776,
+            "selection_published": 5.956249980954453,
+            "space_selected": 686.1552916525397
+          },
+          "mode": "warm",
+          "ms": 797.9490756988525
+        },
+        {
+          "launch": 1,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 710.4026666784193,
+            "mouse_down_received": 3.32158335368149,
+            "selection_published": 7.548166671767831,
+            "space_selected": 681.0443750000559
+          },
+          "mode": "warm",
+          "ms": 742.6607608795166
+        },
+        {
+          "launch": 2,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2439.8398399353027
+        },
+        {
+          "launch": 2,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 709.6503750071861,
+            "mouse_down_received": 10.152500006370246,
+            "selection_published": 15.634916693670675,
+            "space_selected": 617.8011666925158
+          },
+          "mode": "cold",
+          "ms": 917.2580242156982
+        },
+        {
+          "launch": 2,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 790.7782083493657,
+            "mouse_down_received": 6.556250009452924,
+            "selection_published": 10.825875011505559,
+            "space_selected": 713.9896250155289
+          },
+          "mode": "warm",
+          "ms": 835.3738784790039
+        },
+        {
+          "launch": 2,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 741.1627083201893,
+            "mouse_down_received": 1.3965000107418746,
+            "selection_published": 5.110083322506398,
+            "space_selected": 677.3123333405238
+          },
+          "mode": "warm",
+          "ms": 746.5291023254395
+        },
+        {
+          "launch": 2,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 729.385041660862,
+            "mouse_down_received": 1.1270416725892574,
+            "selection_published": 4.733999987365678,
+            "space_selected": 661.3944166747387
+          },
+          "mode": "warm",
+          "ms": 739.9940490722656
+        },
+        {
+          "launch": 3,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2397.346019744873
+        },
+        {
+          "launch": 3,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 741.7138333257753,
+            "mouse_down_received": 40.08449998218566,
+            "selection_published": 47.11137499543838,
+            "space_selected": 656.1222083109897
+          },
+          "mode": "cold",
+          "ms": 968.2760238647461
+        },
+        {
+          "launch": 3,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 524.5291250175796,
+            "mouse_down_received": 4.10195835866034,
+            "selection_published": 7.926666672574356,
+            "space_selected": 444.99458334757946
+          },
+          "mode": "warm",
+          "ms": 604.5069694519043
+        },
+        {
+          "launch": 3,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 690.0852083344944,
+            "mouse_down_received": 1.8396249797660857,
+            "selection_published": 6.866749987239018,
+            "space_selected": 663.458916649688
+          },
+          "mode": "warm",
+          "ms": 738.2769584655762
+        },
+        {
+          "launch": 3,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 719.7351666691247,
+            "mouse_down_received": 1.2094166595488787,
+            "selection_published": 6.637833343120292,
+            "space_selected": 660.6687916791998
+          },
+          "mode": "warm",
+          "ms": 729.9239635467529
+        },
+        {
+          "launch": 4,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2582.3020935058594
+        },
+        {
+          "launch": 4,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 748.878666665405,
+            "mouse_down_received": 7.703833340201527,
+            "selection_published": 12.1518750092946,
+            "space_selected": 635.7558333547786
+          },
+          "mode": "cold",
+          "ms": 974.2119312286377
+        },
+        {
+          "launch": 4,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 556.9263333454728,
+            "mouse_down_received": 31.794833339517936,
+            "selection_published": 35.69866667385213,
+            "space_selected": 465.28112501255237
+          },
+          "mode": "warm",
+          "ms": 579.6370506286621
+        },
+        {
+          "launch": 4,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 499.4171249854844,
+            "mouse_down_received": 13.727083307458088,
+            "selection_published": 18.81233332096599,
+            "space_selected": 448.8444999733474
+          },
+          "mode": "warm",
+          "ms": 506.10899925231934
+        },
+        {
+          "launch": 4,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 489.59924999508075,
+            "mouse_down_received": 7.800999999744818,
+            "selection_published": 11.6880833520554,
+            "space_selected": 430.2210000168998
+          },
+          "mode": "warm",
+          "ms": 499.4831085205078
+        },
+        {
+          "launch": 5,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2324.7880935668945
+        },
+        {
+          "launch": 5,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 685.6747916608583,
+            "mouse_down_received": 10.529208317166194,
+            "selection_published": 16.99841665686108,
+            "space_selected": 648.3038750011474
+          },
+          "mode": "cold",
+          "ms": 888.9651298522949
+        },
+        {
+          "launch": 5,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 595.5402499821503,
+            "mouse_down_received": 28.023874998325482,
+            "selection_published": 34.752333333017305,
+            "space_selected": 470.53525000228547
+          },
+          "mode": "warm",
+          "ms": 619.8458671569824
+        },
+        {
+          "launch": 5,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 719.8006666731089,
+            "mouse_down_received": 0.5822083330713212,
+            "selection_published": 5.875791684957221,
+            "space_selected": 697.5859999947716
+          },
+          "mode": "warm",
+          "ms": 749.9878406524658
+        },
+        {
+          "launch": 5,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 739.761583332438,
+            "mouse_down_received": 2.9266249912325293,
+            "selection_published": 7.919791649328545,
+            "space_selected": 678.5160833096597
+          },
+          "mode": "warm",
+          "ms": 763.0298137664795
+        },
+        {
+          "launch": 6,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2239.405870437622
+        },
+        {
+          "launch": 6,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 733.8071666890755,
+            "mouse_down_received": 10.977750003803521,
+            "selection_published": 16.501291684107855,
+            "space_selected": 624.7455833363347
+          },
+          "mode": "cold",
+          "ms": 872.4069595336914
+        },
+        {
+          "launch": 6,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 768.8762500183657,
+            "mouse_down_received": 2.436916664009914,
+            "selection_published": 6.122833350673318,
+            "space_selected": 695.9228750201873
+          },
+          "mode": "warm",
+          "ms": 829.7989368438721
+        },
+        {
+          "launch": 6,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 755.6050000130199,
+            "mouse_down_received": 1.855708338553086,
+            "selection_published": 5.716791667509824,
+            "space_selected": 674.8524166760035
+          },
+          "mode": "warm",
+          "ms": 762.794017791748
+        },
+        {
+          "launch": 6,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 475.19912497955374,
+            "mouse_down_received": 1.3944166421424598,
+            "selection_published": 5.102583323605359,
+            "space_selected": 412.59495832491666
+          },
+          "mode": "warm",
+          "ms": 480.7310104370117
+        },
+        {
+          "launch": 7,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2760.162115097046
+        },
+        {
+          "launch": 7,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 732.4202916643117,
+            "mouse_down_received": 10.343374975491315,
+            "selection_published": 14.61095831473358,
+            "space_selected": 589.1388333111536
+          },
+          "mode": "cold",
+          "ms": 980.3431034088135
+        },
+        {
+          "launch": 7,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 776.1705416778568,
+            "mouse_down_received": 33.60216665896587,
+            "selection_published": 37.513708346523345,
+            "space_selected": 703.6272500117775
+          },
+          "mode": "warm",
+          "ms": 915.8248901367188
+        },
+        {
+          "launch": 7,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 476.1310833564494,
+            "mouse_down_received": 3.8650416827294976,
+            "selection_published": 10.070750024169683,
+            "space_selected": 425.68195835337974
+          },
+          "mode": "warm",
+          "ms": 477.5879383087158
+        },
+        {
+          "launch": 7,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 699.9823749938514,
+            "mouse_down_received": 1.7610833165235817,
+            "selection_published": 11.044708313420415,
+            "space_selected": 668.2237499917392
+          },
+          "mode": "warm",
+          "ms": 733.9322566986084
+        },
+        {
+          "launch": 8,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2631.0999393463135
+        },
+        {
+          "launch": 8,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 704.2518749949522,
+            "mouse_down_received": 9.606541658286005,
+            "selection_published": 15.342833328759298,
+            "space_selected": 619.1844166605733
+          },
+          "mode": "cold",
+          "ms": 879.2169094085693
+        },
+        {
+          "launch": 8,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 499.16570831555873,
+            "mouse_down_received": 1.0245416488032788,
+            "selection_published": 5.099083326058462,
+            "space_selected": 420.2510833274573
+          },
+          "mode": "warm",
+          "ms": 604.6710014343262
+        },
+        {
+          "launch": 8,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 710.5147916590795,
+            "mouse_down_received": 3.467416681814939,
+            "selection_published": 7.791333337081596,
+            "space_selected": 681.7635000043083
+          },
+          "mode": "warm",
+          "ms": 762.2697353363037
+        },
+        {
+          "launch": 8,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 516.6262499988079,
+            "mouse_down_received": 3.5030833387281746,
+            "selection_published": 7.878375006839633,
+            "space_selected": 425.9857916913461
+          },
+          "mode": "warm",
+          "ms": 529.0811061859131
+        },
+        {
+          "launch": 9,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2384.3870162963867
+        },
+        {
+          "launch": 9,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 758.8437916710973,
+            "mouse_down_received": 8.212791668483987,
+            "selection_published": 13.106541679007933,
+            "space_selected": 650.4567500087433
+          },
+          "mode": "cold",
+          "ms": 912.6498699188232
+        },
+        {
+          "launch": 9,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 834.9379999854136,
+            "mouse_down_received": 2.1052083175163716,
+            "selection_published": 6.529458332806826,
+            "space_selected": 727.3375833174214
+          },
+          "mode": "warm",
+          "ms": 838.1588459014893
+        },
+        {
+          "launch": 9,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 941.5124583465513,
+            "mouse_down_received": 129.3124166841153,
+            "selection_published": 143.5814583383035,
+            "space_selected": 875.8623750181869
+          },
+          "mode": "warm",
+          "ms": 949.0928649902344
+        },
+        {
+          "launch": 9,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 744.6560416428838,
+            "mouse_down_received": 1.5949999797157943,
+            "selection_published": 6.158208328997716,
+            "space_selected": 675.32679165015
+          },
+          "mode": "warm",
+          "ms": 752.5498867034912
+        },
+        {
+          "launch": 10,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2355.1881313323975
+        },
+        {
+          "launch": 10,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 728.3209583256394,
+            "mouse_down_received": 7.942500000353903,
+            "selection_published": 12.553583306726068,
+            "space_selected": 625.845374976052
+          },
+          "mode": "cold",
+          "ms": 859.4770431518555
+        },
+        {
+          "launch": 10,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 795.3153333219234,
+            "mouse_down_received": 26.38620833749883,
+            "selection_published": 32.11383332381956,
+            "space_selected": 715.0252916617319
+          },
+          "mode": "warm",
+          "ms": 803.412914276123
+        },
+        {
+          "launch": 10,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 488.92575001809746,
+            "mouse_down_received": 2.791333361528814,
+            "selection_published": 6.4215000020340085,
+            "space_selected": 424.13979169214144
+          },
+          "mode": "warm",
+          "ms": 497.8218078613281
+        },
+        {
+          "launch": 10,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 697.4322499881964,
+            "mouse_down_received": 1.4940833498258144,
+            "selection_published": 6.087624991778284,
+            "space_selected": 662.5200416601729
+          },
+          "mode": "warm",
+          "ms": 746.9420433044434
+        }
+      ],
+      "tested": [
+        {
+          "launch": 1,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2229.949951171875
+        },
+        {
+          "launch": 1,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 219.85487500205636,
+            "mouse_down_received": 2.4611666740383953,
+            "selection_published": 5.469166673719883,
+            "space_selected": 189.61958333966322
+          },
+          "mode": "cold",
+          "ms": 440.78588485717773
+        },
+        {
+          "launch": 1,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 208.17699999315664,
+            "mouse_down_received": 16.964791662758216,
+            "selection_published": 20.11558334925212,
+            "space_selected": 82.93841665727086
+          },
+          "mode": "warm",
+          "ms": 216.10713005065918
+        },
+        {
+          "launch": 1,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 45.21187499631196,
+            "mouse_down_received": 1.01125001674518,
+            "selection_published": 3.665541677037254,
+            "space_selected": 29.52787501271814
+          },
+          "mode": "warm",
+          "ms": 102.63919830322266
+        },
+        {
+          "launch": 1,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 62.310250010341406,
+            "mouse_down_received": 0.9572500130161643,
+            "selection_published": 3.579333337256685,
+            "space_selected": 29.71337499911897
+          },
+          "mode": "warm",
+          "ms": 67.1229362487793
+        },
+        {
+          "launch": 2,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2086.540937423706
+        },
+        {
+          "launch": 2,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 302.93500001425855,
+            "mouse_down_received": 2.445541671477258,
+            "selection_published": 5.920374998822808,
+            "space_selected": 227.54566668299958
+          },
+          "mode": "cold",
+          "ms": 424.15404319763184
+        },
+        {
+          "launch": 2,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 85.90891666244715,
+            "mouse_down_received": 2.6530833274591714,
+            "selection_published": 5.095375003293157,
+            "space_selected": 57.3020416777581
+          },
+          "mode": "warm",
+          "ms": 89.02621269226074
+        },
+        {
+          "launch": 2,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 68.93937499262393,
+            "mouse_down_received": 0.7149166485760361,
+            "selection_published": 2.9494166665244848,
+            "space_selected": 51.5952083223965
+          },
+          "mode": "warm",
+          "ms": 72.94392585754395
+        },
+        {
+          "launch": 2,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 76.23800000874326,
+            "mouse_down_received": 0.8740833436604589,
+            "selection_published": 3.4379583375994116,
+            "space_selected": 34.28587500820868
+          },
+          "mode": "warm",
+          "ms": 82.03005790710449
+        },
+        {
+          "launch": 3,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2576.3258934020996
+        },
+        {
+          "launch": 3,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 360.4722083546221,
+            "mouse_down_received": 2.594041667180136,
+            "selection_published": 5.878750002011657,
+            "space_selected": 218.5577916679904
+          },
+          "mode": "cold",
+          "ms": 418.9789295196533
+        },
+        {
+          "launch": 3,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 89.38650001073256,
+            "mouse_down_received": 4.0264166600536555,
+            "selection_published": 6.523833348182961,
+            "space_selected": 56.14616666571237
+          },
+          "mode": "warm",
+          "ms": 120.19491195678711
+        },
+        {
+          "launch": 3,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 80.9762499993667,
+            "mouse_down_received": 0.5813750030938536,
+            "selection_published": 2.9306250216905028,
+            "space_selected": 60.00500000664033
+          },
+          "mode": "warm",
+          "ms": 111.40608787536621
+        },
+        {
+          "launch": 3,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 79.6287499833852,
+            "mouse_down_received": 1.1858750076498836,
+            "selection_published": 4.822041664738208,
+            "space_selected": 35.992666671518236
+          },
+          "mode": "warm",
+          "ms": 84.30004119873047
+        },
+        {
+          "launch": 4,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2103.580951690674
+        },
+        {
+          "launch": 4,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 225.94154166290537,
+            "mouse_down_received": 3.2324999920092523,
+            "selection_published": 6.3375000027008355,
+            "space_selected": 206.5804583253339
+          },
+          "mode": "cold",
+          "ms": 416.26596450805664
+        },
+        {
+          "launch": 4,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 86.40612498857081,
+            "mouse_down_received": 2.6253749965690076,
+            "selection_published": 5.73508333764039,
+            "space_selected": 57.55525000859052
+          },
+          "mode": "warm",
+          "ms": 117.53511428833008
+        },
+        {
+          "launch": 4,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 112.64637499698438,
+            "mouse_down_received": 2.15012498665601,
+            "selection_published": 4.860124987317249,
+            "space_selected": 84.88891666638665
+          },
+          "mode": "warm",
+          "ms": 149.49488639831543
+        },
+        {
+          "launch": 4,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 56.7319166730158,
+            "mouse_down_received": 0.378958327928558,
+            "selection_published": 3.749083320144564,
+            "space_selected": 39.40916666761041
+          },
+          "mode": "warm",
+          "ms": 111.80496215820312
+        },
+        {
+          "launch": 5,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2366.938829421997
+        },
+        {
+          "launch": 5,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 229.13570835953578,
+            "mouse_down_received": 3.306958358734846,
+            "selection_published": 7.21979167428799,
+            "space_selected": 209.1584166919347
+          },
+          "mode": "cold",
+          "ms": 363.0819320678711
+        },
+        {
+          "launch": 5,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 78.70720833307132,
+            "mouse_down_received": 2.9323750059120357,
+            "selection_published": 5.477458325913176,
+            "space_selected": 53.78349998500198
+          },
+          "mode": "warm",
+          "ms": 100.64983367919922
+        },
+        {
+          "launch": 5,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 121.77354167215526,
+            "mouse_down_received": 1.3734583335462958,
+            "selection_published": 4.103708342881873,
+            "space_selected": 96.9243333383929
+          },
+          "mode": "warm",
+          "ms": 153.7938117980957
+        },
+        {
+          "launch": 5,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 76.62516666459851,
+            "mouse_down_received": 1.2923333270009607,
+            "selection_published": 4.029041680041701,
+            "space_selected": 58.1299583427608
+          },
+          "mode": "warm",
+          "ms": 100.75998306274414
+        },
+        {
+          "launch": 6,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2255.2762031555176
+        },
+        {
+          "launch": 6,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 288.01137499976903,
+            "mouse_down_received": 2.364458341617137,
+            "selection_published": 6.0450416640378535,
+            "space_selected": 222.86658332450315
+          },
+          "mode": "cold",
+          "ms": 513.6888027191162
+        },
+        {
+          "launch": 6,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 109.47900000610389,
+            "mouse_down_received": 14.646291674580425,
+            "selection_published": 16.829416679684073,
+            "space_selected": 80.57366666616872
+          },
+          "mode": "warm",
+          "ms": 112.2748851776123
+        },
+        {
+          "launch": 6,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 94.457416649675,
+            "mouse_down_received": 31.768583314260468,
+            "selection_published": 34.34649997507222,
+            "space_selected": 66.55058331671171
+          },
+          "mode": "warm",
+          "ms": 114.82810974121094
+        },
+        {
+          "launch": 6,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 42.14641664293595,
+            "mouse_down_received": 1.0406666551716626,
+            "selection_published": 3.562833328032866,
+            "space_selected": 37.44470831588842
+          },
+          "mode": "warm",
+          "ms": 50.2009391784668
+        },
+        {
+          "launch": 7,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2404.7999382019043
+        },
+        {
+          "launch": 7,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 227.6502500171773,
+            "mouse_down_received": 2.5396250130143017,
+            "selection_published": 5.961000017123297,
+            "space_selected": 198.2750833267346
+          },
+          "mode": "cold",
+          "ms": 377.1319389343262
+        },
+        {
+          "launch": 7,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 110.5788333225064,
+            "mouse_down_received": 3.158749983413145,
+            "selection_published": 5.614541645627469,
+            "space_selected": 79.3078749848064
+          },
+          "mode": "warm",
+          "ms": 111.94181442260742
+        },
+        {
+          "launch": 7,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 78.26924999244511,
+            "mouse_down_received": 3.015124995727092,
+            "selection_published": 4.919874976621941,
+            "space_selected": 58.34245833102614
+          },
+          "mode": "warm",
+          "ms": 79.75292205810547
+        },
+        {
+          "launch": 7,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 41.68395834858529,
+            "mouse_down_received": 3.518250014167279,
+            "selection_published": 6.369125010678545,
+            "space_selected": 37.40512501099147
+          },
+          "mode": "warm",
+          "ms": 101.72605514526367
+        },
+        {
+          "launch": 8,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2234.368085861206
+        },
+        {
+          "launch": 8,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 235.6865000037942,
+            "mouse_down_received": 2.512666687835008,
+            "selection_published": 5.94087500940077,
+            "space_selected": 185.63387502217665
+          },
+          "mode": "cold",
+          "ms": 434.33189392089844
+        },
+        {
+          "launch": 8,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 73.99104165961035,
+            "mouse_down_received": 2.813666680594906,
+            "selection_published": 4.833291663089767,
+            "space_selected": 53.072333335876465
+          },
+          "mode": "warm",
+          "ms": 77.07095146179199
+        },
+        {
+          "launch": 8,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 94.56779167521745,
+            "mouse_down_received": 7.187000010162592,
+            "selection_published": 9.182291658362374,
+            "space_selected": 67.4706666613929
+          },
+          "mode": "warm",
+          "ms": 115.55314064025879
+        },
+        {
+          "launch": 8,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 33.37179168011062,
+            "mouse_down_received": 1.7762083443813026,
+            "selection_published": 3.6635000142268836,
+            "space_selected": 27.781791664892808
+          },
+          "mode": "warm",
+          "ms": 36.32211685180664
+        },
+        {
+          "launch": 9,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2130.1958560943604
+        },
+        {
+          "launch": 9,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 229.3527500005439,
+            "mouse_down_received": 3.65895833238028,
+            "selection_published": 7.302083336981013,
+            "space_selected": 198.07070831302553
+          },
+          "mode": "cold",
+          "ms": 394.3369388580322
+        },
+        {
+          "launch": 9,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 75.46966665540822,
+            "mouse_down_received": 3.051041654543951,
+            "selection_published": 5.296708346577361,
+            "space_selected": 51.43016666988842
+          },
+          "mode": "warm",
+          "ms": 90.6827449798584
+        },
+        {
+          "launch": 9,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 95.4125416756142,
+            "mouse_down_received": 25.578750006388873,
+            "selection_published": 28.881500009447336,
+            "space_selected": 80.15495832660235
+          },
+          "mode": "warm",
+          "ms": 144.96707916259766
+        },
+        {
+          "launch": 9,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 59.145125007489696,
+            "mouse_down_received": 1.0062500077765435,
+            "selection_published": 3.1608333520125598,
+            "space_selected": 41.81016667280346
+          },
+          "mode": "warm",
+          "ms": 60.13011932373047
+        },
+        {
+          "launch": 10,
+          "metric": "launch_to_page_input",
+          "mode": "cold",
+          "ms": 2548.827886581421
+        },
+        {
+          "launch": 10,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 277.16229169163853,
+            "mouse_down_received": 4.400333360536024,
+            "selection_published": 8.344625006429851,
+            "space_selected": 216.55583335086703
+          },
+          "mode": "cold",
+          "ms": 454.9441337585449
+        },
+        {
+          "launch": 10,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 107.27770833182149,
+            "mouse_down_received": 13.975374982692301,
+            "selection_published": 17.42970832856372,
+            "space_selected": 73.78874998539686
+          },
+          "mode": "warm",
+          "ms": 127.51221656799316
+        },
+        {
+          "launch": 10,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 114.38499999349006,
+            "mouse_down_received": 1.571208325913176,
+            "selection_published": 4.8332083388231695,
+            "space_selected": 73.29654166824184
+          },
+          "mode": "warm",
+          "ms": 128.5879611968994
+        },
+        {
+          "launch": 10,
+          "metric": "space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 84.45120832766406,
+            "mouse_down_received": 0.30429166508838534,
+            "selection_published": 2.858041669242084,
+            "space_selected": 28.62450000247918
+          },
+          "mode": "warm",
+          "ms": 88.02103996276855
+        }
+      ]
+    },
+    "metrics": {
+      "original": {
+        "n": 10,
+        "median_ms": 3365.4204607009888,
+        "p95_ms": 3661.5548133850098
+      },
+      "tested": {
+        "n": 10,
+        "median_ms": 2537.6933813095093,
+        "p95_ms": 3043.5259342193604
+      }
+    },
+    "executable_sha256": {
+      "original": "bb08e853e0e017de73471b2f9f1069a071bc623e0fad1b0227917861f199d451",
+      "tested": "d087cd2eb01d29930df014c2a2112c9ef36acd8833a254f6218f56f1a1208ec3"
+    },
+    "observations": {
+      "original": [
+        {
+          "launch": 1,
+          "launch_to_click_ms": 1890.570878982544,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 914.3938749912195,
+            "mouse_down_received": 120.4884166654665,
+            "selection_published": 125.61954167904332,
+            "space_selected": 874.3080416752491
+          },
+          "mode": "cold",
+          "ms": 3557.7077865600586
+        },
+        {
+          "launch": 2,
+          "launch_to_click_ms": 1796.854019165039,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 826.9427499908488,
+            "mouse_down_received": 53.48983334260993,
+            "selection_published": 61.20904168346897,
+            "space_selected": 730.8919999923091
+          },
+          "mode": "cold",
+          "ms": 3213.6809825897217
+        },
+        {
+          "launch": 3,
+          "launch_to_click_ms": 2020.413875579834,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 947.6978333259467,
+            "mouse_down_received": 85.31125000445172,
+            "selection_published": 90.30291668022983,
+            "space_selected": 894.2597916757222
+          },
+          "mode": "cold",
+          "ms": 3592.9830074310303
+        },
+        {
+          "launch": 4,
+          "launch_to_click_ms": 1783.4618091583252,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 1058.5190416895784,
+            "mouse_down_received": 55.70391667424701,
+            "selection_published": 64.2272499972023,
+            "space_selected": 954.7260416729841
+          },
+          "mode": "cold",
+          "ms": 3363.618850708008
+        },
+        {
+          "launch": 5,
+          "launch_to_click_ms": 1877.040147781372,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 986.8505416670814,
+            "mouse_down_received": 83.52295833174139,
+            "selection_published": 90.25516666588373,
+            "space_selected": 857.0705416495912
+          },
+          "mode": "cold",
+          "ms": 3466.002941131592
+        },
+        {
+          "launch": 6,
+          "launch_to_click_ms": 1790.956974029541,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 963.5940833250061,
+            "mouse_down_received": 84.11962501122616,
+            "selection_published": 89.79266666574404,
+            "space_selected": 833.3860000129789
+          },
+          "mode": "cold",
+          "ms": 3367.2220706939697
+        },
+        {
+          "launch": 7,
+          "launch_to_click_ms": 1643.53609085083,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 967.0251666684635,
+            "mouse_down_received": 70.97016667830758,
+            "selection_published": 76.04804166476242,
+            "space_selected": 856.9615000160411
+          },
+          "mode": "cold",
+          "ms": 3068.524122238159
+        },
+        {
+          "launch": 8,
+          "launch_to_click_ms": 1841.9971466064453,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 841.472000000067,
+            "mouse_down_received": 55.07562498678453,
+            "selection_published": 62.92712499271147,
+            "space_selected": 800.9965416567866
+          },
+          "mode": "cold",
+          "ms": 3285.316228866577
+        },
+        {
+          "launch": 9,
+          "launch_to_click_ms": 2064.2998218536377,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 1008.9983333309647,
+            "mouse_down_received": 49.78429165203124,
+            "selection_published": 60.014708316884935,
+            "space_selected": 889.3995416583493
+          },
+          "mode": "cold",
+          "ms": 3661.5548133850098
+        },
+        {
+          "launch": 10,
+          "launch_to_click_ms": 1781.5828323364258,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 910.0157083303202,
+            "mouse_down_received": 201.10562499030493,
+            "selection_published": 207.41329167503864,
+            "space_selected": 808.7116666720249
+          },
+          "mode": "cold",
+          "ms": 2885.2698802948
+        }
+      ],
+      "tested": [
+        {
+          "launch": 1,
+          "launch_to_click_ms": 1663.1579399108887,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 482.2366666630842,
+            "selection_published": 10.76283334987238,
+            "space_selected": 462.37749999272637
+          },
+          "mode": "cold",
+          "ms": 2466.949939727783
+        },
+        {
+          "launch": 2,
+          "launch_to_click_ms": 1678.0681610107422,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 337.45658333646134,
+            "selection_published": 24.0134583436884,
+            "space_selected": 307.970750000095
+          },
+          "mode": "cold",
+          "ms": 2605.228900909424
+        },
+        {
+          "launch": 3,
+          "launch_to_click_ms": 1943.8791275024414,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 425.3336250258144,
+            "selection_published": 9.270041686249897,
+            "space_selected": 394.3494166887831
+          },
+          "mode": "cold",
+          "ms": 2755.2330493927
+        },
+        {
+          "launch": 4,
+          "launch_to_click_ms": 1582.7040672302246,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 464.4044166780077,
+            "selection_published": 16.33341668639332,
+            "space_selected": 434.0686666837428
+          },
+          "mode": "cold",
+          "ms": 2426.1651039123535
+        },
+        {
+          "launch": 5,
+          "launch_to_click_ms": 1428.7917613983154,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 585.7747499831021,
+            "mouse_down_received": 42.845583317102864,
+            "selection_published": 46.28337500616908,
+            "space_selected": 539.3069583224133
+          },
+          "mode": "cold",
+          "ms": 2321.885824203491
+        },
+        {
+          "launch": 6,
+          "launch_to_click_ms": 2094.935178756714,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 569.5401249977294,
+            "mouse_down_received": 263.8992499851156,
+            "selection_published": 266.94099997985177,
+            "space_selected": 511.0968333319761
+          },
+          "mode": "cold",
+          "ms": 2888.3891105651855
+        },
+        {
+          "launch": 7,
+          "launch_to_click_ms": 2036.8900299072266,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 331.27266669180244,
+            "mouse_down_received": 65.26287502492778,
+            "selection_published": 72.61462500900961,
+            "space_selected": 309.75100002251565
+          },
+          "mode": "cold",
+          "ms": 2526.660919189453
+        },
+        {
+          "launch": 8,
+          "launch_to_click_ms": 2122.760772705078,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 446.21441667550243,
+            "mouse_down_received": 11.327458341838792,
+            "selection_published": 14.656375016784295,
+            "space_selected": 398.8906250160653
+          },
+          "mode": "cold",
+          "ms": 3043.5259342193604
+        },
+        {
+          "launch": 9,
+          "launch_to_click_ms": 1591.094970703125,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 483.86945834499784,
+            "selection_published": 23.701833357336,
+            "space_selected": 436.4075833291281
+          },
+          "mode": "cold",
+          "ms": 2548.7258434295654
+        },
+        {
+          "launch": 10,
+          "launch_to_click_ms": 1581.76589012146,
+          "metric": "launch_then_space_to_page_input",
+          "milestones_ms": {
+            "document_focused": 367.20804165815935,
+            "selection_published": 7.577250013127923,
+            "space_selected": 311.44783334457316
+          },
+          "mode": "cold",
+          "ms": 2299.4258403778076
+        }
+      ]
+    },
+    "space_metrics": {
+      "original": {
+        "cold": {
+          "n": 10,
+          "median_ms": 900.8074998855591,
+          "p95_ms": 980.3431034088135
+        },
+        "warm": {
+          "n": 30,
+          "median_ms": 741.3274049758911,
+          "p95_ms": 915.8248901367188
+        }
+      },
+      "tested": {
+        "cold": {
+          "n": 10,
+          "median_ms": 421.5664863586426,
+          "p95_ms": 513.6888027191162
+        },
+        "warm": {
+          "n": 30,
+          "median_ms": 102.18262672424316,
+          "p95_ms": 153.7938117980957
+        }
+      }
+    }
+  },
+  "single_startup_trace": {
+    "start": 1796348250.660927,
+    "requests": [
+      {
+        "path": "/one?latency=0-0&page-input",
+        "since_launch_ms": 2062.2477531433105
+      },
+      {
+        "path": "/one?latency=1-0&page-input",
+        "since_launch_ms": 2580.3167819976807
+      }
+    ],
+    "samples": [
+      {
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 2140.07306098938
+      },
+      {
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 190.46633332618512,
+          "mouse_down_received": 2.2563750098925084,
+          "selection_published": 5.5831666686572134,
+          "space_selected": 185.71225000778213
+        },
+        "mode": "cold",
+        "ms": 495.26095390319824
+      },
+      {
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 81.75695833051577,
+          "mouse_down_received": 4.1002499929163605,
+          "selection_published": 6.837374996393919,
+          "space_selected": 58.060833311174065
+        },
+        "mode": "warm",
+        "ms": 167.91892051696777
+      },
+      {
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 78.51108332397416,
+          "mouse_down_received": 2.4814166827127337,
+          "selection_published": 4.990250017726794,
+          "space_selected": 62.574791663791984
+        },
+        "mode": "warm",
+        "ms": 97.6099967956543
+      },
+      {
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 102.42933334666304,
+          "mouse_down_received": 2.605000016046688,
+          "selection_published": 5.046333331847563,
+          "space_selected": 72.54304166417569
+        },
+        "mode": "warm",
+        "ms": 105.2711009979248
+      }
+    ]
+  },
+  "minimal_webkit_reference": {
+    "probe": "Minimal native AppKit window with a fresh nonpersistent WKWebView; same loopback URL and trusted input event; no workspace model, sidebars, toolbars or profile restoration",
+    "n": 5,
+    "samples_ms": [
+      1851.907958984375,
+      2050.14306640625,
+      2214.034912109375,
+      2078.589111328125,
+      2299.56787109375
+    ],
+    "median_ms": 2078.589111328125
+  },
+  "diagnostic_history": {
+    "intermediate_download_resume": {
+      "functional_checks_at_timeout": {
+        "passed": 2,
+        "failed": 0
+      },
+      "timeout_seconds": 70,
+      "default_suite": "passed in the same build",
+      "extra_process_results": [
+        1,
+        0
+      ],
+      "change": "Wait for AppKit to detach the downloads sheet after pressing Done and assert the dismissal before requesting app termination.",
+      "component_probes_after_change": [
+        {
+          "passed": 5,
+          "failed": 0
+        },
+        {
+          "passed": 5,
+          "failed": 0
+        },
+        {
+          "passed": 5,
+          "failed": 0
+        }
+      ]
+    },
+    "experimental_native": {
+      "intermediate": [
+        {
+          "functional_checks": {
+            "passed": 16,
+            "failed": 0
+          },
+          "failed_functional_assertions": [],
+          "reported_assertions": {
+            "passed": 16,
+            "failed": 0
+          },
+          "process_exit_success": false,
+          "run_loop_returned": false,
+          "reported_run_loop_code": null,
+          "suite_command_status": 1
+        },
+        {
+          "functional_checks": {
+            "passed": 16,
+            "failed": 0
+          },
+          "failed_functional_assertions": [],
+          "reported_assertions": {
+            "passed": 16,
+            "failed": 0
+          },
+          "process_exit_success": false,
+          "run_loop_returned": false,
+          "reported_run_loop_code": null,
+          "suite_command_status": 1
+        }
+      ],
+      "baseline_control": {
+        "functional_checks": {
+          "passed": 16,
+          "failed": 0
+        },
+        "failed_functional_assertions": [],
+        "reported_assertions": {
+          "passed": 17,
+          "failed": 0
+        },
+        "process_exit_success": true,
+        "run_loop_returned": true,
+        "reported_run_loop_code": 0,
+        "suite_command_status": 0
+      },
+      "intermediate_with_original_pane_lifetime": {
+        "functional_checks": {
+          "passed": 16,
+          "failed": 0
+        },
+        "failed_functional_assertions": [],
+        "reported_assertions": {
+          "passed": 17,
+          "failed": 0
+        },
+        "process_exit_success": true,
+        "run_loop_returned": true,
+        "reported_run_loop_code": 0,
+        "suite_command_status": 0
+      },
+      "change": "Limit the replaceable WebKit host to WebController. Give an engine-owned native pane its original direct mount and controller identity.",
+      "prior_failure_record": "analysis/native-ui-teardown-failure.json",
+      "prior_same_production_code": [
+        {
+          "functional_checks": {
+            "passed": 16,
+            "failed": 0
+          },
+          "failed_functional_assertions": [],
+          "reported_assertions": {
+            "passed": 17,
+            "failed": 0
+          },
+          "process_exit_success": true,
+          "run_loop_returned": true,
+          "reported_run_loop_code": 0,
+          "suite_command_status": 0
+        },
+        {
+          "functional_checks": {
+            "passed": 15,
+            "failed": 1
+          },
+          "failed_functional_assertions": [
+            "A Chromium extension subscribed to onTabReplaced and received onCompleted for the login form"
+          ],
+          "reported_assertions": {
+            "passed": 15,
+            "failed": 1
+          },
+          "process_exit_success": false,
+          "run_loop_returned": false,
+          "reported_run_loop_code": null,
+          "suite_command_status": 1
+        }
+      ],
+      "instrumented_navigation": {
+        "events": [
+          "fixture-navigation",
+          "content-script-listening",
+          "replacement-listener"
+        ],
+        "outcome": "observational run with markers in a synthetic test extension; official assertions unchanged",
+        "source_executable_sha256": "d087cd2eb01d29930df014c2a2112c9ef36acd8833a254f6218f56f1a1208ec3",
+        "command_status": 1,
+        "passed": 15,
+        "failed": 1,
+        "failed_assertions": [
+          "A Chromium extension subscribed to onTabReplaced and received onCompleted for the login form"
+        ],
+        "loop_returned": false,
+        "watchdog_exit_code": 2
+      }
+    },
+    "prior_readiness_limit": {
+      "cutoff_seconds": 3,
+      "failure": {
+        "launch": 5,
+        "build": "tested",
+        "sequence": "launch_to_page_input",
+        "error": "Benchmark session did not reopen with 3-second readiness limit; prior successes retained in partial.json."
+      },
+      "completed_compound_samples_ms": {
+        "original": [
+          2533.1461429595947,
+          2620.7990646362305,
+          2472.7721214294434,
+          2261.8680000305176,
+          4885.174989700317
+        ],
+        "tested": [
+          3740.3311729431152,
+          1839.097023010254,
+          1810.9147548675537,
+          2167.4232482910156
+        ]
+      },
+      "production_change_since_this_trial": "none; the comparative input harness now permits 15 seconds for readiness in both builds; actual elapsed time is recorded"
+    }
+  },
+  "observations": {
+    "baseline": [
+      {
+        "launch": 1,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 2000.1370906829834
+      },
+      {
+        "launch": 1,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 696.949916658923,
+          "mouse_down_received": 7.18537499778904,
+          "selection_published": 19.89854165003635,
+          "space_selected": 575.2791666600388
+        },
+        "mode": "cold",
+        "ms": 930.5589199066162
+      },
+      {
+        "launch": 1,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 780.2434583427384,
+          "mouse_down_received": 4.54666669247672,
+          "selection_published": 9.219750005286187,
+          "space_selected": 680.183541669976
+        },
+        "mode": "warm",
+        "ms": 784.8210334777832
+      },
+      {
+        "launch": 1,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 523.2161666790489,
+          "mouse_down_received": 2.493916661478579,
+          "selection_published": 7.132791681215167,
+          "space_selected": 467.8647083346732
+        },
+        "mode": "warm",
+        "ms": 555.1748275756836
+      },
+      {
+        "launch": 1,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 729.7410833416507,
+          "mouse_down_received": 3.396958316443488,
+          "selection_published": 7.053375011309981,
+          "space_selected": 675.3329166676849
+        },
+        "mode": "warm",
+        "ms": 733.7961196899414
+      },
+      {
+        "launch": 1,
+        "launch_to_click_ms": 1261.2249851226807,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 945.074041665066,
+          "mouse_down_received": 49.900125013664365,
+          "selection_published": 54.76779167656787,
+          "space_selected": 814.893333328655
+        },
+        "mode": "cold",
+        "ms": 2748.990058898926
+      },
+      {
+        "launch": 2,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 1995.068073272705
+      },
+      {
+        "launch": 2,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 650.3469166636933,
+          "mouse_down_received": 7.515458331909031,
+          "selection_published": 11.754916660720482,
+          "space_selected": 548.7811249913648
+        },
+        "mode": "cold",
+        "ms": 834.4171047210693
+      },
+      {
+        "launch": 2,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 541.7649583541788,
+          "mouse_down_received": 27.091458352515474,
+          "selection_published": 33.37966668186709,
+          "space_selected": 451.0251250176225
+        },
+        "mode": "warm",
+        "ms": 550.1492023468018
+      },
+      {
+        "launch": 2,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 490.993333311053,
+          "mouse_down_received": 1.9974999886471778,
+          "selection_published": 7.481958309654146,
+          "space_selected": 427.18224998679943
+        },
+        "mode": "warm",
+        "ms": 500.54192543029785
+      },
+      {
+        "launch": 2,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 724.3679166713264,
+          "mouse_down_received": 0.987458333838731,
+          "selection_published": 5.266958323772997,
+          "space_selected": 653.8025416666642
+        },
+        "mode": "warm",
+        "ms": 728.0490398406982
+      },
+      {
+        "launch": 2,
+        "launch_to_click_ms": 1530.9231281280518,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 868.5677500034217,
+          "mouse_down_received": 54.40954165533185,
+          "selection_published": 58.979958324925974,
+          "space_selected": 746.1528333369642
+        },
+        "mode": "cold",
+        "ms": 2957.634210586548
+      },
+      {
+        "launch": 3,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 2154.315948486328
+      },
+      {
+        "launch": 3,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 745.7172916620038,
+          "mouse_down_received": 7.626750011695549,
+          "selection_published": 11.776083352742717,
+          "space_selected": 638.1008333410136
+        },
+        "mode": "cold",
+        "ms": 936.2900257110596
+      },
+      {
+        "launch": 3,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 522.5112083426211,
+          "mouse_down_received": 3.254250012105331,
+          "selection_published": 7.199083338491619,
+          "space_selected": 431.58225002116524
+        },
+        "mode": "warm",
+        "ms": 525.5539417266846
+      },
+      {
+        "launch": 3,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 700.8577083179262,
+          "mouse_down_received": 1.2709166621789336,
+          "selection_published": 4.77991666411981,
+          "space_selected": 671.7892499873415
+        },
+        "mode": "warm",
+        "ms": 701.890230178833
+      },
+      {
+        "launch": 3,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 482.35479166032746,
+          "mouse_down_received": 1.3907083484809846,
+          "selection_published": 5.254833347862586,
+          "space_selected": 410.1034166815225
+        },
+        "mode": "warm",
+        "ms": 502.46214866638184
+      },
+      {
+        "launch": 3,
+        "launch_to_click_ms": 1433.7520599365234,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 904.6205416671,
+          "mouse_down_received": 94.9397916556336,
+          "selection_published": 102.69641666673124,
+          "space_selected": 767.330333328573
+        },
+        "mode": "cold",
+        "ms": 2875.2219676971436
+      },
+      {
+        "launch": 4,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 1991.5690422058105
+      },
+      {
+        "launch": 4,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 730.9859166562092,
+          "mouse_down_received": 12.44270833558403,
+          "selection_published": 16.818000003695488,
+          "space_selected": 567.7534166607074
+        },
+        "mode": "cold",
+        "ms": 847.3992347717285
+      },
+      {
+        "launch": 4,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 768.7571666610893,
+          "mouse_down_received": 25.918041676050052,
+          "selection_published": 31.397291662869975,
+          "space_selected": 685.5768333480228
+        },
+        "mode": "warm",
+        "ms": 772.1049785614014
+      },
+      {
+        "launch": 4,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 490.0470416469034,
+          "mouse_down_received": 1.5604583313688636,
+          "selection_published": 5.543916660826653,
+          "space_selected": 419.87954164505936
+        },
+        "mode": "warm",
+        "ms": 492.5730228424072
+      },
+      {
+        "launch": 4,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 732.0057916804217,
+          "mouse_down_received": 1.3536250044126064,
+          "selection_published": 5.88125002104789,
+          "space_selected": 664.8916666745208
+        },
+        "mode": "warm",
+        "ms": 800.2989292144775
+      },
+      {
+        "launch": 4,
+        "launch_to_click_ms": 1563.0619525909424,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 918.7279583129566,
+          "mouse_down_received": 80.08274997700937,
+          "selection_published": 87.66070831916295,
+          "space_selected": 757.8599999833386
+        },
+        "mode": "cold",
+        "ms": 2999.2997646331787
+      },
+      {
+        "launch": 5,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 1974.2321968078613
+      },
+      {
+        "launch": 5,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 658.9632916729897,
+          "mouse_down_received": 7.789833325659856,
+          "selection_published": 13.56720834155567,
+          "space_selected": 623.6781666812021
+        },
+        "mode": "cold",
+        "ms": 828.2918930053711
+      },
+      {
+        "launch": 5,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 787.8637083340436,
+          "mouse_down_received": 28.520749998278916,
+          "selection_published": 32.01966668711975,
+          "space_selected": 711.4792916690931
+        },
+        "mode": "warm",
+        "ms": 804.0099143981934
+      },
+      {
+        "launch": 5,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 728.6989583226386,
+          "mouse_down_received": 2.103999984683469,
+          "selection_published": 6.5778333228081465,
+          "space_selected": 674.0467916533817
+        },
+        "mode": "warm",
+        "ms": 741.1880493164062
+      },
+      {
+        "launch": 5,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 750.6657916528638,
+          "mouse_down_received": 1.6854166460689157,
+          "selection_published": 5.67170832073316,
+          "space_selected": 680.3413333254866
+        },
+        "mode": "warm",
+        "ms": 791.1899089813232
+      },
+      {
+        "launch": 5,
+        "launch_to_click_ms": 1518.0439949035645,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 882.6044583402108,
+          "mouse_down_received": 47.994416672736406,
+          "selection_published": 52.68270833767019,
+          "space_selected": 834.0653750055935
+        },
+        "mode": "cold",
+        "ms": 2855.5989265441895
+      },
+      {
+        "launch": 6,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 2128.6661624908447
+      },
+      {
+        "launch": 6,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 700.5033750028815,
+          "mouse_down_received": 40.64620833378285,
+          "selection_published": 47.87120834225789,
+          "space_selected": 597.5923750083894
+        },
+        "mode": "cold",
+        "ms": 1018.0621147155762
+      },
+      {
+        "launch": 6,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 832.2250833443832,
+          "mouse_down_received": 30.401791678741574,
+          "selection_published": 35.17708333674818,
+          "space_selected": 739.958000020124
+        },
+        "mode": "warm",
+        "ms": 842.5869941711426
+      },
+      {
+        "launch": 6,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 519.6092916594353,
+          "mouse_down_received": 3.100291680311784,
+          "selection_published": 6.840624992037192,
+          "space_selected": 444.33195833698846
+        },
+        "mode": "warm",
+        "ms": 521.6629505157471
+      },
+      {
+        "launch": 6,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 723.935291665839,
+          "mouse_down_received": 0.7902916404418647,
+          "selection_published": 4.576499981340021,
+          "space_selected": 656.9351666548755
+        },
+        "mode": "warm",
+        "ms": 789.8528575897217
+      },
+      {
+        "launch": 6,
+        "launch_to_click_ms": 1416.1498546600342,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 842.8214583545923,
+          "mouse_down_received": 47.938000003341585,
+          "selection_published": 52.51579167088494,
+          "space_selected": 670.836875011446
+        },
+        "mode": "cold",
+        "ms": 2769.4129943847656
+      },
+      {
+        "launch": 7,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 1906.203031539917
+      },
+      {
+        "launch": 7,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 734.7643333487213,
+          "mouse_down_received": 40.10675000608899,
+          "selection_published": 44.514750014059246,
+          "space_selected": 631.2479583430104
+        },
+        "mode": "cold",
+        "ms": 911.3967418670654
+      },
+      {
+        "launch": 7,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 769.0483333426528,
+          "mouse_down_received": 29.7300000092946,
+          "selection_published": 34.62420834694058,
+          "space_selected": 694.0512083529029
+        },
+        "mode": "warm",
+        "ms": 804.4707775115967
+      },
+      {
+        "launch": 7,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 731.9771249894984,
+          "mouse_down_received": 1.6176666540559381,
+          "selection_published": 5.136499996297061,
+          "space_selected": 668.6848749814089
+        },
+        "mode": "warm",
+        "ms": 781.0158729553223
+      },
+      {
+        "launch": 7,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 724.7612916689832,
+          "mouse_down_received": 1.2902916641905904,
+          "selection_published": 5.992083344608545,
+          "space_selected": 661.1647083482239
+        },
+        "mode": "warm",
+        "ms": 738.5768890380859
+      },
+      {
+        "launch": 7,
+        "launch_to_click_ms": 1477.9720306396484,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 910.1626250194386,
+          "mouse_down_received": 96.04666667291895,
+          "selection_published": 104.84212500159629,
+          "space_selected": 771.7003750149161
+        },
+        "mode": "cold",
+        "ms": 2932.2168827056885
+      },
+      {
+        "launch": 8,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 2098.877191543579
+      },
+      {
+        "launch": 8,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 715.0555416883435,
+          "mouse_down_received": 8.184958336642012,
+          "selection_published": 13.93729168921709,
+          "space_selected": 612.5740833522286
+        },
+        "mode": "cold",
+        "ms": 844.0792560577393
+      },
+      {
+        "launch": 8,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 730.157333338866,
+          "mouse_down_received": 27.27662501274608,
+          "selection_published": 33.13716666889377,
+          "space_selected": 696.560958342161
+        },
+        "mode": "warm",
+        "ms": 776.7767906188965
+      },
+      {
+        "launch": 8,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 706.1429583409335,
+          "mouse_down_received": 0.8402083185501397,
+          "selection_published": 5.013041663914919,
+          "space_selected": 671.1472916649655
+        },
+        "mode": "warm",
+        "ms": 769.2339420318604
+      },
+      {
+        "launch": 8,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 482.1606666664593,
+          "mouse_down_received": 1.946916658198461,
+          "selection_published": 6.765166646800935,
+          "space_selected": 411.5978749759961
+        },
+        "mode": "warm",
+        "ms": 496.84596061706543
+      },
+      {
+        "launch": 8,
+        "launch_to_click_ms": 1472.2321033477783,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 897.2163333382923,
+          "mouse_down_received": 206.73179166624323,
+          "selection_published": 211.60458333906718,
+          "space_selected": 804.9005833163392
+        },
+        "mode": "cold",
+        "ms": 2904.8569202423096
+      },
+      {
+        "launch": 9,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 2088.94681930542
+      },
+      {
+        "launch": 9,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 699.1336666687857,
+          "mouse_down_received": 8.583291666582227,
+          "selection_published": 14.179250021697953,
+          "space_selected": 561.0250833560713
+        },
+        "mode": "cold",
+        "ms": 842.4661159515381
+      },
+      {
+        "launch": 9,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 720.1234999811277,
+          "mouse_down_received": 26.819541642908007,
+          "selection_published": 32.45620831148699,
+          "space_selected": 687.5769583275542
+        },
+        "mode": "warm",
+        "ms": 795.1719760894775
+      },
+      {
+        "launch": 9,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 698.8688750134315,
+          "mouse_down_received": 2.0267500076442957,
+          "selection_published": 6.773958331905305,
+          "space_selected": 670.9677500184625
+        },
+        "mode": "warm",
+        "ms": 765.8209800720215
+      },
+      {
+        "launch": 9,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 682.2307499824092,
+          "mouse_down_received": 1.4936666702851653,
+          "selection_published": 7.0154583372641355,
+          "space_selected": 655.791291675996
+        },
+        "mode": "warm",
+        "ms": 733.4339618682861
+      },
+      {
+        "launch": 9,
+        "launch_to_click_ms": 1517.712116241455,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 833.4605416748673,
+          "mouse_down_received": 136.92045834613964,
+          "selection_published": 141.47583334124647,
+          "space_selected": 783.8004166842438
+        },
+        "mode": "cold",
+        "ms": 2895.2901363372803
+      },
+      {
+        "launch": 10,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 1894.9389457702637
+      },
+      {
+        "launch": 10,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 664.7666666831356,
+          "mouse_down_received": 8.693166688317433,
+          "selection_published": 13.32891668425873,
+          "space_selected": 625.1800833560992
+        },
+        "mode": "cold",
+        "ms": 838.7980461120605
+      },
+      {
+        "launch": 10,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 553.8331250136252,
+          "mouse_down_received": 1.0641250119078904,
+          "selection_published": 5.08779168012552,
+          "space_selected": 431.4693750056904
+        },
+        "mode": "warm",
+        "ms": 574.4650363922119
+      },
+      {
+        "launch": 10,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 729.7307499975432,
+          "mouse_down_received": 0.8786249964032322,
+          "selection_published": 8.642708329716697,
+          "space_selected": 676.3029583380558
+        },
+        "mode": "warm",
+        "ms": 732.978105545044
+      },
+      {
+        "launch": 10,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 756.4397499954794,
+          "mouse_down_received": 26.78170832223259,
+          "selection_published": 31.490499997744337,
+          "space_selected": 695.7432916678954
+        },
+        "mode": "warm",
+        "ms": 760.0369453430176
+      },
+      {
+        "launch": 10,
+        "launch_to_click_ms": 1667.8850650787354,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 918.62250000122,
+          "mouse_down_received": 99.44275001180358,
+          "selection_published": 107.47412499040365,
+          "space_selected": 760.4034166724887
+        },
+        "mode": "cold",
+        "ms": 3131.024122238159
+      }
+    ],
+    "candidate": [
+      {
+        "launch": 1,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 5414.125919342041
+      },
+      {
+        "launch": 1,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 293.5228749993257,
+          "mouse_down_received": 10.191624984145164,
+          "selection_published": 14.166041655698791,
+          "space_selected": 254.01012500515208
+        },
+        "mode": "cold",
+        "ms": 674.4468212127686
+      },
+      {
+        "launch": 1,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 59.06716667232104,
+          "mouse_down_received": 4.995875002350658,
+          "selection_published": 7.443624985171482,
+          "space_selected": 47.345500002847984
+        },
+        "mode": "warm",
+        "ms": 146.1632251739502
+      },
+      {
+        "launch": 1,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 86.23429166618735,
+          "mouse_down_received": 0.34358332050032914,
+          "selection_published": 2.911708317697048,
+          "space_selected": 60.80324997310527
+        },
+        "mode": "warm",
+        "ms": 138.5037899017334
+      },
+      {
+        "launch": 1,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 76.63287501782179,
+          "mouse_down_received": 0.6472916866187006,
+          "selection_published": 3.8726666825823486,
+          "space_selected": 46.11670834128745
+        },
+        "mode": "warm",
+        "ms": 108.79087448120117
+      },
+      {
+        "launch": 1,
+        "launch_to_click_ms": 1356.7237854003906,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 479.6268749923911,
+          "selection_published": 41.02020832942799,
+          "space_selected": 408.2662083383184
+        },
+        "mode": "cold",
+        "ms": 2258.802652359009
+      },
+      {
+        "launch": 2,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 2013.8299465179443
+      },
+      {
+        "launch": 2,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 209.33524999418296,
+          "mouse_down_received": 4.09541666158475,
+          "selection_published": 7.783791661495343,
+          "space_selected": 173.98637501173653
+        },
+        "mode": "cold",
+        "ms": 377.9561519622803
+      },
+      {
+        "launch": 2,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 93.61812498536892,
+          "mouse_down_received": 13.869749993318692,
+          "selection_published": 16.233541653491557,
+          "space_selected": 72.55645832628943
+        },
+        "mode": "warm",
+        "ms": 97.74899482727051
+      },
+      {
+        "launch": 2,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 95.72204167488962,
+          "mouse_down_received": 0.9479166765231639,
+          "selection_published": 3.176666679792106,
+          "space_selected": 78.05325000663288
+        },
+        "mode": "warm",
+        "ms": 134.89103317260742
+      },
+      {
+        "launch": 2,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 165.78516666777432,
+          "mouse_down_received": 1.5967083163559437,
+          "selection_published": 4.361666651675478,
+          "space_selected": 141.0513749870006
+        },
+        "mode": "warm",
+        "ms": 202.98194885253906
+      },
+      {
+        "launch": 2,
+        "launch_to_click_ms": 1367.581844329834,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 436.0273749916814,
+          "selection_published": 10.316458326997235,
+          "space_selected": 220.8211666729767
+        },
+        "mode": "cold",
+        "ms": 2042.119026184082
+      },
+      {
+        "launch": 3,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 1835.618257522583
+      },
+      {
+        "launch": 3,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 242.3797916562762,
+          "mouse_down_received": 2.362333325436339,
+          "selection_published": 7.7871666580904275,
+          "space_selected": 191.24204164836556
+        },
+        "mode": "cold",
+        "ms": 404.7510623931885
+      },
+      {
+        "launch": 3,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 65.87887500063516,
+          "mouse_down_received": 2.1759166847914457,
+          "selection_published": 4.788375023053959,
+          "space_selected": 51.799000008031726
+        },
+        "mode": "warm",
+        "ms": 68.81904602050781
+      },
+      {
+        "launch": 3,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 90.91599998646416,
+          "mouse_down_received": 6.2831666436977684,
+          "selection_published": 9.070250001968816,
+          "space_selected": 69.61362497531809
+        },
+        "mode": "warm",
+        "ms": 186.95402145385742
+      },
+      {
+        "launch": 3,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 64.18100002338178,
+          "mouse_down_received": 0.9303750121034682,
+          "selection_published": 3.6108750209677964,
+          "space_selected": 37.83204167848453
+        },
+        "mode": "warm",
+        "ms": 115.65208435058594
+      },
+      {
+        "launch": 3,
+        "launch_to_click_ms": 1450.5081176757812,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 435.37783331703395,
+          "selection_published": 29.878999979700893,
+          "space_selected": 401.79095830535516
+        },
+        "mode": "cold",
+        "ms": 2415.570020675659
+      },
+      {
+        "launch": 4,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 2007.063865661621
+      },
+      {
+        "launch": 4,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 213.75620833714493,
+          "mouse_down_received": 2.4276250042021275,
+          "selection_published": 5.125083320308477,
+          "space_selected": 179.52766668167897
+        },
+        "mode": "cold",
+        "ms": 358.10303688049316
+      },
+      {
+        "launch": 4,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 94.44316665758379,
+          "mouse_down_received": 2.6155416562687606,
+          "selection_published": 5.364999989978969,
+          "space_selected": 72.277541650692
+        },
+        "mode": "warm",
+        "ms": 95.40200233459473
+      },
+      {
+        "launch": 4,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 96.82141669327393,
+          "mouse_down_received": 2.115000010235235,
+          "selection_published": 5.609666666714475,
+          "space_selected": 71.62937501561828
+        },
+        "mode": "warm",
+        "ms": 104.5689582824707
+      },
+      {
+        "launch": 4,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 52.316624991362914,
+          "mouse_down_received": 0.840833323309198,
+          "selection_published": 3.6740416835527867,
+          "space_selected": 26.545125001575798
+        },
+        "mode": "warm",
+        "ms": 62.24393844604492
+      },
+      {
+        "launch": 4,
+        "launch_to_click_ms": 1441.1747455596924,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 461.3742916844785,
+          "selection_published": 31.622791691916063,
+          "space_selected": 441.31658333935775
+        },
+        "mode": "cold",
+        "ms": 2381.751775741577
+      },
+      {
+        "launch": 5,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 2031.6619873046875
+      },
+      {
+        "launch": 5,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 265.22850000765175,
+          "mouse_down_received": 2.7432916685938835,
+          "selection_published": 5.407416669186205,
+          "space_selected": 197.58687500143424
+        },
+        "mode": "cold",
+        "ms": 388.6370658874512
+      },
+      {
+        "launch": 5,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 99.62299998733215,
+          "mouse_down_received": 14.844166667899117,
+          "selection_published": 16.86445833183825,
+          "space_selected": 74.08558332826942
+        },
+        "mode": "warm",
+        "ms": 107.66720771789551
+      },
+      {
+        "launch": 5,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 83.28045831876807,
+          "mouse_down_received": 0.597250007558614,
+          "selection_published": 3.196666657458991,
+          "space_selected": 45.527166657848284
+        },
+        "mode": "warm",
+        "ms": 107.16104507446289
+      },
+      {
+        "launch": 5,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 51.36141664115712,
+          "mouse_down_received": 1.1034583149012178,
+          "selection_published": 4.7072083107195795,
+          "space_selected": 30.695291643496603
+        },
+        "mode": "warm",
+        "ms": 54.82006072998047
+      },
+      {
+        "launch": 5,
+        "launch_to_click_ms": 1360.1222038269043,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 416.09137499472126,
+          "selection_published": 29.823916673194617,
+          "space_selected": 379.8335833416786
+        },
+        "mode": "cold",
+        "ms": 2397.918939590454
+      },
+      {
+        "launch": 6,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 1972.7892875671387
+      },
+      {
+        "launch": 6,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 220.7629166659899,
+          "mouse_down_received": 2.8643749828916043,
+          "selection_published": 5.672333325492218,
+          "space_selected": 189.39154164399952
+        },
+        "mode": "cold",
+        "ms": 371.1569309234619
+      },
+      {
+        "launch": 6,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 94.98441667528823,
+          "mouse_down_received": 11.129333317512646,
+          "selection_published": 13.959333329694346,
+          "space_selected": 73.53491664980538
+        },
+        "mode": "warm",
+        "ms": 101.95612907409668
+      },
+      {
+        "launch": 6,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 53.81770833628252,
+          "mouse_down_received": 1.490166672738269,
+          "selection_published": 3.7925833312328905,
+          "space_selected": 35.61170835746452
+        },
+        "mode": "warm",
+        "ms": 91.65787696838379
+      },
+      {
+        "launch": 6,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 59.03645831858739,
+          "mouse_down_received": 0.8898749947547913,
+          "selection_published": 4.351041658082977,
+          "space_selected": 33.0496666720137
+        },
+        "mode": "warm",
+        "ms": 70.08600234985352
+      },
+      {
+        "launch": 6,
+        "launch_to_click_ms": 1255.4078102111816,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 468.3084999851417,
+          "selection_published": 42.212250002194196,
+          "space_selected": 398.3777083340101
+        },
+        "mode": "cold",
+        "ms": 2130.5630207061768
+      },
+      {
+        "launch": 7,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 2063.014030456543
+      },
+      {
+        "launch": 7,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 263.34204166778363,
+          "mouse_down_received": 4.162791679846123,
+          "selection_published": 7.208791677840054,
+          "space_selected": 211.21754168416373
+        },
+        "mode": "cold",
+        "ms": 429.92305755615234
+      },
+      {
+        "launch": 7,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 126.07345831929706,
+          "mouse_down_received": 13.578416663222015,
+          "selection_published": 16.29920830600895,
+          "space_selected": 98.03716666647233
+        },
+        "mode": "warm",
+        "ms": 142.6560878753662
+      },
+      {
+        "launch": 7,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 109.25587499514222,
+          "mouse_down_received": 2.6832083240151405,
+          "selection_published": 5.970666650682688,
+          "space_selected": 85.81999997841194
+        },
+        "mode": "warm",
+        "ms": 136.4729404449463
+      },
+      {
+        "launch": 7,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 64.73370833555236,
+          "mouse_down_received": 0.4603333363775164,
+          "selection_published": 3.3474583469796926,
+          "space_selected": 43.182000023080036
+        },
+        "mode": "warm",
+        "ms": 89.01786804199219
+      },
+      {
+        "launch": 7,
+        "launch_to_click_ms": 1357.6600551605225,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 506.89616668387316,
+          "selection_published": 44.01366668753326,
+          "space_selected": 439.6794583299197
+        },
+        "mode": "cold",
+        "ms": 2302.677869796753
+      },
+      {
+        "launch": 8,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 2093.4250354766846
+      },
+      {
+        "launch": 8,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 205.7843749935273,
+          "mouse_down_received": 2.761249983450398,
+          "selection_published": 5.683750001480803,
+          "space_selected": 181.73774998285808
+        },
+        "mode": "cold",
+        "ms": 398.1609344482422
+      },
+      {
+        "launch": 8,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 78.21362500544637,
+          "mouse_down_received": 3.366124990861863,
+          "selection_published": 7.095999986631796,
+          "space_selected": 57.19304166268557
+        },
+        "mode": "warm",
+        "ms": 84.75279808044434
+      },
+      {
+        "launch": 8,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 70.75475002056919,
+          "mouse_down_received": 10.094333352753893,
+          "selection_published": 13.763416674919426,
+          "space_selected": 57.94545833487064
+        },
+        "mode": "warm",
+        "ms": 117.97189712524414
+      },
+      {
+        "launch": 8,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 72.1800000173971,
+          "mouse_down_received": 4.559875000268221,
+          "selection_published": 7.3988333460874856,
+          "space_selected": 36.44933333271183
+        },
+        "mode": "warm",
+        "ms": 166.48006439208984
+      },
+      {
+        "launch": 8,
+        "launch_to_click_ms": 1354.2189598083496,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 490.7107499893755,
+          "selection_published": 45.277625002199784,
+          "space_selected": 426.12737498711795
+        },
+        "mode": "cold",
+        "ms": 2244.636058807373
+      },
+      {
+        "launch": 9,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 1928.6680221557617
+      },
+      {
+        "launch": 9,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 265.7445416552946,
+          "mouse_down_received": 2.206499979365617,
+          "selection_published": 5.710666649974883,
+          "space_selected": 192.1010416408535
+        },
+        "mode": "cold",
+        "ms": 383.8808536529541
+      },
+      {
+        "launch": 9,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 90.11825002380647,
+          "mouse_down_received": 12.28120835730806,
+          "selection_published": 14.950083335861564,
+          "space_selected": 75.33162500476465
+        },
+        "mode": "warm",
+        "ms": 97.00584411621094
+      },
+      {
+        "launch": 9,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 48.170916677918285,
+          "mouse_down_received": 0.6609999982174486,
+          "selection_published": 2.8552500007208437,
+          "space_selected": 33.62850000848994
+        },
+        "mode": "warm",
+        "ms": 53.967952728271484
+      },
+      {
+        "launch": 9,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 55.616666679270566,
+          "mouse_down_received": 0.3440833243075758,
+          "selection_published": 2.66754167387262,
+          "space_selected": 28.498250001575798
+        },
+        "mode": "warm",
+        "ms": 99.0450382232666
+      },
+      {
+        "launch": 9,
+        "launch_to_click_ms": 1343.203067779541,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 423.20374998962507,
+          "selection_published": 28.47158332588151,
+          "space_selected": 267.35049998387694
+        },
+        "mode": "cold",
+        "ms": 2298.204183578491
+      },
+      {
+        "launch": 10,
+        "metric": "launch_to_page_input",
+        "mode": "cold",
+        "ms": 2207.4689865112305
+      },
+      {
+        "launch": 10,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 265.9014583332464,
+          "mouse_down_received": 3.6904583394061774,
+          "selection_published": 6.930000003194436,
+          "space_selected": 235.61483333469369
+        },
+        "mode": "cold",
+        "ms": 523.5588550567627
+      },
+      {
+        "launch": 10,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 103.38566667633131,
+          "mouse_down_received": 9.891374997096136,
+          "selection_published": 14.09020833671093,
+          "space_selected": 77.10429167491384
+        },
+        "mode": "warm",
+        "ms": 139.9672031402588
+      },
+      {
+        "launch": 10,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 134.89512499654666,
+          "mouse_down_received": 2.5386250053998083,
+          "selection_published": 4.742666671518236,
+          "space_selected": 121.58970834570937
+        },
+        "mode": "warm",
+        "ms": 253.02505493164062
+      },
+      {
+        "launch": 10,
+        "metric": "space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 55.10966668953188,
+          "mouse_down_received": 0.5657500005327165,
+          "selection_published": 2.8737916727550328,
+          "space_selected": 40.14370834920555
+        },
+        "mode": "warm",
+        "ms": 58.41207504272461
+      },
+      {
+        "launch": 10,
+        "launch_to_click_ms": 1329.0557861328125,
+        "metric": "launch_then_space_to_page_input",
+        "milestones_ms": {
+          "document_focused": 409.3623750086408,
+          "mouse_down_received": 21.35825000004843,
+          "selection_published": 25.548875011736527,
+          "space_selected": 332.19545835163444
+        },
+        "mode": "cold",
+        "ms": 2298.4697818756104
+      }
+    ]
+  }
+}

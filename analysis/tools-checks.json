@@ -1,0 +1,63 @@
+{
+  "checks": [
+    {
+      "name": "Tools is an enabled global chip on the start page and searchable in the palette",
+      "passed": true
+    },
+    {
+      "name": "Tools follows the URL QR shortcut and coexists with page tools on a selected tab",
+      "passed": true
+    },
+    {
+      "artifacts": [
+        "tools-checks.qr.png"
+      ],
+      "name": "The native editor renders a scannable multiline UTF-8 QR code",
+      "passed": true
+    },
+    {
+      "name": "The copied QR image decodes to the exact input",
+      "passed": true
+    },
+    {
+      "name": "Oversized input removes the previous QR code and copy action",
+      "passed": true
+    },
+    {
+      "name": "URL encoding copies a component and keeps the input unchanged",
+      "passed": true
+    },
+    {
+      "name": "Invalid percent escapes suppress copying and reset feedback",
+      "passed": true
+    },
+    {
+      "name": "URL decoding restores the original text",
+      "passed": true
+    },
+    {
+      "name": "HTML unescape copies literal markup and decodes only one layer",
+      "passed": true
+    },
+    {
+      "name": "HTML escape operates on the same input",
+      "passed": true
+    },
+    {
+      "name": "Clearing the input clears the preview without presenting a window",
+      "passed": true
+    },
+    {
+      "name": "The URL shortcut still takes the selected tab's complete address",
+      "passed": true
+    },
+    {
+      "name": "Reopening Tools closes the URL card and creates a fresh draft",
+      "passed": true
+    }
+  ],
+  "executable_path": "/Volumes/T7Shield/work/git/ghidra/projects/arc-replica/source/.build/Arc Replica.app/Contents/MacOS/ArcReplica",
+  "executable_sha256": "587c07ba899144f2faec532cf7e796aec43f0a3adde972b732440d62b6353365",
+  "failed": 0,
+  "passed": 13
+}

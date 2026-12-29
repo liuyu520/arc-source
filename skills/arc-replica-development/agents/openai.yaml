@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arc Replica 开发与逆向"
+  short_description: "开发与验收工作区、WebKit 导航、登录和下载，排查侧栏自己收起，复测高频交互及原版 Arc 链接去重"
+  default_prompt: "使用 $arc-replica-development 开发或验收当前功能，按任务索引复用现有实现和隔离夹具，从用户实际入口验证结果。"

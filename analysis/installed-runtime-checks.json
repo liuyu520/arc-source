@@ -1,0 +1,304 @@
+{
+  "checks": [
+    {
+      "name": "Every command has exactly one definition",
+      "passed": true
+    },
+    {
+      "name": "A build with a browser provisioning profile has the effective passkey entitlement",
+      "passed": true
+    },
+    {
+      "name": "Local build cannot issue a browser passkey request",
+      "passed": true
+    },
+    {
+      "name": "The application menu opens Settings with the system AutoFill action enabled",
+      "passed": true
+    },
+    {
+      "name": "Settings offers the Passwords app when it is installed",
+      "passed": true
+    },
+    {
+      "name": "The passkey permission button reflects the running browser's authorization state",
+      "passed": true
+    },
+    {
+      "name": "Settings exposes the Profile archive picker and its help",
+      "passed": true
+    },
+    {
+      "name": "Editing another Profile's archive interval preserves the active Space and its timing",
+      "passed": true
+    },
+    {
+      "name": "A shorter archive interval previews its effect before mutation",
+      "passed": true
+    },
+    {
+      "name": "Settings undo restores the archived tab and the former interval",
+      "passed": true
+    },
+    {
+      "name": "Shared command executes the domain mutation",
+      "passed": true
+    },
+    {
+      "name": "A recreated sidebar opens with its scrollbar at the bottom",
+      "passed": true
+    },
+    {
+      "name": "A scrollbar moved during this launch stays where it was put",
+      "passed": true
+    },
+    {
+      "name": "A space visited for the first time also opens at the bottom",
+      "passed": true
+    },
+    {
+      "name": "Returning to a space keeps the scroll position chosen in this launch",
+      "passed": true
+    },
+    {
+      "name": "Restarting the sidebar forgets the in-session scroll position",
+      "passed": true
+    },
+    {
+      "name": "Copy button is immediately to the right of the address bar",
+      "passed": true
+    },
+    {
+      "name": "Clicking the toolbar button copies the complete selected URL",
+      "passed": false
+    },
+    {
+      "name": "A page QR code decodes to the complete URL",
+      "passed": true
+    },
+    {
+      "name": "A page QR code refuses text that cannot fit one symbol",
+      "passed": true
+    },
+    {
+      "name": "The sidebar menu shows a QR code of that tab's current URL at the top right",
+      "passed": true
+    },
+    {
+      "name": "The top-right menu lists the page QR code with the other page actions",
+      "passed": true
+    },
+    {
+      "name": "The top-right menu encodes the selected tab, not another tab's pinned URL",
+      "passed": true
+    },
+    {
+      "name": "An oversized address cannot open a QR code",
+      "passed": true
+    },
+    {
+      "name": "Pinned and Favorites menus copy the complete background link without selecting it",
+      "passed": true
+    },
+    {
+      "name": "Today menu copies the complete background link without selecting it",
+      "passed": true
+    },
+    {
+      "name": "Command-D leaves Favorites and pinned folders alone",
+      "passed": true
+    },
+    {
+      "name": "Command-D dispatches through the app menu",
+      "passed": true
+    },
+    {
+      "name": "Command-D moves the selected Today tab to Pinned without changing its identity or URL",
+      "passed": true
+    },
+    {
+      "name": "The shortcut-pinned tab has the Pinned sidebar menu",
+      "passed": true
+    },
+    {
+      "name": "Clicking a background pinned tab's close target closes its page and keeps the pin",
+      "passed": true
+    },
+    {
+      "name": "The closed pinned tab offers the context-menu unpin hint",
+      "passed": true
+    },
+    {
+      "name": "Undo restores the suspended pin in place without changing the reading tab",
+      "passed": true
+    },
+    {
+      "name": "Type Travel previews without navigation and reveals the confirmed folder tab",
+      "passed": true
+    },
+    {
+      "name": "Reopening the pinned page restores its sidebar close button",
+      "passed": true
+    },
+    {
+      "name": "Reopening the pinned tab removes the unpin hint",
+      "passed": true
+    },
+    {
+      "name": "Confirmed search scrolls the offscreen tab into the sidebar hit area",
+      "passed": true
+    },
+    {
+      "name": "Clicking a background Today tab's close target archives that tab",
+      "passed": true
+    },
+    {
+      "name": "Little window is owned by one coordinator",
+      "passed": true
+    },
+    {
+      "name": "Little window uses its captured profile data store",
+      "passed": true
+    },
+    {
+      "name": "Little search remains in the source profile after a Space switch",
+      "passed": true
+    },
+    {
+      "name": "Little promotion opens in its original profile",
+      "passed": true
+    },
+    {
+      "name": "Little promotion selects a matching Space",
+      "passed": true
+    },
+    {
+      "name": "Closing Little releases the coordinator entry",
+      "passed": true
+    },
+    {
+      "name": "Closing Little detaches delegates and observations",
+      "passed": true
+    },
+    {
+      "name": "Disposal is idempotent and clears store ownership",
+      "passed": true
+    },
+    {
+      "name": "Closed Little window is deallocated",
+      "passed": true
+    },
+    {
+      "name": "Closed Little web controller is deallocated",
+      "passed": true
+    },
+    {
+      "name": "Repeated Little open/close leaves no retained sessions",
+      "passed": true
+    },
+    {
+      "name": "Peek promotion preserves its originating profile",
+      "passed": true
+    },
+    {
+      "name": "Cache retains the same controller for every visible split pane",
+      "passed": true
+    },
+    {
+      "name": "Evicted warm controllers are explicitly disposed",
+      "passed": true
+    },
+    {
+      "name": "Visible panes use the correct profile after eviction",
+      "passed": true
+    },
+    {
+      "name": "Identity cache invalidates after a state mutation",
+      "passed": true
+    },
+    {
+      "name": "Sidebar cache invalidates after a state mutation",
+      "passed": true
+    },
+    {
+      "name": "Context command targets its captured tab",
+      "passed": true
+    },
+    {
+      "name": "Change Icon is scoped to existing pinned tabs and Favorites",
+      "passed": true
+    },
+    {
+      "name": "Choosing a symbol in the sheet edits only the right-clicked item",
+      "passed": true
+    },
+    {
+      "name": "Cancelling the image file picker preserves the original icon",
+      "passed": true
+    },
+    {
+      "name": "Cancelling a preset preview leaves the stored icon unchanged",
+      "passed": true
+    },
+    {
+      "name": "Imported image survives file removal and disk reload for favorites, folders and spaces",
+      "passed": true
+    },
+    {
+      "name": "Custom icon renders the thumbnail in color with its aspect ratio and transparency",
+      "passed": true
+    },
+    {
+      "name": "Unreadable image data cannot become a sidebar icon",
+      "passed": true
+    },
+    {
+      "name": "Reset in the icon sheet restores the site's default icon",
+      "passed": true
+    },
+    {
+      "name": "Custom icon input preserves a full emoji and resolves supported symbol aliases",
+      "passed": true
+    },
+    {
+      "name": "Bulk clear preserves pinned and Favorite items",
+      "passed": true
+    },
+    {
+      "name": "Bulk clear removes all current Today tabs",
+      "passed": true
+    },
+    {
+      "name": "Archive overflow keeps the full new batch and backs up displaced history",
+      "passed": true
+    },
+    {
+      "name": "A later close keeps all entries covered by the Profile's pending undo",
+      "passed": true
+    },
+    {
+      "name": "Undo after rollover restores the remaining 1000 original tabs and preserves later actions",
+      "passed": true
+    },
+    {
+      "name": "Store disposal includes transient renderers",
+      "passed": true
+    },
+    {
+      "name": "Store disposal includes every cached renderer",
+      "passed": true
+    },
+    {
+      "name": "Final snapshot flush completes before disk reload",
+      "passed": true
+    },
+    {
+      "name": "Runtime changes survive disk reload",
+      "passed": true
+    }
+  ],
+  "executable_path": "/Applications/Arc Replica.app/Contents/MacOS/ArcReplica",
+  "executable_sha256": "b153baaa70072f8d7b687cea0509c19ab3e7db4f1dbf413d6be37de8f0513c52",
+  "failed": 1,
+  "passed": 73
+}

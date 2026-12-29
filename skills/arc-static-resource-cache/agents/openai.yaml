@@ -1,0 +1,4 @@
+interface:
+  display_name: "按前缀缓存静态资源"
+  short_description: "让指定网址前缀的 fetch 资源由应用缓存提供，不重复下载"
+  default_prompt: "使用 $arc-static-resource-cache 为指定网址前缀增加或排查静态资源缓存，先说明标签发起的请求仍走 WebKit 自身缓存。"

@@ -1,0 +1,699 @@
+{
+  "checks": [
+    {
+      "name": "Every command has exactly one definition",
+      "passed": true
+    },
+    {
+      "name": "A build with a browser provisioning profile has the effective passkey entitlement",
+      "passed": true
+    },
+    {
+      "name": "Local build cannot issue a browser passkey request",
+      "passed": true
+    },
+    {
+      "name": "The application menu opens Settings with the system AutoFill action enabled",
+      "passed": true
+    },
+    {
+      "name": "Settings offers the Passwords app when it is installed",
+      "passed": true
+    },
+    {
+      "name": "The passkey permission button reflects the running browser's authorization state",
+      "passed": true
+    },
+    {
+      "name": "Settings exposes the Profile archive picker and its help",
+      "passed": true
+    },
+    {
+      "name": "Editing another Profile's archive interval preserves the active Space and its timing",
+      "passed": true
+    },
+    {
+      "name": "A shorter archive interval previews its effect before mutation",
+      "passed": true
+    },
+    {
+      "name": "Settings undo restores the archived tab and the former interval",
+      "passed": true
+    },
+    {
+      "name": "A rule added in Settings paints both sidebar layouts and prefixes the existing Favorite icon",
+      "passed": true
+    },
+    {
+      "name": "Editing a URL style in Settings repaints the existing Favorite",
+      "passed": true
+    },
+    {
+      "name": "A pinned tab drops the URL style when WebKit navigates away",
+      "passed": true
+    },
+    {
+      "name": "Deleting a URL style in Settings clears the existing Favorite",
+      "passed": true
+    },
+    {
+      "name": "Choosing a Space preset repaints the open workspace",
+      "passed": true
+    },
+    {
+      "name": "Applying a custom Space color repaints the same window while Settings is open",
+      "passed": true
+    },
+    {
+      "name": "The shortcut editor displays the selected command's existing key",
+      "passed": true
+    },
+    {
+      "name": "Saving a shortcut updates the installed menu while Settings is open",
+      "passed": true
+    },
+    {
+      "name": "Only the new menu shortcut toggles the sidebar without relaunching",
+      "passed": true
+    },
+    {
+      "name": "Switching Spaces renders their individual colors in the same window",
+      "passed": true
+    },
+    {
+      "name": "The shortcut and custom Space color from Settings survive a disk reload",
+      "passed": true
+    },
+    {
+      "name": "Shared command executes the domain mutation",
+      "passed": true
+    },
+    {
+      "name": "A recreated sidebar opens with its scrollbar at the bottom",
+      "passed": true
+    },
+    {
+      "name": "A scrollbar moved during this launch stays where it was put",
+      "passed": true
+    },
+    {
+      "name": "A space visited for the first time also opens at the bottom",
+      "passed": true
+    },
+    {
+      "name": "Returning to a space keeps the scroll position chosen in this launch",
+      "passed": true
+    },
+    {
+      "name": "Restarting the sidebar forgets the in-session scroll position",
+      "passed": true
+    },
+    {
+      "name": "Dragging the sidebar edge resizes it and keeps the page column",
+      "passed": true
+    },
+    {
+      "name": "Dragging past the sidebar minimum stops at the footer limit",
+      "passed": true
+    },
+    {
+      "name": "Double-clicking the sidebar edge restores the default width",
+      "passed": true
+    },
+    {
+      "name": "Copy button is immediately to the right of the address bar",
+      "passed": true
+    },
+    {
+      "name": "Edit button is immediately to the right of Copy",
+      "passed": true
+    },
+    {
+      "name": "Clicking the toolbar button copies the complete selected URL",
+      "passed": true
+    },
+    {
+      "name": "A page QR code decodes to the complete URL",
+      "passed": true
+    },
+    {
+      "name": "A page QR code refuses text that cannot fit one symbol",
+      "passed": true
+    },
+    {
+      "name": "Sidebar feature rows keep an icon and plain rows do not",
+      "passed": true
+    },
+    {
+      "name": "The sidebar menu shows a QR code of that tab's current URL at the top right",
+      "passed": true
+    },
+    {
+      "name": "The top-right menu lists the page QR code with the other page actions",
+      "passed": true
+    },
+    {
+      "name": "The top-right menu encodes the selected tab, not another tab's pinned URL",
+      "passed": true
+    },
+    {
+      "name": "An oversized address cannot open a QR code",
+      "passed": true
+    },
+    {
+      "name": "The page menu copies the selected tab as a Markdown link",
+      "passed": true
+    },
+    {
+      "name": "Find in the page menu shows the customized shortcut and opens the find bar",
+      "passed": true
+    },
+    {
+      "name": "Page tools zoom and reset the current page, and offer capture and print",
+      "passed": true
+    },
+    {
+      "name": "Changing the regular split direction keeps both tabs open",
+      "passed": true
+    },
+    {
+      "name": "Changing the focused split pane invalidates an open menu's close action",
+      "passed": true
+    },
+    {
+      "name": "The page menu reflects the pin and mute state of the selected tab",
+      "passed": true
+    },
+    {
+      "name": "A favorite offers a move back to Today and cannot be added twice",
+      "passed": true
+    },
+    {
+      "name": "The empty page menu can restore the just-archived tab and keeps browser destinations available",
+      "passed": true
+    },
+    {
+      "name": "The page menu opens the website automation editor with a dictionary preset",
+      "passed": true
+    },
+    {
+      "name": "Saving fills only the dictionary text filter and delivers both editing events without submitting",
+      "passed": true
+    },
+    {
+      "name": "A second site can save its own text and field as a manual-only rule",
+      "passed": true
+    },
+    {
+      "name": "Reopening the page automatically fills a delayed SPA field",
+      "passed": true
+    },
+    {
+      "name": "Leaving the dictionary route invalidates the old fill action",
+      "passed": true
+    },
+    {
+      "name": "Returning to the matching hash route runs the saved rule without a reload",
+      "passed": true
+    },
+    {
+      "name": "Website automation preserves existing input and refuses ambiguous labels",
+      "passed": true
+    },
+    {
+      "name": "The website automation menu can remove its saved rule",
+      "passed": true
+    },
+    {
+      "name": "A manual-only website rule leaves a revisited page empty",
+      "passed": true
+    },
+    {
+      "name": "Button discovery includes disabled controls, ARIA names and unique choices for duplicate labels",
+      "passed": true
+    },
+    {
+      "name": "A wait step accepts a CSS target in the native editor",
+      "passed": true
+    },
+    {
+      "name": "The native page chooser sets the named search button on its step",
+      "passed": true
+    },
+    {
+      "name": "The editor adds, picks, reorders and removes steps and can save without running",
+      "passed": true
+    },
+    {
+      "name": "A manual run waits for an enabled search and visible results and clicks each control once",
+      "passed": true
+    },
+    {
+      "name": "An occupied field stops subsequent automatic clicks",
+      "passed": true
+    },
+    {
+      "name": "Leaving a route during a wait cancels later steps without replaying a previous click",
+      "passed": true
+    },
+    {
+      "name": "An ambiguous click names the failed step and leaves the workflow open for correction",
+      "passed": true
+    },
+    {
+      "name": "A click-only workflow is saved on the source route before its button navigates",
+      "passed": true
+    },
+    {
+      "name": "Pinned and Favorites menus copy the complete background link without selecting it",
+      "passed": true
+    },
+    {
+      "name": "Today menu copies the complete background link without selecting it",
+      "passed": true
+    },
+    {
+      "name": "The sidebar menu copies a Markdown link whose label and destination both escape",
+      "passed": true
+    },
+    {
+      "name": "Tagging background Pinned and Today rows highlights both while leaving the selected Favorite unmarked",
+      "passed": true
+    },
+    {
+      "name": "Favorites can be highlighted and removing a folder tab's Tag clears only that row",
+      "passed": true
+    },
+    {
+      "name": "Command-D leaves Favorites and pinned folders alone",
+      "passed": true
+    },
+    {
+      "name": "Command-D dispatches through the app menu",
+      "passed": true
+    },
+    {
+      "name": "Command-D moves the selected Today tab to Pinned without changing its identity or URL",
+      "passed": true
+    },
+    {
+      "name": "The shortcut-pinned tab has the Pinned sidebar menu",
+      "passed": true
+    },
+    {
+      "name": "Tagged websites stay unloaded during the first part of the delay",
+      "passed": true
+    },
+    {
+      "name": "Tagged websites in a folder, Today, Favorites, a closed pin, and another Space load after one second",
+      "passed": true
+    },
+    {
+      "name": "An untagged page and a tagged blank page are not requested",
+      "passed": true
+    },
+    {
+      "name": "Preloading leaves the selected tab, Space, closed pin, and history alone",
+      "passed": true
+    },
+    {
+      "name": "Tagged pages remain cached after eviction",
+      "passed": true
+    },
+    {
+      "name": "Removing the Tag lets the closed pin leave the cache",
+      "passed": true
+    },
+    {
+      "name": "Clicking a background pinned tab's close target closes its page and keeps the pin",
+      "passed": true
+    },
+    {
+      "name": "The closed pinned tab offers the context-menu unpin hint",
+      "passed": true
+    },
+    {
+      "name": "Undo restores the suspended pin in place without changing the reading tab",
+      "passed": true
+    },
+    {
+      "name": "Type Travel previews without navigation and reveals the confirmed folder tab",
+      "passed": true
+    },
+    {
+      "name": "Reopening the pinned page restores its sidebar close button",
+      "passed": true
+    },
+    {
+      "name": "Reopening the pinned tab removes the unpin hint",
+      "passed": true
+    },
+    {
+      "name": "Confirmed search scrolls the offscreen tab into the sidebar hit area",
+      "passed": true
+    },
+    {
+      "name": "Search reveals a tab inside a collapsed folder above the visible rows",
+      "passed": true
+    },
+    {
+      "name": "Clicking a background Today tab's close target archives that tab",
+      "passed": true
+    },
+    {
+      "name": "Little window is owned by one coordinator",
+      "passed": true
+    },
+    {
+      "name": "Little window uses its captured profile data store",
+      "passed": true
+    },
+    {
+      "name": "Little search remains in the source profile after a Space switch",
+      "passed": true
+    },
+    {
+      "name": "Little promotion opens in its original profile",
+      "passed": true
+    },
+    {
+      "name": "Little promotion selects a matching Space",
+      "passed": true
+    },
+    {
+      "name": "Closing Little releases the coordinator entry",
+      "passed": true
+    },
+    {
+      "name": "Closing Little detaches delegates and observations",
+      "passed": true
+    },
+    {
+      "name": "Disposal is idempotent and clears store ownership",
+      "passed": true
+    },
+    {
+      "name": "Closed Little window is deallocated",
+      "passed": true
+    },
+    {
+      "name": "Closed Little web controller is deallocated",
+      "passed": true
+    },
+    {
+      "name": "Repeated Little open/close leaves no retained sessions",
+      "passed": true
+    },
+    {
+      "name": "Peek promotion preserves its originating profile",
+      "passed": true
+    },
+    {
+      "name": "The page menu rotates the active three-pane group and preserves its widths and the default layout",
+      "passed": true
+    },
+    {
+      "name": "Cache retains the same controller for every visible split pane",
+      "passed": true
+    },
+    {
+      "name": "Evicted warm controllers are explicitly disposed",
+      "passed": true
+    },
+    {
+      "name": "Visible panes use the correct profile after eviction",
+      "passed": true
+    },
+    {
+      "name": "Identity cache invalidates after a state mutation",
+      "passed": true
+    },
+    {
+      "name": "Sidebar cache invalidates after a state mutation",
+      "passed": true
+    },
+    {
+      "name": "Context command targets its captured tab",
+      "passed": true
+    },
+    {
+      "name": "Change Icon is scoped to existing pinned tabs and Favorites",
+      "passed": true
+    },
+    {
+      "name": "Choosing a symbol in the sheet edits only the right-clicked item",
+      "passed": true
+    },
+    {
+      "name": "Cancelling the image file picker preserves the original icon",
+      "passed": true
+    },
+    {
+      "name": "Cancelling a preset preview leaves the stored icon unchanged",
+      "passed": true
+    },
+    {
+      "name": "Imported image survives file removal and disk reload for favorites, folders and spaces",
+      "passed": true
+    },
+    {
+      "name": "Custom icon renders the thumbnail in color with its aspect ratio and transparency",
+      "passed": true
+    },
+    {
+      "name": "Unreadable image data cannot become a sidebar icon",
+      "passed": true
+    },
+    {
+      "name": "Reset in the icon sheet restores the site's default icon",
+      "passed": true
+    },
+    {
+      "name": "Custom icon input preserves a full emoji and resolves supported symbol aliases",
+      "passed": true
+    },
+    {
+      "name": "Bulk clear preserves pinned and Favorite items",
+      "passed": true
+    },
+    {
+      "name": "Bulk clear removes all current Today tabs",
+      "passed": true
+    },
+    {
+      "name": "Archive overflow keeps the full new batch and backs up displaced history",
+      "passed": true
+    },
+    {
+      "name": "A later close keeps all entries covered by the Profile's pending undo",
+      "passed": true
+    },
+    {
+      "name": "Undo after rollover restores the remaining 1000 original tabs and preserves later actions",
+      "passed": true
+    },
+    {
+      "name": "Built-in tracker rules compile and a matching subresource is blocked while the page image loads",
+      "passed": true
+    },
+    {
+      "name": "A real page snapshot is not blank",
+      "passed": true
+    },
+    {
+      "name": "Preview selection exports the blue source pixels at (200.0, 400.0)",
+      "passed": false
+    },
+    {
+      "name": "Annotation hits the selected blue patch at (200.0, 400.0)",
+      "passed": false
+    },
+    {
+      "name": "Preview selection exports the blue source pixels at (600.0, 200.0)",
+      "passed": false
+    },
+    {
+      "name": "Annotation hits the selected blue patch at (600.0, 200.0)",
+      "passed": false
+    },
+    {
+      "name": "Turning blocking off allows the same tracker image",
+      "passed": true
+    },
+    {
+      "name": "A private window keeps its cookie and does not write history or a saved login",
+      "passed": true
+    },
+    {
+      "name": "Private child navigation inherits the opener's cookie and nonpersistent store",
+      "passed": true
+    },
+    {
+      "name": "A private download saves the selected file without recording its source in the session",
+      "passed": true
+    },
+    {
+      "name": "Private navigation leaves normal tabs and history intact",
+      "passed": true
+    },
+    {
+      "name": "The command field takes focus and Tab completes its site keyword",
+      "passed": true
+    },
+    {
+      "name": "Typing terms and pressing Return opens the site-search URL",
+      "passed": true
+    },
+    {
+      "name": "A Little window handles its own Tab while the command bar is open",
+      "passed": true
+    },
+    {
+      "name": "Store disposal includes transient renderers",
+      "passed": true
+    },
+    {
+      "name": "Store disposal includes every cached renderer",
+      "passed": true
+    },
+    {
+      "name": "Final snapshot flush completes before disk reload",
+      "passed": true
+    },
+    {
+      "name": "Runtime changes survive disk reload",
+      "passed": true
+    }
+  ],
+  "executable_path": "/Volumes/T7Shield/work/git/ghidra/projects/arc-replica/source/.build/Arc Replica.app/Contents/MacOS/ArcReplica",
+  "executable_sha256": "3e65c2a405024a3a1a5544a1e917ebb586fe87be231a5c66339e555958e21d69",
+  "failed": 4,
+  "passed": 137,
+  "probe": {
+    "controls": [
+      {
+        "enabled": true,
+        "id": "slider.horizontal.3",
+        "role": "AXMenuButton"
+      },
+      {
+        "enabled": true,
+        "label": "\u641c\u7d22\u4efb\u4f55\u5185\u5bb9, \u2318 T",
+        "role": "AXButton"
+      },
+      {
+        "enabled": true,
+        "id": "sidebar.tab.9F950500-7FF2-47C4-9D7D-A424F43722A2",
+        "label": "New indexed title",
+        "role": "AXButton"
+      },
+      {
+        "enabled": false,
+        "id": "sidebar.scroll",
+        "role": "AXScrollArea"
+      },
+      {
+        "enabled": true,
+        "label": "\u5f52\u6863\u4e0e\u5386\u53f2",
+        "role": "AXButton"
+      },
+      {
+        "enabled": true,
+        "label": "\u5207\u6362\u5230 \u4e2a\u4eba",
+        "role": "AXButton"
+      },
+      {
+        "enabled": true,
+        "id": "briefcase",
+        "label": "\u5207\u6362\u5230 \u5de5\u4f5c",
+        "role": "AXButton"
+      },
+      {
+        "enabled": true,
+        "label": "\u5207\u6362\u5230 Other",
+        "role": "AXButton"
+      },
+      {
+        "enabled": true,
+        "id": "plus",
+        "label": "\u65b0\u5efa Space",
+        "role": "AXButton"
+      },
+      {
+        "enabled": false,
+        "id": "sidebar.resize",
+        "label": "\u8c03\u6574\u4fa7\u680f\u5bbd\u5ea6",
+        "role": "AXSplitter"
+      },
+      {
+        "enabled": false,
+        "id": "command.toggleSidebar",
+        "label": "\u663e\u793a/\u9690\u85cf\u4fa7\u8fb9\u680f",
+        "role": "AXButton"
+      },
+      {
+        "enabled": true,
+        "id": "chevron.left",
+        "label": "\u8fd4\u56de",
+        "role": "AXImage"
+      },
+      {
+        "enabled": true,
+        "id": "chevron.right",
+        "label": "\u524d\u8fdb",
+        "role": "AXImage"
+      },
+      {
+        "enabled": true,
+        "id": "arrow.clockwise",
+        "label": "\u5237\u65b0",
+        "role": "AXImage"
+      },
+      {
+        "enabled": true,
+        "id": "command.address",
+        "label": "\u5730\u5740\u680f",
+        "role": "AXButton"
+      },
+      {
+        "enabled": false,
+        "id": "command.copyLink",
+        "label": "\u590d\u5236\u94fe\u63a5",
+        "role": "AXButton"
+      },
+      {
+        "enabled": false,
+        "id": "command.editAddress",
+        "label": "\u7f16\u8f91\u5730\u5740",
+        "role": "AXButton"
+      },
+      {
+        "enabled": false,
+        "label": "\u6269\u5c55",
+        "role": "AXButton"
+      },
+      {
+        "enabled": false,
+        "id": "command.split",
+        "label": "\u5206\u5c4f",
+        "role": "AXButton"
+      },
+      {
+        "enabled": true,
+        "label": "More",
+        "role": "AXButton"
+      }
+    ],
+    "fieldEditor": false,
+    "firstResponder": "NSWindow",
+    "keyWindow": true,
+    "message": "",
+    "palette": "",
+    "selected": {
+      "id": "D4FE36D7-F7E6-4D70-9FDE-D23D564A829A",
+      "title": "example.test",
+      "url": "https://example.test/search?q=arc%20test"
+    },
+    "sheet": ""
+  }
+}

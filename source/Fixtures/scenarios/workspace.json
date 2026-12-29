@@ -1,0 +1,11 @@
+{
+  "browse": [
+    {"name": "command-bar", "requires": []},
+    {"name": "reload-and-find", "requires": ["command-bar"]},
+    {"name": "second-space", "requires": ["command-bar", "reload-and-find"]},
+    {"name": "address-editor", "requires": ["command-bar", "reload-and-find", "second-space"]}
+  ],
+  "reopen": [
+    {"name": "reopen", "requires": ["address-editor"]}
+  ]
+}

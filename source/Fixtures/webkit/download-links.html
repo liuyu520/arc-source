@@ -1,0 +1,25 @@
+<!doctype html><title>Download links</title>
+                <a id="blob" download="generated.txt" target="_blank">Generated file</a>
+                <a id="data" download="embedded.txt" href="data:text/plain,embedded">Embedded file</a>
+                <a id="attribute" download="explicit.txt" href="/inline.txt">Save inline file</a>
+                <a id="attachment" href="/text-attachment">Server attachment</a>
+                <a id="new-attachment" href="/new-attachment" target="_blank">Open attachment</a>
+                <a id="signed" href="/resolve" referrerpolicy="origin" target="_blank">Download toolkit</a>
+                <a id="command" href="/resolve" referrerpolicy="origin">Open toolkit</a>
+                <a id="peek" href="//localhost:{{PORT}}/peek" referrerpolicy="origin">Preview a download</a>
+                <a id="noreferrer" href="//localhost:{{PORT}}/noreferrer" rel="noreferrer">Private referral</a>
+                <a id="preview" href="//localhost:{{PORT}}/download-links">Preview a page</a>
+                <a id="unresolved" href="sandbox:/mnt/data/example" target="_blank">Unresolved file</a>
+                <a id="existing" href="/two" target="_blank">Open an existing page</a>
+                <a id="stream" href="/protected-download">Streamed file</a>
+                <button id="deferred">Open deferred link</button>
+                <form action="/posted-link" method="post" target="_blank">
+                    <input type="hidden" name="item" value="fixture"><button id="post">Open form</button>
+                </form>
+                <script>
+                document.querySelector('#blob').href = URL.createObjectURL(new Blob(['generated'], {type:'text/plain'}));
+                document.querySelector('#deferred').onclick = () => {
+                    const child = window.open('', '_blank');
+                    if (child) setTimeout(() => { child.location.href = '/two'; }, 0);
+                };
+                </script>

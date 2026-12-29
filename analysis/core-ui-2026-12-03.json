@@ -1,0 +1,212 @@
+{
+  "checked_at": "2026-12-03T10:49:04+08:00",
+  "command": "make core-ui-checks",
+  "app": "Arc Replica",
+  "version": "0.6.2",
+  "build": "8",
+  "configuration": "release",
+  "engine": "WKWebView",
+  "os": "Version 26.6.2 (Build 25G83)",
+  "executable_sha256": "55b5e140e8072d28e004064752d1153514849bc70cec8bbf4012bb606eea04c3",
+  "passed": 327,
+  "failed": 0,
+  "suites": [
+    {
+      "name": "工作区浏览",
+      "report": "workspace-browse-checks.json",
+      "passed": 15,
+      "failed": 0
+    },
+    {
+      "name": "退出和重启恢复",
+      "report": "workspace-reopen-checks.json",
+      "passed": 12,
+      "failed": 0
+    },
+    {
+      "name": "网页集成",
+      "report": "integration-checks.json",
+      "passed": 69,
+      "failed": 0
+    },
+    {
+      "name": "窗口、侧栏和命令",
+      "report": "runtime-ui-checks.json",
+      "passed": 102,
+      "failed": 0
+    },
+    {
+      "name": "登录状态与隔离",
+      "report": "cookie-lifetime-ui-checks.json",
+      "passed": 89,
+      "failed": 0
+    },
+    {
+      "name": "下载",
+      "report": "download-ui-checks.json",
+      "passed": 37,
+      "failed": 0
+    },
+    {
+      "name": "下载中退出",
+      "report": "download-shutdown-checks.json",
+      "passed": 3,
+      "failed": 0
+    }
+  ],
+  "observation": "上轮一次慢 HTTP 退出断言失败，旧夹具在本轮的两次重试和两次直接退出中均未复现，无法追溯首次失败的确切原因。本轮测试由服务端在用户选择前扣住响应，实际关闭最后一个窗口并操作超时弹窗，随后由独立进程检查恢复的标签和登录身份。",
+  "cookie_quit_repetitions": {
+    "completed_at": "2026-12-03T10:48:54+08:00",
+    "rounds": 5,
+    "total_checks": 90,
+    "failed": 0,
+    "stages_per_round": [
+      "retry",
+      "restore-retry",
+      "direct",
+      "restore-direct"
+    ],
+    "runs": [
+      {
+        "round": 1,
+        "stage": "retry",
+        "checks": 6,
+        "seconds": 7.79,
+        "failures": []
+      },
+      {
+        "round": 1,
+        "stage": "restore-retry",
+        "checks": 4,
+        "seconds": 1.11,
+        "failures": []
+      },
+      {
+        "round": 1,
+        "stage": "direct",
+        "checks": 5,
+        "seconds": 6.33,
+        "failures": []
+      },
+      {
+        "round": 1,
+        "stage": "restore-direct",
+        "checks": 3,
+        "seconds": 1.18,
+        "failures": []
+      },
+      {
+        "round": 2,
+        "stage": "retry",
+        "checks": 6,
+        "seconds": 6.58,
+        "failures": []
+      },
+      {
+        "round": 2,
+        "stage": "restore-retry",
+        "checks": 4,
+        "seconds": 1.21,
+        "failures": []
+      },
+      {
+        "round": 2,
+        "stage": "direct",
+        "checks": 5,
+        "seconds": 6.22,
+        "failures": []
+      },
+      {
+        "round": 2,
+        "stage": "restore-direct",
+        "checks": 3,
+        "seconds": 1.19,
+        "failures": []
+      },
+      {
+        "round": 3,
+        "stage": "retry",
+        "checks": 6,
+        "seconds": 6.56,
+        "failures": []
+      },
+      {
+        "round": 3,
+        "stage": "restore-retry",
+        "checks": 4,
+        "seconds": 1.28,
+        "failures": []
+      },
+      {
+        "round": 3,
+        "stage": "direct",
+        "checks": 5,
+        "seconds": 6.22,
+        "failures": []
+      },
+      {
+        "round": 3,
+        "stage": "restore-direct",
+        "checks": 3,
+        "seconds": 1.22,
+        "failures": []
+      },
+      {
+        "round": 4,
+        "stage": "retry",
+        "checks": 6,
+        "seconds": 6.52,
+        "failures": []
+      },
+      {
+        "round": 4,
+        "stage": "restore-retry",
+        "checks": 4,
+        "seconds": 1.09,
+        "failures": []
+      },
+      {
+        "round": 4,
+        "stage": "direct",
+        "checks": 5,
+        "seconds": 6.16,
+        "failures": []
+      },
+      {
+        "round": 4,
+        "stage": "restore-direct",
+        "checks": 3,
+        "seconds": 1.21,
+        "failures": []
+      },
+      {
+        "round": 5,
+        "stage": "retry",
+        "checks": 6,
+        "seconds": 6.56,
+        "failures": []
+      },
+      {
+        "round": 5,
+        "stage": "restore-retry",
+        "checks": 4,
+        "seconds": 1.18,
+        "failures": []
+      },
+      {
+        "round": 5,
+        "stage": "direct",
+        "checks": 5,
+        "seconds": 6.15,
+        "failures": []
+      },
+      {
+        "round": 5,
+        "stage": "restore-direct",
+        "checks": 3,
+        "seconds": 1.22,
+        "failures": []
+      }
+    ]
+  }
+}

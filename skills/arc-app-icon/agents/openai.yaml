@@ -1,0 +1,4 @@
+interface:
+  display_name: "应用图标颜色"
+  short_description: "调整 Dock 图标的绿色底和字母色，绘制与 SVG 共用 strokeColor"
+  default_prompt: "使用 $arc-app-icon 调整应用图标的底色或字母颜色。只改 AppIcon.json 和现有设计检查；用户没要求看到 Dock 变化时不要编译或打包。"

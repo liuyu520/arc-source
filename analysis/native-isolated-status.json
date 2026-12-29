@@ -1,0 +1,29 @@
+{
+  "executable_sha256": "2025c1daedb6f0ec921439dab08dce4f2d4894ae99032be5aeda46cbaf4a0361",
+  "exit_code": 0,
+  "fixture": {
+    "contextDirectory": "Default",
+    "contextIncognito": false,
+    "fixtureCookiePresent": true,
+    "fixtureTitleMatched": true,
+    "preferences_present_after_shutdown": false,
+    "stage": "render",
+    "temporaryProfileEntries": [
+      "User Data"
+    ],
+    "temporaryProfileFilesPresent": false,
+    "title": "ArcCore Native Fixture",
+    "version": "155.0.8059.40",
+    "viewMounted": 1
+  },
+  "fixture_cookie_database_present": true,
+  "framework_api_loaded": true,
+  "framework_version": "155.0.8059.40",
+  "independent_profile_requested": false,
+  "initialization": "fixture_passed",
+  "key_material_exported": false,
+  "profile_isolation_verified": true,
+  "real_arc_profile_requested": false,
+  "temporary_profile_file_count": 187,
+  "test_keychain": true
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "请求头非 Latin-1"
+  short_description: "页面外壳在但接口因中文头值或非法字节失败时，只扩展现有头值兼容脚本"
+  default_prompt: "使用 $arc-request-headers 排查 Type error、「网络异常」或网关通用 400（站点可能显示成「网络拥挤」）。只扩展 headerValueCompatibility，不按域名列例外，不改 Cookie 或登录。"

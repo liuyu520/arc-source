@@ -1,0 +1,75 @@
+{
+  "checks": [
+    {
+      "name": "Timer automatically follows native source edits",
+      "passed": true
+    },
+    {
+      "name": "Automatic follow preserves independent local edits",
+      "passed": true
+    },
+    {
+      "name": "Independent edits create no conflict",
+      "passed": true
+    },
+    {
+      "name": "Concurrent same-field edits surface a conflict",
+      "passed": true
+    },
+    {
+      "name": "Conflict keeps the local value before resolution",
+      "passed": true
+    },
+    {
+      "name": "Unchanged pending conflict does not rewrite the session",
+      "passed": true
+    },
+    {
+      "name": "Native UI conflict resolution adopts Arc value",
+      "passed": true
+    },
+    {
+      "name": "Conflict resolution makes a recoverable backup",
+      "passed": true
+    },
+    {
+      "name": "Disabled following leaves the local workspace alone",
+      "passed": true
+    },
+    {
+      "name": "Re-enabling follows the latest Arc value",
+      "passed": true
+    },
+    {
+      "name": "Malformed source reports a non-destructive error",
+      "passed": true
+    },
+    {
+      "name": "Source recovery clears its transient error",
+      "passed": true
+    },
+    {
+      "name": "Following state survives session reload",
+      "passed": true
+    },
+    {
+      "name": "Saved independent choice disables following on restart",
+      "passed": true
+    },
+    {
+      "name": "Independent session ignores later source changes",
+      "passed": true
+    },
+    {
+      "name": "Independent edits leave source data unchanged",
+      "passed": true
+    },
+    {
+      "name": "Follow validation performs no website navigation",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 17,
+  "executable_sha256": "2394f3e6aea55f9309e5ee27259cbe5c10dff2013b2c0d9c420353291300c162"
+}

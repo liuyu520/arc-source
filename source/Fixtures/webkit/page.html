@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>{{TITLE}}</title>{{ICONS}}{{KEY_PROBE}}
+        <style>body{font:20px system-ui;max-width:650px;margin:80px auto;background:#faf9f5;color:#32303c} a{color:#6554aa} h1{font-weight:600} p{line-height:1.7}</style>
+        <main data-fixture="{{FIXTURE}}" data-user-agent="{{USER_AGENT}}"><p>ARC REPLICA / LIVE WEBKIT</p><h1>{{TITLE}}</h1><p>Arc integration fixture. This document is served over real HTTP from a local test server.</p>
+        <p><a id="next" href="/two">Continue to the next page →</a></p><p><a id="popup" href="/two" target="_blank">Open in a new tab</a></p>{{LOGIN}}
+        <input id="note" aria-label="Fixture note" autocomplete="off" {{NOTE_ATTRS}}>
+        <audio id="tone" loop preload="auto" src="/tone.wav"></audio>
+        <video id="siteMedia" muted></video><script>document.querySelector('#siteMedia').volume = 0.25;</script>
+        <p><button id="toneToggle" type="button" onclick="const a=document.getElementById('tone'); if (a.paused) { a.play().catch(()=>{}); } else { a.pause(); }">Toggle tone</button></p>
+        </main></html>

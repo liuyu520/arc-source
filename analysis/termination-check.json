@@ -1,0 +1,94 @@
+{
+  "checks" : [
+    {
+      "name" : "Design resources load from the packaged application",
+      "passed" : true
+    },
+    {
+      "name" : "Application identity matches bundled Info.plist",
+      "passed" : true
+    },
+    {
+      "name" : "Real HTTP navigation and document title",
+      "passed" : true
+    },
+    {
+      "name" : "Real page DOM",
+      "passed" : true
+    },
+    {
+      "name" : "Native in-page find",
+      "passed" : true
+    },
+    {
+      "name" : "Command-T menu dispatch",
+      "passed" : true
+    },
+    {
+      "name" : "Link navigation",
+      "passed" : true
+    },
+    {
+      "name" : "Native back-forward list",
+      "passed" : true
+    },
+    {
+      "name" : "Boost CSS changes rendered document",
+      "passed" : true
+    },
+    {
+      "name" : "Boost passes CSS as data",
+      "passed" : true
+    },
+    {
+      "name" : "Profile A owns its cookie",
+      "passed" : true
+    },
+    {
+      "name" : "Profile B cookie isolation",
+      "passed" : true
+    },
+    {
+      "name" : "Separate WKWebsiteDataStore identifiers",
+      "passed" : true
+    },
+    {
+      "name" : "Isolation visible inside actual webpage",
+      "passed" : true
+    },
+    {
+      "name" : "Two live split panes",
+      "passed" : true
+    },
+    {
+      "name" : "Split WKWebViews mounted in native window",
+      "passed" : true
+    },
+    {
+      "name" : "Sidebar collapse preserves live content",
+      "passed" : true
+    },
+    {
+      "name" : "Close archives Today and repairs split",
+      "passed" : true
+    },
+    {
+      "name" : "Restart session round trip",
+      "passed" : true
+    },
+    {
+      "name" : "Original local-file tabs render in WebKit",
+      "passed" : true
+    },
+    {
+      "name" : "File page navigation stays within approved directory",
+      "passed" : true
+    }
+  ],
+  "engine" : "WKWebView",
+  "failed" : 0,
+  "fixture" : "http:\/\/127.0.0.1:62706",
+  "os" : "Version 26.6.2 (Build 25G83)",
+  "passed" : 21,
+  "timestamp" : "2026-11-23T00:48:16Z"
+}

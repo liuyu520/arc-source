@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arc Replica 界面绘制"
+  short_description: "用 DesignTokens 统一界面的颜色、圆角、阴影与动效，让自绘的工具栏按钮被辅助功能读到"
+  default_prompt: "使用 $arc-ui-paint 改界面绘制：只用 DesignTokens 里已有的令牌，动效遵从减少动态效果，改动后先构建再跑设计检查和界面检查。"

@@ -1,0 +1,123 @@
+{
+  "controls": [
+    {
+      "enabled": true,
+      "label": "\u641c\u7d22\u4efb\u4f55\u5185\u5bb9, \u2318 T",
+      "role": "AXButton"
+    },
+    {
+      "enabled": true,
+      "id": "square.stack",
+      "label": "square.stack",
+      "role": "AXImage"
+    },
+    {
+      "enabled": false,
+      "id": "sidebar.scroll",
+      "role": "AXScrollArea"
+    },
+    {
+      "enabled": true,
+      "label": "\u5f52\u6863\u4e0e\u5386\u53f2",
+      "role": "AXButton"
+    },
+    {
+      "enabled": true,
+      "id": "sparkles",
+      "label": "\u5207\u6362\u5230 \u4e2a\u4eba",
+      "role": "AXButton"
+    },
+    {
+      "enabled": true,
+      "id": "briefcase",
+      "label": "\u5207\u6362\u5230 \u5de5\u4f5c",
+      "role": "AXButton"
+    },
+    {
+      "enabled": true,
+      "label": "\u5207\u6362\u5230 Download A",
+      "role": "AXButton"
+    },
+    {
+      "enabled": true,
+      "label": "\u5207\u6362\u5230 Download B",
+      "role": "AXButton"
+    },
+    {
+      "enabled": true,
+      "id": "plus",
+      "label": "\u65b0\u5efa Space",
+      "role": "AXButton"
+    },
+    {
+      "enabled": false,
+      "id": "sidebar.resize",
+      "label": "\u8c03\u6574\u4fa7\u680f\u5bbd\u5ea6",
+      "role": "AXSplitter"
+    },
+    {
+      "enabled": false,
+      "id": "command.toggleSidebar",
+      "label": "\u663e\u793a/\u9690\u85cf\u4fa7\u8fb9\u680f",
+      "role": "AXButton"
+    },
+    {
+      "enabled": true,
+      "id": "chevron.left",
+      "label": "\u8fd4\u56de",
+      "role": "AXImage"
+    },
+    {
+      "enabled": true,
+      "id": "chevron.right",
+      "label": "\u524d\u8fdb",
+      "role": "AXImage"
+    },
+    {
+      "enabled": true,
+      "id": "arrow.clockwise",
+      "label": "\u5237\u65b0",
+      "role": "AXImage"
+    },
+    {
+      "enabled": true,
+      "id": "command.address",
+      "label": "\u5730\u5740\u680f",
+      "role": "AXButton"
+    },
+    {
+      "enabled": false,
+      "id": "command.copyLink",
+      "label": "\u590d\u5236\u94fe\u63a5",
+      "role": "AXButton"
+    },
+    {
+      "enabled": false,
+      "id": "command.editAddress",
+      "label": "\u7f16\u8f91\u5730\u5740",
+      "role": "AXButton"
+    },
+    {
+      "enabled": false,
+      "label": "\u6269\u5c55",
+      "role": "AXButton"
+    },
+    {
+      "enabled": false,
+      "id": "command.split",
+      "label": "\u5206\u5c4f",
+      "role": "AXButton"
+    },
+    {
+      "enabled": true,
+      "label": "More",
+      "role": "AXButton"
+    }
+  ],
+  "fieldEditor": false,
+  "firstResponder": "NSWindow",
+  "keyWindow": true,
+  "message": "",
+  "palette": "",
+  "sheet": ""
+}

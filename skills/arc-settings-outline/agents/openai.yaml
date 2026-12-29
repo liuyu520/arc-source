@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arc Replica 设置章节与目录"
+  short_description: "给设置页加设置、调整章节与目录搜索，并为设置目录补界面检查"
+  default_prompt: "使用 $arc-settings-outline 改设置页：先定章节和作用范围，控件留在资料库的 sheet 里，改动后先构建再跑界面检查。"

@@ -1,0 +1,29 @@
+{
+  "requests": [
+    {
+      "authorized": true,
+      "range_offset": 0,
+      "payload_bytes": 1048576
+    },
+    {
+      "authorized": true,
+      "range_offset": 36864,
+      "payload_bytes": 1048576
+    },
+    {
+      "authorized": true,
+      "range_offset": 0,
+      "payload_bytes": 1048576
+    },
+    {
+      "authorized": true,
+      "range_offset": 0,
+      "payload_bytes": 1048576
+    },
+    {
+      "authorized": true,
+      "range_offset": 24576,
+      "payload_bytes": 1048576
+    }
+  ]
+}

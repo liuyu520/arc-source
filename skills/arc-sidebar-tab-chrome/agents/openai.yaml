@@ -1,0 +1,4 @@
+interface:
+  display_name: "侧栏选中与 Tag"
+  short_description: "选中底是列表共用、逐行滑动的一块，Tag 用行内胶囊加淡出的暖色，标题旁有「已标记 N」开关"
+  default_prompt: "使用 $arc-sidebar-tab-chrome 调整左侧标签的选中态、滑动的选中底、Tag 和「已标记」开关。只扩展现有浅槽、胶囊、暖色、开关和取样；用户没要求看到窗口时不要编译或打包。"

@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {
+      "name": "Real HTTP download starts in the source profile",
+      "passed": true
+    },
+    {
+      "name": "Actual app quit waits for the session write",
+      "passed": true
+    },
+    {
+      "name": "Actual app quit preserves a resumable download",
+      "passed": true
+    }
+  ],
+  "executable_path": "/Volumes/T7Shield/work/git/ghidra/projects/arc-replica/source/.build/Arc Replica.app/Contents/MacOS/ArcReplica",
+  "executable_sha256": "96f4702fc1a89f078df314008e2df5b7bd27cc9ca07d1e3d443c81a5c69095b3",
+  "failed": 0,
+  "passed": 3,
+  "run_id": "9de4bf20-d14b-4bd1-b45f-c38dc06e4408"
+}

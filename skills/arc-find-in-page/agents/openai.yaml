@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arc 页内查找"
+  short_description: "维护右上角查找栏、⌘F 重聚焦、三分钟闲置关闭和查找结果导航"
+  default_prompt: "使用 $arc-find-in-page 排查点击网页后再按 ⌘F 无法输入的问题，复用现有查找命令，验证焦点、原搜索词和闲置计时。"

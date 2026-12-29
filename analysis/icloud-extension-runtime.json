@@ -1,0 +1,143 @@
+{
+  "checks": [
+    {
+      "name": "Every command has exactly one definition",
+      "passed": true
+    },
+    {
+      "name": "A build with a browser provisioning profile has the effective passkey entitlement",
+      "passed": true
+    },
+    {
+      "name": "Local build cannot issue a browser passkey request",
+      "passed": true
+    },
+    {
+      "name": "The application menu opens Settings with the system AutoFill action enabled",
+      "passed": true
+    },
+    {
+      "name": "Settings offers the Passwords app when it is installed",
+      "passed": true
+    },
+    {
+      "name": "The passkey permission button reflects the running browser's authorization state",
+      "passed": true
+    },
+    {
+      "name": "Shared command executes the domain mutation",
+      "passed": true
+    },
+    {
+      "name": "Little window is owned by one coordinator",
+      "passed": true
+    },
+    {
+      "name": "Little window uses its captured profile data store",
+      "passed": true
+    },
+    {
+      "name": "Little search remains in the source profile after a Space switch",
+      "passed": true
+    },
+    {
+      "name": "Little promotion opens in its original profile",
+      "passed": true
+    },
+    {
+      "name": "Little promotion selects a matching Space",
+      "passed": true
+    },
+    {
+      "name": "Closing Little releases the coordinator entry",
+      "passed": true
+    },
+    {
+      "name": "Closing Little detaches delegates and observations",
+      "passed": true
+    },
+    {
+      "name": "Disposal is idempotent and clears store ownership",
+      "passed": true
+    },
+    {
+      "name": "Closed Little window is deallocated",
+      "passed": true
+    },
+    {
+      "name": "Closed Little web controller is deallocated",
+      "passed": true
+    },
+    {
+      "name": "Repeated Little open/close leaves no retained sessions",
+      "passed": true
+    },
+    {
+      "name": "Peek promotion preserves its originating profile",
+      "passed": true
+    },
+    {
+      "name": "Cache retains the same controller for every visible split pane",
+      "passed": true
+    },
+    {
+      "name": "Evicted warm controllers are explicitly disposed",
+      "passed": true
+    },
+    {
+      "name": "Visible panes use the correct profile after eviction",
+      "passed": true
+    },
+    {
+      "name": "Identity cache invalidates after a state mutation",
+      "passed": true
+    },
+    {
+      "name": "Sidebar cache invalidates after a state mutation",
+      "passed": true
+    },
+    {
+      "name": "Context command targets its captured tab",
+      "passed": true
+    },
+    {
+      "name": "Bulk clear preserves pinned and Favorite items",
+      "passed": true
+    },
+    {
+      "name": "Bulk clear removes all current Today tabs",
+      "passed": true
+    },
+    {
+      "name": "Store disposal includes transient renderers",
+      "passed": true
+    },
+    {
+      "name": "Store disposal includes every cached renderer",
+      "passed": true
+    },
+    {
+      "name": "Final snapshot flush completes before disk reload",
+      "passed": true
+    },
+    {
+      "name": "Runtime changes survive disk reload",
+      "passed": true
+    },
+    {
+      "name": "Official iCloud Passwords background and popup document load in isolated WebKit",
+      "passed": true
+    },
+    {
+      "name": "The extension can observe completed navigation with its requested permission",
+      "passed": true
+    },
+    {
+      "name": "WebKit supplies webNavigation.onTabReplaced used by iCloud Passwords 3.4.0",
+      "passed": false
+    }
+  ],
+  "executable_sha256": "c5d068a1456c669808f2a32ff1fdeef97e24df391b5de0db68d4fcce6c9ac283",
+  "failed": 1,
+  "passed": 33
+}

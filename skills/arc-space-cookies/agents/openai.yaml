@@ -1,0 +1,4 @@
+interface:
+  display_name: "按 Space 隔离 Cookie"
+  short_description: "按 Profile 管理隔离网站，排查设置入口缺失、重复和跨 Space 串号"
+  default_prompt: "使用 $arc-space-cookies 排查为什么设置里只看到登录 Cookie 续期，并核对指定网站在不同 Space 的隔离规则。"

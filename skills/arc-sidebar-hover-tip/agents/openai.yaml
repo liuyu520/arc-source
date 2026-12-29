@@ -1,0 +1,4 @@
+interface:
+  display_name: "侧栏悬浮提示"
+  short_description: "左侧标签、收藏格、分屏组和悬停预览先写标题，再写域名，不写完整网址"
+  default_prompt: "使用 $arc-sidebar-hover-tip 调整左侧导航的悬浮提示，让它显示域名而不是完整网址。只扩展现有的 SidebarHoverTip、行上的 help 和悬停预览卡片；用户没要求看到窗口时不要编译或打包。"

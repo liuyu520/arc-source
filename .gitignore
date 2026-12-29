@@ -1,0 +1,38 @@
+.tools/
+source/.build/
+analysis/Arc.arm64
+analysis/ghidra/
+analysis/*-session.json*
+analysis/*.pid
+analysis/preview.log
+**/__pycache__/
+.DS_Store
+._*
+
+# generated logs and process files
+*.log
+*.pid
+
+# build drop directory and decompiler output
+artifacts/
+analysis/decompiled/
+
+# bytecode and local Swift/Xcode state
+*.pyc
+**/.swiftpm/
+**/DerivedData/
+xcuserdata/
+
+# Local signing inputs for provisioned builds
+*.provisionprofile
+*.mobileprovision
+*.p12
+*.pfx
+
+# local session notes with machine paths; project docs live in docs/ and README.md
+最近的修改记录.md
+
+# local process samples; check JSON stays tracked
+analysis/*-sample.txt
+git2
+git3

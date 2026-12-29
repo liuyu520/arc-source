@@ -1,0 +1,159 @@
+{
+  "application_executable_sha256": "16f47b8f7cbfd340027c69ef5b3f78ad5550c5892420960015d5be46ee85ea56",
+  "build": "7",
+  "changed_swift_sources_format_lint_passed": true,
+  "checks": {
+    "arc-follow-ui-checks": {
+      "failed": 0,
+      "passed": 32,
+      "report": "analysis/arc-follow-ui-checks.json"
+    },
+    "arc-import-ui-checks": {
+      "failed": 0,
+      "passed": 25,
+      "report": "analysis/arc-import-ui-checks.json"
+    },
+    "core-checks": {
+      "failed": 0,
+      "passed": 149,
+      "report": "analysis/core-checks.json"
+    },
+    "design-checks": {
+      "failed": 0,
+      "passed": 86,
+      "report": "analysis/design-checks.json"
+    },
+    "download-shutdown-checks": {
+      "failed": 0,
+      "passed": 3,
+      "report": "analysis/download-shutdown-checks.json"
+    },
+    "download-ui-checks": {
+      "failed": 0,
+      "passed": 12,
+      "report": "analysis/download-ui-checks.json"
+    },
+    "integration-checks": {
+      "failed": 0,
+      "passed": 22,
+      "report": "analysis/integration-checks.json"
+    },
+    "native-ui-checks": {
+      "failed": 0,
+      "passed": 16,
+      "report": "analysis/native-ui-checks.json"
+    },
+    "profile-clone-unit-checks": {
+      "failed": 0,
+      "passed": 13,
+      "report": "analysis/profile-clone-unit-checks.json"
+    },
+    "relocated-app-checks": {
+      "failed": 0,
+      "passed": 22,
+      "report": "analysis/relocated-app-checks.json"
+    },
+    "runtime-ui-checks": {
+      "failed": 0,
+      "passed": 26,
+      "report": "analysis/runtime-ui-checks.json"
+    }
+  },
+  "configuration_policy": "complete inheritance, then independent persistence",
+  "configuration_reader": {
+    "exit_snapshot_protection_verified": true,
+    "initial_startup_loading_still_synchronous": true,
+    "late_results_invalidated_on": [
+      "disable_follow",
+      "manual_import",
+      "conflict_resolution",
+      "dispose",
+      "termination"
+    ],
+    "manual_import_backup_and_independent_policy_verified": true,
+    "max_active_follow_requests_per_store": 1,
+    "merge_uses_latest_local_state": true,
+    "new_functional_checks": 15,
+    "new_optional_documents_detected": true,
+    "shared_importer_and_verifier": true,
+    "source_fingerprints_rechecked_before_apply": true,
+    "source_io_and_verification_off_main_thread": true,
+    "workspace_merge_still_on_main_actor": true
+  },
+  "default_engine": "WebKit",
+  "delivery_archives": "historical snapshots; not regenerated during this optimization",
+  "git_diff_check_passed": true,
+  "local_documentation_links_verified": 93,
+  "native_independent_copy": {
+    "clean_shutdown_verified": true,
+    "cookie_database_integrity_verified": true,
+    "existing_cookie_values_read": true,
+    "fixture_cookie_persisted": true,
+    "key_material_exported": false,
+    "native_log_in_private_directory": true,
+    "original_profile_unchanged": true,
+    "probe_executable_sha256": "31209bdd74486b3043ccdbc38de33e9844ffd914145c506f0f6a6c8f9d5ffc46",
+    "profile_isolation_verified": true,
+    "repeated_in_0_6_1": false,
+    "report": "analysis/native-independent-clean-status.json",
+    "server_account_login_verified": false,
+    "system_keychain_read_completed": true,
+    "verified_during_version": "0.6.0"
+  },
+  "native_ui": {
+    "application_code_unchanged_after_signing": true,
+    "clean_shutdown_verified": true,
+    "intermittent_teardown_root_cause_confirmed": false,
+    "native_host_code_sha256": "aaacc508b44378b0690e6a9365dacc51b316d8f743f884e4bef880966b3153c0",
+    "prior_teardown_watchdog_failure": "analysis/native-ui-teardown-failure.json",
+    "reliability_scope": "An earlier 0.6.1 attempt hit the SDK teardown watchdog after 15 page checks; the same source executable passed on repeat. Final executable verification also passed. Stability remains unproven.",
+    "scope": "temporary app, synthetic state and profiles, mock Keychain and loopback pages only",
+    "source_executable_sha256": "16f47b8f7cbfd340027c69ef5b3f78ad5550c5892420960015d5be46ee85ea56",
+    "temporary_host_executable_sha256": "52192fd2150d595f67c56e858acf4724a4d3f9ae5b1ac407ea16ba4c6736c075"
+  },
+  "original_arc_configuration_unchanged": true,
+  "original_framework_excluded_from_production_app": true,
+  "performance": {
+    "after": "analysis/performance-checks.json",
+    "before": "analysis/performance-before.json",
+    "datasets": [
+      {
+        "equivalent_checksums_verified": true,
+        "lookup_all_tabs_p95_ms_after": 0.024708,
+        "lookup_all_tabs_p95_ms_before": 0.534833,
+        "sidebar_cached_p95_ms_after": 0.008834,
+        "sidebar_cold_p95_ms_after": 0.136417,
+        "sidebar_cold_p95_ms_before": 0.656667,
+        "tabs": 100
+      },
+      {
+        "equivalent_checksums_verified": true,
+        "lookup_all_tabs_p95_ms_after": 0.127,
+        "lookup_all_tabs_p95_ms_before": 12.892542,
+        "sidebar_cached_p95_ms_after": 0.049875,
+        "sidebar_cold_p95_ms_after": 0.644667,
+        "sidebar_cold_p95_ms_before": 12.314292,
+        "tabs": 500
+      },
+      {
+        "equivalent_checksums_verified": true,
+        "lookup_all_tabs_p95_ms_after": 0.253917,
+        "lookup_all_tabs_p95_ms_before": 51.44525,
+        "sidebar_cached_p95_ms_after": 0.110583,
+        "sidebar_cold_p95_ms_after": 1.27925,
+        "sidebar_cold_p95_ms_before": 61.6675,
+        "tabs": 1000
+      }
+    ],
+    "executable_sha256": "0898f7637f6a7be0fb838c620879001834d9cebeb40f4b1f6960a6cb90a0e57d",
+    "measured_during_version": "0.6.0",
+    "repeated_in_0_6_1": false,
+    "scope": "model validation, sidebar queries, lookups, navigation transaction and atomic storage; no website content"
+  },
+  "python_sources_parsed": 22,
+  "signature_verified": true,
+  "timestamp": "2026-11-23T03:48:00.753422+00:00",
+  "total_failed": 0,
+  "total_passed": 406,
+  "version": "0.6.1"
+}

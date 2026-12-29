@@ -1,0 +1,2210 @@
+{
+  "checks" : [
+    {
+      "name" : "Empty input",
+      "passed" : true
+    },
+    {
+      "name" : "HTTPS default",
+      "passed" : true
+    },
+    {
+      "name" : "Localhost HTTP",
+      "passed" : true
+    },
+    {
+      "name" : "IPv4 HTTP",
+      "passed" : true
+    },
+    {
+      "name" : "Compact address for 192.0.2.10:8080\/app",
+      "passed" : true
+    },
+    {
+      "name" : "Compact address for http:\/\/guest:demo@192.0.2.10:9090\/app?q=1#part",
+      "passed" : true
+    },
+    {
+      "name" : "Compact address for https:\/\/[2001:db8::1]:8443\/app",
+      "passed" : true
+    },
+    {
+      "name" : "Compact address for http:\/\/[::ffff:192.0.2.10]:8080\/",
+      "passed" : true
+    },
+    {
+      "name" : "Compact address for https:\/\/192.0.2.10:443\/",
+      "passed" : true
+    },
+    {
+      "name" : "Compact address for https:\/\/192.0.2.10\/",
+      "passed" : true
+    },
+    {
+      "name" : "Compact address for https:\/\/192.0.2.10.example.test:8443\/",
+      "passed" : true
+    },
+    {
+      "name" : "Compact address for localhost:8100\/one",
+      "passed" : true
+    },
+    {
+      "name" : "A blank page has no display host",
+      "passed" : true
+    },
+    {
+      "name" : "Search Unicode encoded",
+      "passed" : true
+    },
+    {
+      "name" : "Reject JS scheme",
+      "passed" : true
+    },
+    {
+      "name" : "Reject data scheme",
+      "passed" : true
+    },
+    {
+      "name" : "Local file URI supported",
+      "passed" : true
+    },
+    {
+      "name" : "Remote file host rejected",
+      "passed" : true
+    },
+    {
+      "name" : "Reject hostless HTTP URL",
+      "passed" : true
+    },
+    {
+      "name" : "arc scheme stays a navigation",
+      "passed" : true
+    },
+    {
+      "name" : "arc extensions page resolves",
+      "passed" : true
+    },
+    {
+      "name" : "Unknown arc page stays local instead of becoming a search",
+      "passed" : true
+    },
+    {
+      "name" : "arc password query is read",
+      "passed" : true
+    },
+    {
+      "name" : "arc password page without query",
+      "passed" : true
+    },
+    {
+      "name" : "arc page addresses round-trip",
+      "passed" : true
+    },
+    {
+      "name" : "http addresses are not internal",
+      "passed" : true
+    },
+    {
+      "name" : "Favorites shared in same Profile",
+      "passed" : true
+    },
+    {
+      "name" : "Unfavoriting places shortcut in current Space",
+      "passed" : true
+    },
+    {
+      "name" : "Favorites hidden from different Profile",
+      "passed" : true
+    },
+    {
+      "name" : "Archive timing isolated per Profile",
+      "passed" : true
+    },
+    {
+      "name" : "An explicit archive interval wins over the Default profile",
+      "passed" : true
+    },
+    {
+      "name" : "A profile can return to the Default archive interval",
+      "passed" : true
+    },
+    {
+      "name" : "Spaces sharing a Profile share its archive setting",
+      "passed" : true
+    },
+    {
+      "name" : "24 hour auto archive waits the full interval",
+      "passed" : true
+    },
+    {
+      "name" : "24 hour auto archive marks the due tab as automatic",
+      "passed" : true
+    },
+    {
+      "name" : "Custom title survives page navigation",
+      "passed" : true
+    },
+    {
+      "name" : "Pinned close retains shortcut",
+      "passed" : true
+    },
+    {
+      "name" : "Pinned close returns to saved URL",
+      "passed" : true
+    },
+    {
+      "name" : "Pinned close never archives",
+      "passed" : true
+    },
+    {
+      "name" : "Inactive Today archived",
+      "passed" : true
+    },
+    {
+      "name" : "Active tab protected",
+      "passed" : true
+    },
+    {
+      "name" : "Split tab protected",
+      "passed" : true
+    },
+    {
+      "name" : "Pinned and Favorites protected",
+      "passed" : true
+    },
+    {
+      "name" : "Restore creates unique tab ID",
+      "passed" : true
+    },
+    {
+      "name" : "Restore consumes archive entry",
+      "passed" : true
+    },
+    {
+      "name" : "Never archive option",
+      "passed" : true
+    },
+    {
+      "name" : "Pinned and shared Favorite icons survive session encoding",
+      "passed" : true
+    },
+    {
+      "name" : "Folder and Space icons survive session encoding",
+      "passed" : true
+    },
+    {
+      "name" : "Today tabs ignore stale icon edits",
+      "passed" : true
+    },
+    {
+      "name" : "Resetting a pinned icon retains its URL and title",
+      "passed" : true
+    },
+    {
+      "name" : "Folder move pins Today tab",
+      "passed" : true
+    },
+    {
+      "name" : "Cross Profile move updates identity",
+      "passed" : true
+    },
+    {
+      "name" : "Folder delete invariant",
+      "passed" : true
+    },
+    {
+      "name" : "Longest routing suffix wins",
+      "passed" : true
+    },
+    {
+      "name" : "Routing host boundary",
+      "passed" : true
+    },
+    {
+      "name" : "Routing subdomain",
+      "passed" : true
+    },
+    {
+      "name" : "Little Arc rule does not switch Space",
+      "passed" : true
+    },
+    {
+      "name" : "Older routing rule still decodes",
+      "passed" : true
+    },
+    {
+      "name" : "Space delete repairs state",
+      "passed" : true
+    },
+    {
+      "name" : "Deleted Space Today archived",
+      "passed" : true
+    },
+    {
+      "name" : "Restore from deleted Space uses current Profile",
+      "passed" : true
+    },
+    {
+      "name" : "History is Profile scoped",
+      "passed" : true
+    },
+    {
+      "name" : "Snapshot preserves full state",
+      "passed" : true
+    },
+    {
+      "name" : "Snapshot names do not overwrite each other",
+      "passed" : true
+    },
+    {
+      "name" : "Snapshot remains in backup directory",
+      "passed" : true
+    },
+    {
+      "name" : "Snapshot permissions protect private data",
+      "passed" : true
+    },
+    {
+      "name" : "Snapshot reason cannot escape backup directory",
+      "passed" : true
+    },
+    {
+      "name" : "JSON round trip preserves full state",
+      "passed" : true
+    },
+    {
+      "name" : "Corrupt primary recovers backup",
+      "passed" : true
+    },
+    {
+      "name" : "Future schema not replaced by old backup (header)",
+      "passed" : true
+    },
+    {
+      "name" : "Future schema not overwritten (header)",
+      "passed" : true
+    },
+    {
+      "name" : "Future schema not replaced by old backup (full)",
+      "passed" : true
+    },
+    {
+      "name" : "Future schema not overwritten (full)",
+      "passed" : true
+    },
+    {
+      "name" : "Double corruption reports failure",
+      "passed" : true
+    },
+    {
+      "name" : "3000 mutation state-machine invariants",
+      "passed" : true
+    },
+    {
+      "name" : "Open breadcrumb keeps only the origin",
+      "passed" : true
+    },
+    {
+      "name" : "Open breadcrumb survives a missing host",
+      "passed" : true
+    },
+    {
+      "name" : "A finished session is not archived as a crash",
+      "passed" : true
+    },
+    {
+      "name" : "A killed process leaves its session breadcrumb",
+      "passed" : true
+    },
+    {
+      "name" : "Session log stays private",
+      "passed" : true
+    },
+    {
+      "name" : "The next launch archives the interrupted session",
+      "passed" : true
+    },
+    {
+      "name" : "abort probe dies by the fatal signal",
+      "passed" : true
+    },
+    {
+      "name" : "abort probe writes the breadcrumb and stack",
+      "passed" : true
+    },
+    {
+      "name" : "Abort log names SIGABRT",
+      "passed" : true
+    },
+    {
+      "name" : "abort crash log stays private",
+      "passed" : true
+    },
+    {
+      "name" : "abort crash directory stays private",
+      "passed" : true
+    },
+    {
+      "name" : "exception probe dies by the fatal signal",
+      "passed" : true
+    },
+    {
+      "name" : "exception probe writes the breadcrumb and stack",
+      "passed" : true
+    },
+    {
+      "name" : "Exception log keeps the name and reason",
+      "passed" : true
+    },
+    {
+      "name" : "exception crash log stays private",
+      "passed" : true
+    },
+    {
+      "name" : "exception crash directory stays private",
+      "passed" : true
+    },
+    {
+      "name" : "fatal probe dies by the fatal signal",
+      "passed" : true
+    },
+    {
+      "name" : "fatal probe writes the breadcrumb and stack",
+      "passed" : true
+    },
+    {
+      "name" : "Fatal stderr keeps the Swift message",
+      "passed" : true
+    },
+    {
+      "name" : "fatal crash log stays private",
+      "passed" : true
+    },
+    {
+      "name" : "fatal crash directory stays private",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import non-UUID identity deterministic",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import native UUID identity retained",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import authoritative Space order",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import default and custom Profiles",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import nested folder hierarchy",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import original folder expansion",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import mixed sidebar order",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import three pane split and ratios",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import custom titles and mute",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import native reference-date timestamps",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import current item and width",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import original archive setting",
+      "passed" : true
+    },
+    {
+      "name" : "Arc imports the named Profile's own 24-hour override",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import search provider and language",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import full unknown document retention",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import Easel retained",
+      "passed" : true
+    },
+    {
+      "name" : "Fresh import has no offline data yet",
+      "passed" : true
+    },
+    {
+      "name" : "Archive timestamp alone is not offline data",
+      "passed" : true
+    },
+    {
+      "name" : "Imported records mark the takeover complete",
+      "passed" : true
+    },
+    {
+      "name" : "Arc import independent structural verification",
+      "passed" : true
+    },
+    {
+      "name" : "Dragging into pinned tabs preserves mixed ranks, nested entries and split membership",
+      "passed" : true
+    },
+    {
+      "name" : "Restoring an imported archive item retains its custom icon",
+      "passed" : true
+    },
+    {
+      "name" : "Imported Profiles without overrides follow Default regardless of Space order",
+      "passed" : true
+    },
+    {
+      "name" : "Clearing an imported Space icon also clears the duplicated symbol fallback",
+      "passed" : true
+    },
+    {
+      "name" : "Arc imported pinned label survives redirects",
+      "passed" : true
+    },
+    {
+      "name" : "Arc native link rule most recent Space",
+      "passed" : true
+    },
+    {
+      "name" : "Arc native default Little Arc",
+      "passed" : true
+    },
+    {
+      "name" : "Arc split group restores focus",
+      "passed" : true
+    },
+    {
+      "name" : "Arc pinned group close preserves shortcut",
+      "passed" : true
+    },
+    {
+      "name" : "Arc nested folder deletion retains children",
+      "passed" : true
+    },
+    {
+      "name" : "Arc split deletion repairs remaining tab",
+      "passed" : true
+    },
+    {
+      "name" : "Arc importer rejects duplicate source IDs",
+      "passed" : true
+    },
+    {
+      "name" : "Stored duplicate source IDs fail verification safely",
+      "passed" : true
+    },
+    {
+      "name" : "JSON native numeric canonicalization",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow merges independent changes",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow retains local history",
+      "passed" : true
+    },
+    {
+      "name" : "Following Arc's Space reorder keeps the local Space and tab selection",
+      "passed" : true
+    },
+    {
+      "name" : "Opening a split in Arc keeps the replica's single pane",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow ignores transient pinned navigation",
+      "passed" : true
+    },
+    {
+      "name" : "Following or reimporting Arc preserves the Tag on the renamed tab",
+      "passed" : true
+    },
+    {
+      "name" : "A fresh import of a tab into a different Profile does not inherit its old Tag",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow detects same-field conflicts",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow retains independent remote changes during conflict",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow explicit remote conflict resolution",
+      "passed" : true
+    },
+    {
+      "name" : "Accepting a pending title conflict preserves a later edit to another title",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow explicit local conflict resolution",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow edit-delete conflict keeps local data",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow deletion repairs window selection",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow merges concurrent Space insertions",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow merged Space order contains each ID once",
+      "passed" : true
+    },
+    {
+      "name" : "Following a deleted folder retires its local rule without blocking the import",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow blocks dangling folder merges",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow keeps local tree after dependency resolution",
+      "passed" : true
+    },
+    {
+      "name" : "Accepting a deleted folder reparents its local tab and keeps unrelated edits",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow pending conflicts survive restart",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow advanced baseline avoids repeated conflict",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow keeps newer native activity timestamps",
+      "passed" : true
+    },
+    {
+      "name" : "Arc follow does not close a sidebar that still matches the baseline",
+      "passed" : true
+    },
+    {
+      "name" : "Explicit Arc conflict resolution preserves all local sidebar settings",
+      "passed" : true
+    },
+    {
+      "name" : "Arc configuration defaults to independent copy",
+      "passed" : true
+    },
+    {
+      "name" : "Independent-mode migration preserves workspace data",
+      "passed" : true
+    },
+    {
+      "name" : "Following requires an explicit saved choice",
+      "passed" : true
+    },
+    {
+      "name" : "Manual import does not re-enable following",
+      "passed" : true
+    },
+    {
+      "name" : "Independent configuration choice survives restart",
+      "passed" : true
+    },
+    {
+      "name" : "The page the user is looking at keeps rendering",
+      "passed" : true
+    },
+    {
+      "name" : "Another foreground app leaves a page active for fifteen minutes",
+      "passed" : true
+    },
+    {
+      "name" : "After fifteen minutes another foreground app suspends without blanking the window",
+      "passed" : true
+    },
+    {
+      "name" : "A covered or miniaturized window stays active for fifteen minutes",
+      "passed" : true
+    },
+    {
+      "name" : "A covered window suspends after fifteen minutes without being hidden",
+      "passed" : true
+    },
+    {
+      "name" : "Audible playback stays live while the app is in the background",
+      "passed" : true
+    },
+    {
+      "name" : "A parked page with no recent visit is hidden and not suspended again",
+      "passed" : true
+    },
+    {
+      "name" : "A page left within fifteen minutes stays active, including after leaving the app",
+      "passed" : true
+    },
+    {
+      "name" : "The front page stays active for fifteen minutes after the app leaves the foreground",
+      "passed" : true
+    },
+    {
+      "name" : "After fifteen minutes the page is suspended in place and not yet hidden",
+      "passed" : true
+    },
+    {
+      "name" : "A page left for more than an hour is hidden so WebKit may kill it",
+      "passed" : true
+    },
+    {
+      "name" : "The page being looked at stays active even if its stored visit is old",
+      "passed" : true
+    },
+    {
+      "name" : "Fifteen minutes is still active, one second later rests, and an hour plus one second expires",
+      "passed" : true
+    },
+    {
+      "name" : "The page just left keeps fifteen minutes; a colder page rests sooner; pressure shortens both",
+      "passed" : true
+    },
+    {
+      "name" : "The pane being opened stays active before its host view is mounted",
+      "passed" : true
+    },
+    {
+      "name" : "A parked load stays eligible until WebKit accepts the navigation",
+      "passed" : true
+    },
+    {
+      "name" : "Camera, microphone, or display capture is not frozen or hidden",
+      "passed" : true
+    },
+    {
+      "name" : "Picture in picture is not frozen or hidden",
+      "passed" : true
+    },
+    {
+      "name" : "A configured site is not suspended or hidden after its hide window",
+      "passed" : true
+    },
+    {
+      "name" : "Under critical strain a configured site suspends in place but is never hidden",
+      "passed" : true
+    },
+    {
+      "name" : "A critical-pressure resident page still plays media",
+      "passed" : true
+    },
+    {
+      "name" : "The visible resident pane remains interactive under critical pressure",
+      "passed" : true
+    },
+    {
+      "name" : "Warm slots fall with pressure and disappear after idling",
+      "passed" : true
+    },
+    {
+      "name" : "Eviction honors the same custom boundary and grace as rendering",
+      "passed" : true
+    },
+    {
+      "name" : "A timing override resizes the visit windows",
+      "passed" : true
+    },
+    {
+      "name" : "Of two tagged tabs at the same URL, only Keep Active prevents eviction and Today auto-archive",
+      "passed" : true
+    },
+    {
+      "name" : "Keep Active restores in the background even when tagged startup loads are off",
+      "passed" : true
+    },
+    {
+      "name" : "An Arc reimport preserves Keep Active on the matching tab only",
+      "passed" : true
+    },
+    {
+      "name" : "Keep Active overrides critical-pressure suspension on a resident website",
+      "passed" : true
+    },
+    {
+      "name" : "An expired Keep Active tab stays visible to WebKit in the background",
+      "passed" : true
+    },
+    {
+      "name" : "Turning off Keep Active restores normal eviction and archive eligibility even with a Tag",
+      "passed" : true
+    },
+    {
+      "name" : "Keep Active reopens a closed pin without taking focus",
+      "passed" : true
+    },
+    {
+      "name" : "An explicitly closed pin stays closed on the next launch",
+      "passed" : true
+    },
+    {
+      "name" : "An empty configuration keeps nothing",
+      "passed" : true
+    },
+    {
+      "name" : "A bare host is stored as https and does not pull in another host",
+      "passed" : true
+    },
+    {
+      "name" : "The same origin is not stored twice",
+      "passed" : true
+    },
+    {
+      "name" : "http is a separate address",
+      "passed" : true
+    },
+    {
+      "name" : "A bad address is refused",
+      "passed" : true
+    },
+    {
+      "name" : "Critical pressure still keeps a configured site and the visible page",
+      "passed" : true
+    },
+    {
+      "name" : "Removing the address lets that page leave, and http does not keep the https tab",
+      "passed" : true
+    },
+    {
+      "name" : "The list round-trips",
+      "passed" : true
+    },
+    {
+      "name" : "A session saved before the list still opens",
+      "passed" : true
+    },
+    {
+      "name" : "Import keeps a configured address",
+      "passed" : true
+    },
+    {
+      "name" : "Re-importing Arc does not drop or widen the local list",
+      "passed" : true
+    },
+    {
+      "name" : "A bare prefix is stored as https with its path",
+      "passed" : true
+    },
+    {
+      "name" : "A prefix keeps the addresses of that host which begin with it, nothing else",
+      "passed" : true
+    },
+    {
+      "name" : "The same prefix is not stored twice, and the whole site is another entry",
+      "passed" : true
+    },
+    {
+      "name" : "A prefix that ends at the host is the whole site",
+      "passed" : true
+    },
+    {
+      "name" : "A bad prefix is refused",
+      "passed" : true
+    },
+    {
+      "name" : "A prefix that was not stored the way it is written is refused",
+      "passed" : true
+    },
+    {
+      "name" : "Critical pressure keeps the page under the prefix and the visible page, not the page beside it",
+      "passed" : true
+    },
+    {
+      "name" : "Removing the prefix lets that page leave too",
+      "passed" : true
+    },
+    {
+      "name" : "A prefix round-trips",
+      "passed" : true
+    },
+    {
+      "name" : "An entry saved before prefixes existed still keeps the whole site",
+      "passed" : true
+    },
+    {
+      "name" : "Re-importing Arc keeps a local prefix as narrow as it was",
+      "passed" : true
+    },
+    {
+      "name" : "The tab just left keeps the full window, and the one beside it shares that window",
+      "passed" : true
+    },
+    {
+      "name" : "A tab left earlier waits behind the recent ones",
+      "passed" : true
+    },
+    {
+      "name" : "Leaving the app keeps the front tab and the one just before it together",
+      "passed" : true
+    },
+    {
+      "name" : "An older session has no automatic tab styling",
+      "passed" : true
+    },
+    {
+      "name" : "The longest URL prefix wins regardless of rule order, including a query and fragment",
+      "passed" : true
+    },
+    {
+      "name" : "A pinned tab uses its current URL for the prefix and retains its own icon and Tag",
+      "passed" : true
+    },
+    {
+      "name" : "A differently cased path falls back to the host rule",
+      "passed" : true
+    },
+    {
+      "name" : "A different origin has no style at https:\/\/work.example.test.other.test\/Project\/",
+      "passed" : true
+    },
+    {
+      "name" : "A different origin has no style at http:\/\/work.example.test\/Project\/",
+      "passed" : true
+    },
+    {
+      "name" : "A different origin has no style at https:\/\/work.example.test:8443\/Project\/",
+      "passed" : true
+    },
+    {
+      "name" : "Suspending a pin restores the style of its saved address",
+      "passed" : true
+    },
+    {
+      "name" : "Localhost and paths containing spaces use the browser's URL spelling",
+      "passed" : true
+    },
+    {
+      "name" : "Tab style settings survive session reload and workspace reimport",
+      "passed" : true
+    },
+    {
+      "name" : "An empty prefix, search, invalid color or empty style cannot become a rule",
+      "passed" : true
+    },
+    {
+      "name" : "A saved single-field rule becomes exactly one fill and keeps its visit setting",
+      "passed" : true
+    },
+    {
+      "name" : "Existing website steps without a switch stay enabled",
+      "passed" : true
+    },
+    {
+      "name" : "An unfinished paused step can be saved and must be completed when enabled",
+      "passed" : true
+    },
+    {
+      "name" : "Ordered website actions survive restart and reimport only in their own profile",
+      "passed" : true
+    },
+    {
+      "name" : "Website input rules match the full origin, tenant and fragment",
+      "passed" : true
+    },
+    {
+      "name" : "A multiline browser cURL preserves JSON, escapes, query and custom headers",
+      "passed" : true
+    },
+    {
+      "name" : "Only the editable cookie-free cURL survives a profile round trip",
+      "passed" : true
+    },
+    {
+      "name" : "Pausing cURL preserves its switch without saving copied cookies or unsupported credentials",
+      "passed" : true
+    },
+    {
+      "name" : "Method, form encoding, query append, empty body, ANSI and JSON quoting match browser cURL",
+      "passed" : true
+    },
+    {
+      "name" : "Website cURL rejects foreign origins, file access, shell expressions and invalid options",
+      "passed" : true
+    },
+    {
+      "name" : "A sidebar Tag survives reload on just its tab, even with the same URL",
+      "passed" : true
+    },
+    {
+      "name" : "Closing a pinned page keeps its sidebar Tag",
+      "passed" : true
+    },
+    {
+      "name" : "Restoring a tagged tab from the archive keeps its mark",
+      "passed" : true
+    },
+    {
+      "name" : "Removing a Tag restores the untagged session representation",
+      "passed" : true
+    },
+    {
+      "name" : "Tagged startup skips closed pins and loads local pages before other Spaces",
+      "passed" : true
+    },
+    {
+      "name" : "Startup loading gives closed and expired tagged pages no exemption from eviction",
+      "passed" : true
+    },
+    {
+      "name" : "A page visited within fifteen minutes stays cached when the warm budget is already zero",
+      "passed" : true
+    },
+    {
+      "name" : "A tagged Keep Active page loads once ahead of local Tags",
+      "passed" : true
+    },
+    {
+      "name" : "Only http and https addresses count as tagged websites",
+      "passed" : true
+    },
+    {
+      "name" : "A selected matching copy outranks a more recent copy",
+      "passed" : true
+    },
+    {
+      "name" : "Most recently used remote copy wins",
+      "passed" : true
+    },
+    {
+      "name" : "Reusing URL buckets reads the latest recency and title",
+      "passed" : true
+    },
+    {
+      "name" : "Navigation invalidates the old URL buckets",
+      "passed" : true
+    },
+    {
+      "name" : "Changing Profile or tab count invalidates URL buckets",
+      "passed" : true
+    },
+    {
+      "name" : "A local copy outranks a more recent remote copy",
+      "passed" : true
+    },
+    {
+      "name" : "Most recent local copy wins without deleting other copies",
+      "passed" : true
+    },
+    {
+      "name" : "Explicit route creates in its Space despite an existing remote copy",
+      "passed" : true
+    },
+    {
+      "name" : "Most specific Little Arc route suppresses the existing tab suggestion",
+      "passed" : true
+    },
+    {
+      "name" : "Default search follows the current profile",
+      "passed" : true
+    },
+    {
+      "name" : "Transient search keeps the originating profile",
+      "passed" : true
+    },
+    {
+      "name" : "Inherited search query is encoded once",
+      "passed" : true
+    },
+    {
+      "name" : "Typed Google URL is not reinterpreted as a search query",
+      "passed" : true
+    },
+    {
+      "name" : "Unknown source profile does not fall back to another profile",
+      "passed" : true
+    },
+    {
+      "name" : "Promotion resolves a space in its source profile",
+      "passed" : true
+    },
+    {
+      "name" : "Invalid inherited search scheme falls back to web search",
+      "passed" : true
+    },
+    {
+      "name" : "Three-pane visibility includes every group member",
+      "passed" : true
+    },
+    {
+      "name" : "Selecting an imported split wakes every mounted pane",
+      "passed" : true
+    },
+    {
+      "name" : "Cache eviction protects the third split pane",
+      "passed" : true
+    },
+    {
+      "name" : "Warm cache respects its total budget",
+      "passed" : true
+    },
+    {
+      "name" : "Tagging the oldest and newest background tabs preserves warm-cache order",
+      "passed" : true
+    },
+    {
+      "name" : "Visible panes survive a smaller warm-cache budget",
+      "passed" : true
+    },
+    {
+      "name" : "An idle window keeps the panes on screen and drops the warm cache",
+      "passed" : true
+    },
+    {
+      "name" : "Idling drops expired tagged pages and keeps the visible panes",
+      "passed" : true
+    },
+    {
+      "name" : "A tab stays cached until its own hide window, even when the warm budget is zero",
+      "passed" : true
+    },
+    {
+      "name" : "A tab past its own hide window is no longer kept by an idle window",
+      "passed" : true
+    },
+    {
+      "name" : "Deleting a Favorite split's home preserves the focused Favorite and its siblings in order",
+      "passed" : true
+    },
+    {
+      "name" : "Space removal archives only Today tabs, newest sidebar position first",
+      "passed" : true
+    },
+    {
+      "name" : "Deleting a Profile's last Space never transfers its Favorites to another Profile",
+      "passed" : true
+    },
+    {
+      "name" : "Closing a primary pane promotes its Favorite secondary and wakes the surviving split members",
+      "passed" : true
+    },
+    {
+      "name" : "Moving a focused middle pane preserves surviving widths and valid focus",
+      "passed" : true
+    },
+    {
+      "name" : "A visible group larger than the cache budget is retained",
+      "passed" : true
+    },
+    {
+      "name" : "Every active split member remains protected from auto archive",
+      "passed" : true
+    },
+    {
+      "name" : "Active Today split members survive past their own deadline",
+      "passed" : true
+    },
+    {
+      "name" : "An inactive split remains selectable when its focused pane expires",
+      "passed" : true
+    },
+    {
+      "name" : "Restored auto-archived panes reopen as valid standalone tabs",
+      "passed" : true
+    },
+    {
+      "name" : "One sweep keeps all 1005 newly archived tabs recoverable",
+      "passed" : true
+    },
+    {
+      "name" : "Undo restores the prior interval and skips a manually restored entry",
+      "passed" : true
+    },
+    {
+      "name" : "Index preserves complete tab values",
+      "passed" : true
+    },
+    {
+      "name" : "Index keeps same-profile Favorites visible",
+      "passed" : true
+    },
+    {
+      "name" : "Index keeps Favorites out of other profiles",
+      "passed" : true
+    },
+    {
+      "name" : "Index keeps foreign ordinary tabs out of the workspace",
+      "passed" : true
+    },
+    {
+      "name" : "Visibility keeps all destinations of an unvalidated duplicate ID",
+      "passed" : true
+    },
+    {
+      "name" : "Fallback tab rank follows the visible list, not global storage",
+      "passed" : true
+    },
+    {
+      "name" : "Favorite rank includes preceding visible tabs",
+      "passed" : true
+    },
+    {
+      "name" : "Favorite rank is computed independently per Space",
+      "passed" : true
+    },
+    {
+      "name" : "Public sidebar query uses the same ordering contract",
+      "passed" : true
+    },
+    {
+      "name" : "Selecting a tab reuses sidebar positions",
+      "passed" : true
+    },
+    {
+      "name" : "Changing fallback order invalidates sidebar positions",
+      "passed" : true
+    },
+    {
+      "name" : "Moving a tab to a folder invalidates sidebar positions",
+      "passed" : true
+    },
+    {
+      "name" : "Folder moves rebuild the parent bucket",
+      "passed" : true
+    },
+    {
+      "name" : "Folder moves remove the old root entry",
+      "passed" : true
+    },
+    {
+      "name" : "Imported folder fallback order is preserved",
+      "passed" : true
+    },
+    {
+      "name" : "Read model does not mutate profile identity",
+      "passed" : true
+    },
+    {
+      "name" : "Deep folder validation uses bounded iterative traversal",
+      "passed" : true
+    },
+    {
+      "name" : "Indexed validation still detects long folder cycles",
+      "passed" : true
+    },
+    {
+      "name" : "Download state and opaque resume data survive round trip",
+      "passed" : true
+    },
+    {
+      "name" : "Workspace reimport preserves independent download metadata",
+      "passed" : true
+    },
+    {
+      "name" : "Reimport preserves the Profile identity needed by resumable data",
+      "passed" : true
+    },
+    {
+      "name" : "Legacy sessions load without a downloads field",
+      "passed" : true
+    },
+    {
+      "name" : "Duplicate transfer identities are rejected",
+      "passed" : true
+    },
+    {
+      "name" : "Transfers cannot reference a missing Profile",
+      "passed" : true
+    },
+    {
+      "name" : "A new tab starts unmuted",
+      "passed" : true
+    },
+    {
+      "name" : "Muting a tab records the preference",
+      "passed" : true
+    },
+    {
+      "name" : "A muted tab reports isMuted",
+      "passed" : true
+    },
+    {
+      "name" : "Unmuting clears the stored flag instead of writing false",
+      "passed" : true
+    },
+    {
+      "name" : "Mute survives a session round trip",
+      "passed" : true
+    },
+    {
+      "name" : "Sessions saved before mute support load as unmuted",
+      "passed" : true
+    },
+    {
+      "name" : "Muting an unknown tab changes nothing",
+      "passed" : true
+    },
+    {
+      "name" : "A plain link renders as title and URL",
+      "passed" : true
+    },
+    {
+      "name" : "A title keeps brackets that would end the label early",
+      "passed" : true
+    },
+    {
+      "name" : "A title backslash is escaped before the brackets",
+      "passed" : true
+    },
+    {
+      "name" : "Balanced parentheses in a URL stay inside the destination",
+      "passed" : true
+    },
+    {
+      "name" : "Spaces in a URL are percent encoded",
+      "passed" : true
+    },
+    {
+      "name" : "A title with newlines is refused rather than flattened",
+      "passed" : true
+    },
+    {
+      "name" : "An empty title is refused",
+      "passed" : true
+    },
+    {
+      "name" : "An empty URL is refused",
+      "passed" : true
+    },
+    {
+      "name" : "isRepresentable agrees with text",
+      "passed" : true
+    },
+    {
+      "name" : "An oversized link is refused",
+      "passed" : true
+    },
+    {
+      "name" : "A link just under the ceiling still renders",
+      "passed" : true
+    },
+    {
+      "name" : "URL components encode delimiters and round-trip UTF-8 without treating plus as space",
+      "passed" : true
+    },
+    {
+      "name" : "HTML entities decode once without parsing surrounding markup or Markdown",
+      "passed" : true
+    },
+    {
+      "name" : "Named, decimal, hexadecimal and multi-scalar entities can be mixed",
+      "passed" : true
+    },
+    {
+      "name" : "Escaping HTML protects quotes, brackets and ampersands and is reversible",
+      "passed" : true
+    },
+    {
+      "name" : "History retention is scoped per Profile",
+      "passed" : true
+    },
+    {
+      "name" : "History search normalizes case and accents",
+      "passed" : true
+    },
+    {
+      "name" : "History search handles Unicode terms",
+      "passed" : true
+    },
+    {
+      "name" : "History search does not expose another Profile",
+      "passed" : true
+    },
+    {
+      "name" : "History search honors a UI page limit",
+      "passed" : true
+    },
+    {
+      "name" : "Later searches extend the cached prefix and preserve URL exclusions",
+      "passed" : true
+    },
+    {
+      "name" : "History matches whole graphemes and keeps empty-query behavior for the library and palette",
+      "passed" : true
+    },
+    {
+      "name" : "History search matches Foundation case and accent folding for en_US",
+      "passed" : true
+    },
+    {
+      "name" : "History search matches Foundation case and accent folding for tr_TR",
+      "passed" : true
+    },
+    {
+      "name" : "History search matches Foundation case and accent folding for az_AZ",
+      "passed" : true
+    },
+    {
+      "name" : "History search matches Foundation case and accent folding for lt_LT",
+      "passed" : true
+    },
+    {
+      "name" : "Narrowing an exhausted history search reconsiders excluded and duplicate URLs",
+      "passed" : true
+    },
+    {
+      "name" : "Partial or oversized searches never hide a later history match",
+      "passed" : true
+    },
+    {
+      "name" : "History settings survive session restoration",
+      "passed" : true
+    },
+    {
+      "name" : "nil list uses exact defaults",
+      "passed" : true
+    },
+    {
+      "name" : "default IP ignores port path query and keeps scheme",
+      "passed" : true
+    },
+    {
+      "name" : "default IP rejects host lookalikes",
+      "passed" : true
+    },
+    {
+      "name" : "default ChatGPT is exact and ignores port path query",
+      "passed" : true
+    },
+    {
+      "name" : "invalid scheme rejected",
+      "passed" : true
+    },
+    {
+      "name" : "bare host becomes https",
+      "passed" : true
+    },
+    {
+      "name" : "case and trailing dot canonicalize",
+      "passed" : true
+    },
+    {
+      "name" : "port path query dropped",
+      "passed" : true
+    },
+    {
+      "name" : "exact match accepts case and trailing dot only",
+      "passed" : true
+    },
+    {
+      "name" : "exact match rejects hostname lookalikes",
+      "passed" : true
+    },
+    {
+      "name" : "subdomains use a dot boundary and an exact scheme",
+      "passed" : true
+    },
+    {
+      "name" : "missing key stays nil and uses defaults",
+      "passed" : true
+    },
+    {
+      "name" : "missing key roundtrip does not persist defaults",
+      "passed" : true
+    },
+    {
+      "name" : "cleared roundtrip stays empty",
+      "passed" : true
+    },
+    {
+      "name" : "custom roundtrip keeps canonical sites",
+      "passed" : true
+    },
+    {
+      "name" : "custom roundtrip keeps subdomain and scheme rules",
+      "passed" : true
+    },
+    {
+      "name" : "profiles stay independent",
+      "passed" : true
+    },
+    {
+      "name" : "Reimport preserves the local Profile's Space cookie rules",
+      "passed" : true
+    },
+    {
+      "name" : "A host cannot be added twice with different paths or subdomain options",
+      "passed" : true
+    },
+    {
+      "name" : "IP rules never match a hostname ending in the IP address",
+      "passed" : true
+    },
+    {
+      "name" : "Clearing history stays inside one Profile",
+      "passed" : true
+    },
+    {
+      "name" : "A site-search keyword beats the Profile template",
+      "passed" : true
+    },
+    {
+      "name" : "Another Profile does not see that keyword",
+      "passed" : true
+    },
+    {
+      "name" : "An empty keyword still uses the Profile template",
+      "passed" : true
+    },
+    {
+      "name" : "No template still falls back to Google",
+      "passed" : true
+    },
+    {
+      "name" : "Theme edits write the background path the window already reads",
+      "passed" : true
+    },
+    {
+      "name" : "Shortcut overrides use the userOverrides shape",
+      "passed" : true
+    },
+    {
+      "name" : "Clearing a shortcut marks the override unset",
+      "passed" : true
+    },
+    {
+      "name" : "Tidy drops a host suffix and leaves custom titles alone",
+      "passed" : true
+    },
+    {
+      "name" : "Tidy command only rewrites unpinned titles in the current Space",
+      "passed" : true
+    },
+    {
+      "name" : "A live folder adds matching history without removing tabs",
+      "passed" : true
+    },
+    {
+      "name" : "Bookmark import keeps http links and drops javascript",
+      "passed" : true
+    },
+    {
+      "name" : "Netscape bookmarks are read too",
+      "passed" : true
+    },
+    {
+      "name" : "Directions need two plain places",
+      "passed" : true
+    },
+    {
+      "name" : "Flights and images stay separate from directions",
+      "passed" : true
+    },
+    {
+      "name" : "Palette history excludes open tabs and other Profiles",
+      "passed" : true
+    },
+    {
+      "name" : "Palette history fills the limit after excluding duplicates and open URLs",
+      "passed" : true
+    },
+    {
+      "name" : "Older sessions still decode without the new fields",
+      "passed" : true
+    },
+    {
+      "name" : "Migrated session stays valid",
+      "passed" : true
+    },
+    {
+      "name" : "A chosen tab volume is stored below full",
+      "passed" : true
+    },
+    {
+      "name" : "Full volume is stored as nil",
+      "passed" : true
+    },
+    {
+      "name" : "Page answers come only from matching sentences",
+      "passed" : true
+    },
+    {
+      "name" : "A local canvas stays inside the session",
+      "passed" : true
+    },
+    {
+      "name" : "A full canvas of long drags preserves endpoints and saves",
+      "passed" : true
+    },
+    {
+      "name" : "Canvas validation uses the same editor limit",
+      "passed" : true
+    },
+    {
+      "name" : "Deleting a live folder keeps its contents and unrelated rules",
+      "passed" : true
+    },
+    {
+      "name" : "Deleting a Space removes only its live-folder rules",
+      "passed" : true
+    },
+    {
+      "name" : "A changed reimport advances the existing sync bookmark once",
+      "passed" : true
+    },
+    {
+      "name" : "Import keeps authored documents, tray references and a reachable owner Profile",
+      "passed" : true
+    },
+    {
+      "name" : "Import keeps scoped preferences, shortcuts and only live hosts",
+      "passed" : true
+    },
+    {
+      "name" : "Folder rename trims the new title and keeps the id",
+      "passed" : true
+    },
+    {
+      "name" : "Folder rename keeps the old title for a blank name",
+      "passed" : true
+    },
+    {
+      "name" : "Sub-folder is filed under its parent",
+      "passed" : true
+    },
+    {
+      "name" : "Sub-folder lives in the same Space as its parent",
+      "passed" : true
+    },
+    {
+      "name" : "Adding a sub-folder opens its parent and leaves the folders above closed",
+      "passed" : true
+    },
+    {
+      "name" : "A sub-folder needs a parent in the current Space",
+      "passed" : true
+    },
+    {
+      "name" : "Folder tree lists the root and every folder below it",
+      "passed" : true
+    },
+    {
+      "name" : "Tree counts as open only when every folder is open",
+      "passed" : true
+    },
+    {
+      "name" : "Toggle opens the whole tree when any folder is closed",
+      "passed" : true
+    },
+    {
+      "name" : "Toggle closes the whole tree once it is open",
+      "passed" : true
+    },
+    {
+      "name" : "Tree toggle keeps the session valid",
+      "passed" : true
+    },
+    {
+      "name" : "Folder contents count direct children only",
+      "passed" : true
+    },
+    {
+      "name" : "Three tabs form a split group filed where the first tab sits",
+      "passed" : true
+    },
+    {
+      "name" : "Split group members point at the group",
+      "passed" : true
+    },
+    {
+      "name" : "Opening a split selects the group",
+      "passed" : true
+    },
+    {
+      "name" : "Split group keeps the session valid",
+      "passed" : true
+    },
+    {
+      "name" : "Two tabs take the plain split and leave no group behind",
+      "passed" : true
+    },
+    {
+      "name" : "One tab is only selected",
+      "passed" : true
+    },
+    {
+      "name" : "Unknown tabs change nothing",
+      "passed" : true
+    },
+    {
+      "name" : "Split commands keep the session valid",
+      "passed" : true
+    },
+    {
+      "name" : "Tagged pages load on launch until the switch is turned off",
+      "passed" : true
+    },
+    {
+      "name" : "Switching the launch load off leaves the marked page out of the list",
+      "passed" : true
+    },
+    {
+      "name" : "A folder made afterwards takes the default open state and icon",
+      "passed" : true
+    },
+    {
+      "name" : "Clearing the default icon gives the next folder the plain symbol",
+      "passed" : true
+    },
+    {
+      "name" : "The switches survive a saved session",
+      "passed" : true
+    },
+    {
+      "name" : "A session saved before the switches existed still loads marked pages and opens new folders",
+      "passed" : true
+    },
+    {
+      "name" : "The switches keep the session valid",
+      "passed" : true
+    },
+    {
+      "name" : "A static cache rule normalizes its prefix",
+      "passed" : true
+    },
+    {
+      "name" : "A static cache rule rejects addresses without an http(s) host",
+      "passed" : true
+    },
+    {
+      "name" : "A static cache rule keeps its validity inside 1...3650 days",
+      "passed" : true
+    },
+    {
+      "name" : "The longest matching prefix wins",
+      "passed" : true
+    },
+    {
+      "name" : "A prefix only matches the start of the address",
+      "passed" : true
+    },
+    {
+      "name" : "A static cache rule round-trips through JSON",
+      "passed" : true
+    },
+    {
+      "name" : "A rule saved before the validity field decodes with the default",
+      "passed" : true
+    },
+    {
+      "name" : "A malformed rule is rejected instead of loaded",
+      "passed" : true
+    },
+    {
+      "name" : "Duplicate static cache prefixes fail validation",
+      "passed" : true
+    },
+    {
+      "name" : "Distinct static cache prefixes validate",
+      "passed" : true
+    },
+    {
+      "name" : "Static cache rules survive the session file",
+      "passed" : true
+    },
+    {
+      "name" : "A session from before the feature still decodes",
+      "passed" : true
+    },
+    {
+      "name" : "A saved response is served back with its status and headers",
+      "passed" : true
+    },
+    {
+      "name" : "A response past its validity is a miss and is removed",
+      "passed" : true
+    },
+    {
+      "name" : "Failed, empty and partial responses are not stored",
+      "passed" : true
+    },
+    {
+      "name" : "A reopened store serves what the previous one saved",
+      "passed" : true
+    },
+    {
+      "name" : "Cache keys are stable file names",
+      "passed" : true
+    },
+    {
+      "name" : "The store evicts the least recently used entry above its capacity",
+      "passed" : true
+    },
+    {
+      "name" : "Clearing the store removes every entry",
+      "passed" : true
+    },
+    {
+      "name" : "Credential host normalizes case and trailing dot",
+      "passed" : true
+    },
+    {
+      "name" : "Credential matches the saved host and its subdomains",
+      "passed" : true
+    },
+    {
+      "name" : "Credential does not match a sibling or a parent of a subdomain entry",
+      "passed" : true
+    },
+    {
+      "name" : "WWW prefix is stripped on both sides",
+      "passed" : true
+    },
+    {
+      "name" : "Empty hosts never match",
+      "passed" : true
+    },
+    {
+      "name" : "URL host parses for the sample",
+      "passed" : true
+    },
+    {
+      "name" : "Generated password honors length",
+      "passed" : true
+    },
+    {
+      "name" : "Generated password covers every character class",
+      "passed" : true
+    },
+    {
+      "name" : "Generated passwords differ",
+      "passed" : true
+    },
+    {
+      "name" : "Missing vault file reads as empty",
+      "passed" : true
+    },
+    {
+      "name" : "Vault file starts with its magic header",
+      "passed" : true
+    },
+    {
+      "name" : "Plaintext password is absent from the encrypted file",
+      "passed" : true
+    },
+    {
+      "name" : "Vault file is private to the user",
+      "passed" : true
+    },
+    {
+      "name" : "Round trip restores the entry",
+      "passed" : true
+    },
+    {
+      "name" : "Host query filters storage",
+      "passed" : true
+    },
+    {
+      "name" : "Non-matching host is excluded",
+      "passed" : true
+    },
+    {
+      "name" : "Foreign file is rejected",
+      "passed" : true
+    },
+    {
+      "name" : "Unreadable vault blocks writes",
+      "passed" : true
+    },
+    {
+      "name" : "Rejected save preserves original bytes",
+      "passed" : true
+    },
+    {
+      "name" : "A fresh instance decrypts with the existing key",
+      "passed" : true
+    },
+    {
+      "name" : "Stale writer rejects concurrent edits",
+      "passed" : true
+    },
+    {
+      "name" : "Legacy vault with an existing v2 key migrates and preserves its ciphertext",
+      "passed" : true
+    },
+    {
+      "name" : "An unreadable vault never generates a replacement key",
+      "passed" : true
+    },
+    {
+      "name" : "A v1-only installation creates its v2 key after decrypting the original",
+      "passed" : true
+    },
+    {
+      "name" : "Scope preserves www, profile and nondefault ports",
+      "passed" : true
+    },
+    {
+      "name" : "Legacy entries require manual use and remote HTTP is excluded",
+      "passed" : true
+    },
+    {
+      "name" : "Vault origins keep HTTP and nondefault ports for IPv4, IPv6 and domain names",
+      "passed" : true
+    },
+    {
+      "name" : "Remote HTTP credentials require explicit fill at the same origin and profile",
+      "passed" : true
+    },
+    {
+      "name" : "Vault origins reject unsupported schemes, empty hosts and invalid ports",
+      "passed" : true
+    },
+    {
+      "name" : "The editor defaults a host with query URLs to HTTPS and removes the default port",
+      "passed" : true
+    },
+    {
+      "name" : "Canonical IPv6 matches older full-form entries without widening their scope",
+      "passed" : true
+    },
+    {
+      "name" : "Legacy IPv6 host entries match equivalent HTTPS hosts only through manual fill",
+      "passed" : true
+    },
+    {
+      "name" : "IPv4-mapped IPv6 uses WebKit's hex origin and stays outside the automatic allowlist",
+      "passed" : true
+    },
+    {
+      "name" : "Batched use persists only the latest timestamp and preserves edit versions",
+      "passed" : true
+    },
+    {
+      "name" : "An edit based on the previous vault version merges concurrent use metadata",
+      "passed" : true
+    },
+    {
+      "name" : "A queued password use cannot restore a deleted entry",
+      "passed" : true
+    },
+    {
+      "name" : "Website icon reads the independent profile database",
+      "passed" : true
+    },
+    {
+      "name" : "Same URL has an isolated icon cache per Profile",
+      "passed" : true
+    },
+    {
+      "name" : "Favicon lookup leaves its source database unchanged",
+      "passed" : true
+    },
+    {
+      "name" : "Favicon lookup rejects directory traversal",
+      "passed" : true
+    },
+    {
+      "name" : "Local file URLs are never website-icon requests",
+      "passed" : true
+    },
+    {
+      "name" : "Private icon cache files use restricted permissions",
+      "passed" : true
+    },
+    {
+      "name" : "Website icons remain available from the private disk cache",
+      "passed" : true
+    },
+    {
+      "name" : "A live icon replaces a recent miss and identical bytes do not invalidate rows",
+      "passed" : true
+    },
+    {
+      "name" : "Restored tabs keep exact page icons and reuse the site default only within their origin and Profile",
+      "passed" : true
+    },
+    {
+      "name" : "Local documents cannot populate the website icon cache",
+      "passed" : true
+    },
+    {
+      "name" : "Offline archive copies support documents",
+      "passed" : true
+    },
+    {
+      "name" : "Offline archive skips the Chromium profile",
+      "passed" : true
+    },
+    {
+      "name" : "Offline archive copies icon caches",
+      "passed" : true
+    },
+    {
+      "name" : "Offline archive counts the copied files",
+      "passed" : true
+    },
+    {
+      "name" : "Offline archive writes a manifest",
+      "passed" : true
+    },
+    {
+      "name" : "Offline archive files are private",
+      "passed" : true
+    },
+    {
+      "name" : "Unchanged archive files are reused",
+      "passed" : true
+    },
+    {
+      "name" : "An archive cannot read itself as the source",
+      "passed" : true
+    },
+    {
+      "name" : "A source without the sidebar is rejected",
+      "passed" : true
+    },
+    {
+      "name" : "Explicit environment override wins",
+      "passed" : true
+    },
+    {
+      "name" : "The private archive is recognised as a source",
+      "passed" : true
+    },
+    {
+      "name" : "Arc icon caches resolve through MD5(itemID)",
+      "passed" : true
+    },
+    {
+      "name" : "Malformed item IDs are rejected",
+      "passed" : true
+    },
+    {
+      "name" : "Sidebar and archive caches stay separate folders",
+      "passed" : true
+    },
+    {
+      "name" : "Fixture encryption succeeds",
+      "passed" : true
+    },
+    {
+      "name" : "AES-GCM-free cookie payload decrypts",
+      "passed" : true
+    },
+    {
+      "name" : "Unrelated prefixes are ignored",
+      "passed" : true
+    },
+    {
+      "name" : "Cookie fixture schema",
+      "passed" : true
+    },
+    {
+      "name" : "Cookies decrypt from the database",
+      "passed" : true
+    },
+    {
+      "name" : "Expired cookies are skipped",
+      "passed" : true
+    },
+    {
+      "name" : "Skipped expired cookies are counted",
+      "passed" : true
+    },
+    {
+      "name" : "Cookie flags survive",
+      "passed" : true
+    },
+    {
+      "name" : "Secure Preferences marks disabled extensions",
+      "passed" : true
+    },
+    {
+      "name" : "Missing Secure Preferences means nothing disabled",
+      "passed" : true
+    },
+    {
+      "name" : "Boost records parse",
+      "passed" : true
+    },
+    {
+      "name" : "Boost host and CSS survive",
+      "passed" : true
+    },
+    {
+      "name" : "Disabled boosts stay disabled",
+      "passed" : true
+    },
+    {
+      "name" : "Duplicate storage rows collapse",
+      "passed" : true
+    },
+    {
+      "name" : "Unrelated values are ignored",
+      "passed" : true
+    },
+    {
+      "name" : "Same-shaped rows outside the Boost namespace are ignored",
+      "passed" : true
+    },
+    {
+      "name" : "Snappy table rows decode",
+      "passed" : true
+    },
+    {
+      "name" : "Long CSS survives compression",
+      "passed" : true
+    },
+    {
+      "name" : "Table rows keep their disabled flag",
+      "passed" : true
+    },
+    {
+      "name" : "Snapshot copies profile data",
+      "passed" : true
+    },
+    {
+      "name" : "Snapshot copies nested extensions",
+      "passed" : true
+    },
+    {
+      "name" : "Snapshot ignores unrelated files",
+      "passed" : true
+    },
+    {
+      "name" : "Snapshot reports what it copied",
+      "passed" : true
+    },
+    {
+      "name" : "Snapshot refreshes changed files",
+      "passed" : true
+    },
+    {
+      "name" : "Type travel prefers the tab prefix",
+      "passed" : true
+    },
+    {
+      "name" : "Type travel finds a folder",
+      "passed" : true
+    },
+    {
+      "name" : "Type travel finds another Space",
+      "passed" : true
+    },
+    {
+      "name" : "Type travel ignores a blank query",
+      "passed" : true
+    },
+    {
+      "name" : "A bounded sidebar search preserves numeric title order and earlier equal-rank ties",
+      "passed" : true
+    },
+    {
+      "name" : "Searching a host preserves its displayed detail and honors a zero limit",
+      "passed" : true
+    },
+    {
+      "name" : "Cloud snapshot round trip",
+      "passed" : true
+    },
+    {
+      "name" : "Cloud echo is ignored",
+      "passed" : true
+    },
+    {
+      "name" : "Cloud adopts untouched remote",
+      "passed" : true
+    },
+    {
+      "name" : "Cloud keeps both sides when each changed",
+      "passed" : true
+    },
+    {
+      "name" : "Cloud adopt keeps this device",
+      "passed" : true
+    },
+    {
+      "name" : "Cloud cursor stays private",
+      "passed" : true
+    },
+    {
+      "name" : "Queued saves persist the latest immutable snapshot",
+      "passed" : true
+    },
+    {
+      "name" : "Rapid queued saves coalesce into one write",
+      "passed" : true
+    },
+    {
+      "name" : "Session encoding and file writes run off the main thread",
+      "passed" : true
+    },
+    {
+      "name" : "Asynchronous session files retain private permissions",
+      "passed" : true
+    },
+    {
+      "name" : "Serial flush preserves the previous valid backup",
+      "passed" : true
+    },
+    {
+      "name" : "Asynchronous snapshots reuse the complete session format",
+      "passed" : true
+    },
+    {
+      "name" : "External valid bytes become the backup and a corrupt replacement cannot displace them",
+      "passed" : true
+    },
+    {
+      "name" : "Async flush checks external future schema even for an unchanged state",
+      "passed" : true
+    },
+    {
+      "name" : "Failed async flush leaves future schema intact",
+      "passed" : true
+    },
+    {
+      "name" : "Async write failure is reported to the caller",
+      "passed" : true
+    },
+    {
+      "name" : "Failed writes can be retried without losing the snapshot",
+      "passed" : true
+    },
+    {
+      "name" : "Failed checks can carry expected, observed and error without null placeholders",
+      "passed" : true
+    },
+    {
+      "name" : "Passing checks keep the original name and passed fields",
+      "passed" : true
+    }
+  ],
+  "failed" : 0,
+  "passed" : 551
+}

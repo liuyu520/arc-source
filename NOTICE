@@ -1,0 +1,11 @@
+Arc and the Arc application are products and trademarks of The Browser Company.
+This project is an independent implementation of selected browser interactions.
+The original Arc executable, ArcCore engine, icons, Firebase configuration,
+service credentials, user profiles and account sessions are not included in the
+source or application delivery archives.
+
+source/LICENSE covers the independently written implementation. It does not
+relicense Arc or the evidence extracted from a locally installed Arc bundle.
+analysis/Arc.sdef is a local inspection copy of the original scripting interface.
+Analysis metadata, strings and disassembly identify their original binary source
+and hashes in analysis/bundle.json.

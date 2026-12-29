@@ -1,0 +1,9 @@
+[
+  {
+    "name": "_$s19SearchClientManagerAAC11rankingData33_8F09D37337CEF32BA365C5949388EF5FLL3for027CommandBarAdditionalRankinge5StoreB00mnopE0V9ADKModels16BrowserContextIDV_tF",
+    "address": 4304685472,
+    "defined": true,
+    "section": 1,
+    "demangled": "SearchClientManager.SearchClientManager.(rankingData in _8F09D37337CEF32BA365C5949388EF5F)(for: ADKModels.BrowserContextID) -> CommandBarAdditionalRankingDataStoreClient.CommandBarAdditionalRankingData"
+  }
+]

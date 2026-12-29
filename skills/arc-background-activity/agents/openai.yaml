@@ -1,0 +1,4 @@
+interface:
+  display_name: "离开前台后的网页与 GPU"
+  short_description: "排查 Tag、保持Active、任务管理器、后台资源占用和挂起异常"
+  default_prompt: "使用 $arc-background-activity 根据任务管理器的保留原因排查后台页面，复用现有活动策略和无头检查验证休眠、回收及进程恢复。"

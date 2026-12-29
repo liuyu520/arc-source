@@ -1,0 +1,51 @@
+{
+  "clean_shutdown_verified": true,
+  "cookie_database_integrity_verified": true,
+  "executable_sha256": "31209bdd74486b3043ccdbc38de33e9844ffd914145c506f0f6a6c8f9d5ffc46",
+  "exit_code": 0,
+  "fixture": {
+    "contextDirectory": "Default",
+    "contextIncognito": false,
+    "fixtureCookiePresent": true,
+    "fixtureTitleMatched": true,
+    "forcedExit": false,
+    "nativeRunLoopExitCode": 0,
+    "nativeRunLoopReturned": true,
+    "nativeTerminationAccepted": true,
+    "nativeTerminationCallback": true,
+    "nativeTerminationReply": 2,
+    "nonFixtureCookieCount": 87,
+    "nonFixtureCookiesWithValues": 86,
+    "observedPropertyChanges": {
+      "canGoBack": 3,
+      "canGoForward": 3,
+      "isLoading": 3,
+      "loadProgress": 7,
+      "title": 2,
+      "url": 1
+    },
+    "preferences_present_after_shutdown": true,
+    "stage": "render",
+    "temporaryProfileEntries": [
+      "User Data",
+      "ProfileImport.json"
+    ],
+    "temporaryProfileFilesPresent": true,
+    "title": "ArcCore Native Fixture",
+    "version": "155.0.8059.40",
+    "viewMounted": 1
+  },
+  "fixture_cookie_database_present": true,
+  "fixture_cookie_persisted": true,
+  "framework_api_loaded": true,
+  "framework_version": "155.0.8059.40",
+  "independent_profile_requested": true,
+  "initialization": "fixture_passed",
+  "key_material_exported": false,
+  "native_log_in_private_directory": true,
+  "original_profile_unchanged": true,
+  "profile_isolation_verified": true,
+  "real_arc_profile_requested": false,
+  "temporary_profile_file_count": 8290,
+  "test_keychain": false
+}

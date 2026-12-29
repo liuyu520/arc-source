@@ -1,0 +1,112 @@
+{
+  "datasets" : [
+    {
+      "atomic_session_save" : {
+        "checksum" : 1000,
+        "median_ms" : 2.759583,
+        "p95_ms" : 3.439375,
+        "samples" : 10
+      },
+      "folders" : 10,
+      "lookup_all_tabs" : {
+        "checksum" : 17700,
+        "median_ms" : 0.516708,
+        "p95_ms" : 0.534833,
+        "samples" : 30
+      },
+      "navigation_transaction" : {
+        "checksum" : 210,
+        "median_ms" : 0.099084,
+        "p95_ms" : 0.115584,
+        "samples" : 30
+      },
+      "serialized_bytes" : 30786,
+      "sidebar_tree" : {
+        "checksum" : 420004980,
+        "median_ms" : 0.61325,
+        "p95_ms" : 0.656667,
+        "samples" : 30
+      },
+      "tabs" : 100,
+      "validation" : {
+        "checksum" : 3000,
+        "median_ms" : 0.080333,
+        "p95_ms" : 0.085209,
+        "samples" : 30
+      }
+    },
+    {
+      "atomic_session_save" : {
+        "checksum" : 5000,
+        "median_ms" : 11.781375,
+        "p95_ms" : 12.503458,
+        "samples" : 10
+      },
+      "folders" : 50,
+      "lookup_all_tabs" : {
+        "checksum" : 101700,
+        "median_ms" : 12.697291,
+        "p95_ms" : 12.892542,
+        "samples" : 30
+      },
+      "navigation_transaction" : {
+        "checksum" : 210,
+        "median_ms" : 0.769125,
+        "p95_ms" : 0.830917,
+        "samples" : 30
+      },
+      "serialized_bytes" : 158907,
+      "sidebar_tree" : {
+        "checksum" : 1281048000,
+        "median_ms" : 11.968417,
+        "p95_ms" : 12.314292,
+        "samples" : 30
+      },
+      "tabs" : 500,
+      "validation" : {
+        "checksum" : 15000,
+        "median_ms" : 0.657708,
+        "p95_ms" : 0.763459,
+        "samples" : 30
+      }
+    },
+    {
+      "atomic_session_save" : {
+        "checksum" : 10000,
+        "median_ms" : 22.560583,
+        "p95_ms" : 23.08175,
+        "samples" : 10
+      },
+      "folders" : 100,
+      "lookup_all_tabs" : {
+        "checksum" : 206700,
+        "median_ms" : 50.70925,
+        "p95_ms" : 51.44525,
+        "samples" : 30
+      },
+      "navigation_transaction" : {
+        "checksum" : 210,
+        "median_ms" : 2.039625,
+        "p95_ms" : 2.133541,
+        "samples" : 30
+      },
+      "serialized_bytes" : 317145,
+      "sidebar_tree" : {
+        "checksum" : 2361155400,
+        "median_ms" : 46.371625,
+        "p95_ms" : 61.6675,
+        "samples" : 30
+      },
+      "tabs" : 1000,
+      "validation" : {
+        "checksum" : 30000,
+        "median_ms" : 1.80075,
+        "p95_ms" : 1.964042,
+        "samples" : 30
+      }
+    }
+  ],
+  "kind" : "synthetic_core_benchmark",
+  "measured_scope" : "model validation, sidebar queries, lookups, navigation transaction and atomic storage; no website content",
+  "os" : "Version 26.6.2 (Build 25G83)"
+}

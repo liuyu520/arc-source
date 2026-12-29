@@ -1,0 +1,9 @@
+{
+  "executable_sha256": "092aaabf4b5fa3abc1d5e9030374aa8e1f0e2ab8db27a34c8ff774cf636537aa",
+  "exit_code": -15,
+  "framework_api_loaded": true,
+  "framework_version": "155.0.8059.40",
+  "initialization": "probe_failed",
+  "key_material_exported": false,
+  "real_arc_profile_opened": false
+}

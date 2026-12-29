@@ -1,0 +1,108 @@
+{
+  "checks": [
+    {
+      "name": "All native Space IDs preserved",
+      "passed": true
+    },
+    {
+      "name": "All native tab IDs preserved",
+      "passed": true
+    },
+    {
+      "name": "All native folder IDs preserved",
+      "passed": true
+    },
+    {
+      "name": "All native split group IDs preserved",
+      "passed": true
+    },
+    {
+      "name": "Native tab URLs and custom titles preserved",
+      "passed": true
+    },
+    {
+      "name": "Folder hierarchy preserved",
+      "passed": true
+    },
+    {
+      "name": "Native custom tab icons preserved",
+      "passed": true
+    },
+    {
+      "name": "Root and nested item ordering preserved",
+      "passed": true
+    },
+    {
+      "name": "Split child ordering and orientation preserved",
+      "passed": true
+    },
+    {
+      "name": "Opaque native items retained losslessly",
+      "passed": true
+    },
+    {
+      "name": "No source sidebar item discarded",
+      "passed": true
+    },
+    {
+      "name": "Native themes retained losslessly",
+      "passed": true
+    },
+    {
+      "name": "Space order preserved",
+      "passed": true
+    },
+    {
+      "name": "Focused Space preserved",
+      "passed": true
+    },
+    {
+      "name": "Sidebar width preserved",
+      "passed": true
+    },
+    {
+      "name": "Full state and unknown Arc fields survive JSON round trip",
+      "passed": true
+    },
+    {
+      "name": "State invariants valid",
+      "passed": true
+    },
+    {
+      "name": "Native UI retains all imported Spaces and tabs",
+      "passed": true
+    },
+    {
+      "name": "Original shortcut overrides applied to AppKit menus",
+      "passed": true
+    },
+    {
+      "name": "Nested source folders remain addressable after expansion",
+      "passed": true
+    },
+    {
+      "name": "Imported split group mounts every native pane",
+      "passed": true
+    },
+    {
+      "name": "Imported split proportions preserved",
+      "passed": true
+    },
+    {
+      "name": "Imported user session survives disk reload",
+      "passed": true
+    },
+    {
+      "name": "Imported personal session is private",
+      "passed": true
+    },
+    {
+      "name": "Configuration UI check performs no page navigation",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 25,
+  "original_configuration_unchanged": true,
+  "executable_sha256": "2394f3e6aea55f9309e5ee27259cbe5c10dff2013b2c0d9c420353291300c162"
+}

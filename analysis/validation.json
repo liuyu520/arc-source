@@ -1,0 +1,210 @@
+{
+  "app_executable_sha256": "9eb8ba7abe086dce73f488fc464954b58da9d4ee7e003c26a62fd0e5b164bf1c",
+  "arc_follow_ui_passed": 32,
+  "arc_import": {
+    "imported": {
+      "archivedTabs": 9,
+      "containerItems": 7,
+      "folders": 10,
+      "preservedItems": 4,
+      "profiles": 1,
+      "sourceItems": 158,
+      "spaces": 3,
+      "splitGroups": 1,
+      "tabs": 136,
+      "visitedItems": 158,
+      "warnings": [
+        "Easel/\u975e\u7f51\u9875\u9879\u76ee\u7684\u539f\u59cb\u914d\u7f6e\u4e0e\u987a\u5e8f\u5df2\u5b8c\u6574\u4fdd\u7559\uff1bWebKit \u7248\u4e0d\u63d0\u4f9b\u539f\u7248 Easel \u7f16\u8f91\u5668\u3002"
+      ]
+    },
+    "verification": {
+      "checks": [
+        {
+          "name": "All native Space IDs preserved",
+          "passed": true
+        },
+        {
+          "name": "All native tab IDs preserved",
+          "passed": true
+        },
+        {
+          "name": "All native folder IDs preserved",
+          "passed": true
+        },
+        {
+          "name": "All native split group IDs preserved",
+          "passed": true
+        },
+        {
+          "name": "Native tab URLs and custom titles preserved",
+          "passed": true
+        },
+        {
+          "name": "Folder hierarchy preserved",
+          "passed": true
+        },
+        {
+          "name": "Native custom tab icons preserved",
+          "passed": true
+        },
+        {
+          "name": "Root and nested item ordering preserved",
+          "passed": true
+        },
+        {
+          "name": "Split child ordering and orientation preserved",
+          "passed": true
+        },
+        {
+          "name": "Opaque native items retained losslessly",
+          "passed": true
+        },
+        {
+          "name": "No source sidebar item discarded",
+          "passed": true
+        },
+        {
+          "name": "Native themes retained losslessly",
+          "passed": true
+        },
+        {
+          "name": "Space order preserved",
+          "passed": true
+        },
+        {
+          "name": "Focused Space preserved",
+          "passed": true
+        },
+        {
+          "name": "Sidebar width preserved",
+          "passed": true
+        },
+        {
+          "name": "Full state and unknown Arc fields survive JSON round trip",
+          "passed": true
+        },
+        {
+          "name": "State invariants valid",
+          "passed": true
+        }
+      ],
+      "failed": 0,
+      "passed": 17
+    }
+  },
+  "arc_import_ui_passed": 25,
+  "arc_migration": {
+    "archive": 9,
+    "customTabIcons": 6,
+    "folders": 10,
+    "migration_backup_count": 1,
+    "preservedItems": 4,
+    "session_permissions": "0o600",
+    "sidebarWidth": 228,
+    "sourceItems": 158,
+    "source_unchanged": true,
+    "spaces": 3,
+    "splitGroups": 1,
+    "tabs": 136
+  },
+  "arc_source_unchanged": true,
+  "configuration_mode": "independent",
+  "core_failed": 0,
+  "core_passed": 266,
+  "design_checks_passed": 88,
+  "engine": "WebKit",
+  "extracted_signature_verified": true,
+  "ghidra": {
+    "failed": 0,
+    "succeeded": 22,
+    "targets": 22
+  },
+  "independent_mode_migration": {
+    "automatic_follow_enabled": false,
+    "configuration_mode": "independent",
+    "folders": 10,
+    "mode_migration_backups": 1,
+    "private_session_permissions": "0o600",
+    "spaces": 3,
+    "tabs": 136
+  },
+  "independent_profile_copy_checks": {
+    "bytes": 387667621,
+    "critical_files_byte_identical": true,
+    "excluded_process_files": 4,
+    "files": 8284,
+    "independent": true,
+    "key_material_exported": false,
+    "reused_existing_copy": false,
+    "source_unchanged": true,
+    "sqlite_integrity_checked": 4
+  },
+  "integration_failed": 0,
+  "integration_passed": 58,
+  "integration_timestamp": "2026-11-30T05:44:16Z",
+  "minimum_macos": "14.0",
+  "native_independent_status": {
+    "executable_sha256": "2025c1daedb6f0ec921439dab08dce4f2d4894ae99032be5aeda46cbaf4a0361",
+    "exit_code": 0,
+    "fixture": {
+      "contextDirectory": "Default",
+      "contextIncognito": false,
+      "fixtureCookiePresent": true,
+      "fixtureTitleMatched": true,
+      "preferences_present_after_shutdown": true,
+      "stage": "render",
+      "temporaryProfileEntries": [
+        "User Data",
+        "ProfileImport.json"
+      ],
+      "temporaryProfileFilesPresent": true,
+      "title": "ArcCore Native Fixture",
+      "version": "155.0.8059.40",
+      "viewMounted": 1
+    },
+    "fixture_cookie_database_present": true,
+    "framework_api_loaded": true,
+    "framework_version": "155.0.8059.40",
+    "independent_profile_requested": true,
+    "initialization": "fixture_passed",
+    "key_material_exported": false,
+    "original_profile_unchanged": true,
+    "profile_isolation_verified": true,
+    "real_arc_profile_requested": false,
+    "temporary_profile_file_count": 8294,
+    "test_keychain": false
+  },
+  "native_isolated_status": {
+    "executable_sha256": "2025c1daedb6f0ec921439dab08dce4f2d4894ae99032be5aeda46cbaf4a0361",
+    "exit_code": 0,
+    "fixture": {
+      "contextDirectory": "Default",
+      "contextIncognito": false,
+      "fixtureCookiePresent": true,
+      "fixtureTitleMatched": true,
+      "preferences_present_after_shutdown": false,
+      "stage": "render",
+      "temporaryProfileEntries": [
+        "User Data"
+      ],
+      "temporaryProfileFilesPresent": false,
+      "title": "ArcCore Native Fixture",
+      "version": "155.0.8059.40",
+      "viewMounted": 1
+    },
+    "fixture_cookie_database_present": true,
+    "framework_api_loaded": true,
+    "framework_version": "155.0.8059.40",
+    "independent_profile_requested": false,
+    "initialization": "fixture_passed",
+    "key_material_exported": false,
+    "profile_isolation_verified": true,
+    "real_arc_profile_requested": false,
+    "temporary_profile_file_count": 187,
+    "test_keychain": true
+  },
+  "profile_clone_checks_passed": 13,
+  "replica_architecture": "arm64",
+  "signature_verified": true,
+  "tested_os": "Version 26.6.2 (Build 25G83)"
+}

@@ -1,0 +1,48 @@
+{
+  "checks": {
+    "a refused copy is explained": true,
+    "a refused copy is persisted": true,
+    "a refused copy stays visible": true,
+    "extensions were installed": true,
+    "history was imported": true,
+    "icons were imported": true,
+    "imported boosts are stored": true,
+    "live support data touched nothing": true,
+    "offline takeover counts as data": true,
+    "private chromium copy unchanged": true,
+    "runner reported no failure": true,
+    "session keeps the workspace": true,
+    "session remembers the imported history": true,
+    "source archived or refusal recorded": true
+  },
+  "failed": 0,
+  "imported": {
+    "archiveRecorded": true,
+    "boosts": 0,
+    "cookieButtonDropsCookie": true,
+    "cookieSwitchInSettings": true,
+    "cookies": 67,
+    "executable_path": "/Volumes/T7Shield/work/git/ghidra/projects/arc-replica/source/.build/Arc Replica.app/Contents/MacOS/ArcReplica",
+    "executable_sha256": "14f25aeb9245fc55f84990361fc16e8e4bf2519745dacea92e00bbd160791a6f",
+    "extensions": 10,
+    "hasOfflineData": true,
+    "history": 1001,
+    "icons": 323,
+    "importedHistory": 1001,
+    "logins": 12,
+    "offlineImportTitles": [
+      "\u4ece\u539f Arc \u8865\u9f50\u5386\u53f2\u3001\u5bc6\u7801\u3001Cookie\u3001\u56fe\u6807\u4e0e\u6269\u5c55",
+      "\u4ece\u539f Arc \u8865\u9f50\u5386\u53f2\u3001\u5bc6\u7801\u3001\u56fe\u6807\u4e0e\u6269\u5c55"
+    ],
+    "persistedCookieReuse": true,
+    "persistedRetryPending": true,
+    "retryPending": true,
+    "skipped": [
+      "\u5f85\u91cd\u8bd5\uff1a\u539f Arc \u6b63\u5728\u8fd0\u884c\u3002\u9000\u51fa Arc \u540e\u518d\u5237\u65b0\u79bb\u7ebf\u526f\u672c\u3002",
+      "\u5df2\u8df3\u8fc7 3 \u6761\u65e9\u5df2\u8fc7\u671f\u7684 Cookie\uff1b\u5bf9\u5e94\u7ad9\u70b9\u9700\u91cd\u65b0\u767b\u5f55\u3002"
+    ],
+    "storedBoosts": 0,
+    "tabs": 134
+  },
+  "live_support_unchanged": false
+}

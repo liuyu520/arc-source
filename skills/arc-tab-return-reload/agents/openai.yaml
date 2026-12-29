@@ -1,0 +1,4 @@
+interface:
+  display_name: "切回已打开的标签"
+  short_description: "排查切回标签时重新加载、访问排序、共用时钟和压力下的回收"
+  default_prompt: "使用 $arc-tab-return-reload 排查切走或离开前台后页面被重新加载。刚离开的页面保持活动更久，更旧的页面更早挂起，内存或发热吃紧时再缩短。不要按网址或标签种类各写一档。要一直留下的地址改走 arc-resident-websites。"
