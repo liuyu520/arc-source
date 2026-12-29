@@ -14,43 +14,46 @@ struct WorkspaceView: View {
     var body: some View {
         ZStack {
             nativeBackground
-            HStack(spacing: 0) {
-                if store.state.sidebarVisible {
-                    HStack(spacing: 0) {
-                        SidebarView(store: store, compact: sidebarIsCompact).equatable()
-                            .frame(width: sidebarWidth).frame(maxHeight: .infinity)
-                        sidebarDivider
-                    }
-                    .frame(maxHeight: .infinity)
-                    .background(SidebarHoverTracker(onChange: updateSidebarHover))
-                }
-                VStack(spacing: 0) {
-                    BrowserToolbar(store: store)
-                        .frame(minHeight: ReplicaTheme.toolbarRowMinimum)
-                        .padding(.top, ReplicaTheme.toolbarTopInset)
-                        .padding(.bottom, ReplicaTheme.toolbarBottomGap)
-                    content.clipShape(RoundedRectangle(cornerRadius: ReplicaTheme.pageCornerRadius))
-                        .overlay(
-                            RoundedRectangle(cornerRadius: ReplicaTheme.pageCornerRadius).stroke(
-                                Line.hairline, lineWidth: 1)
-                        )
-                        // The page floats over the tinted chrome. The shadow belongs to a plain
-                        // shape behind it, so the web view layer is never rasterised for it.
-                        .background {
-                            RoundedRectangle(cornerRadius: ReplicaTheme.pageCornerRadius, style: .continuous)
-                                .fill(.white)
-                                .shadow(DropShadow.card)
-                                .accessibilityHidden(true)
+            VStack(spacing: 0) {
+                HStack(spacing: 0) {
+                    if store.state.sidebarVisible {
+                        HStack(spacing: 0) {
+                            SidebarView(store: store, compact: sidebarIsCompact).equatable()
+                                .frame(width: sidebarWidth).frame(maxHeight: .infinity)
+                            sidebarDivider
                         }
-                        .overlayPreferenceValue(FindPaneBounds.self) { panes in
-                            if store.showFind, let id = store.selectedTab?.id {
-                                GeometryReader { geometry in
-                                    FindBar(store: store, pane: panes[id].map { geometry[$0] })
+                        .frame(maxHeight: .infinity)
+                        .background(SidebarHoverTracker(onChange: updateSidebarHover))
+                    }
+                    VStack(spacing: 0) {
+                        BrowserToolbar(store: store)
+                            .frame(minHeight: ReplicaTheme.toolbarRowMinimum)
+                            .padding(.top, ReplicaTheme.toolbarTopInset)
+                            .padding(.bottom, ReplicaTheme.toolbarBottomGap)
+                        content.clipShape(RoundedRectangle(cornerRadius: ReplicaTheme.pageCornerRadius))
+                            .overlay(
+                                RoundedRectangle(cornerRadius: ReplicaTheme.pageCornerRadius).stroke(
+                                    Line.hairline, lineWidth: 1)
+                            )
+                            // The page floats over the tinted chrome. The shadow belongs to a plain
+                            // shape behind it, so the web view layer is never rasterised for it.
+                            .background {
+                                RoundedRectangle(cornerRadius: ReplicaTheme.pageCornerRadius, style: .continuous)
+                                    .fill(.white)
+                                    .shadow(DropShadow.card)
+                                    .accessibilityHidden(true)
+                            }
+                            .overlayPreferenceValue(FindPaneBounds.self) { panes in
+                                if store.showFind, let id = store.selectedTab?.id {
+                                    GeometryReader { geometry in
+                                        FindBar(store: store, pane: panes[id].map { geometry[$0] })
+                                    }
                                 }
                             }
-                        }
-                        .padding(.trailing, 10).padding(.bottom, 10)
-                }.frame(minWidth: ReplicaTheme.contentMinimumWidth)
+                            .padding(.trailing, 10)
+                    }.frame(minWidth: ReplicaTheme.contentMinimumWidth)
+                }
+                SpaceBar(store: store)
             }
             .onGeometryChange(for: CGFloat.self) {
                 $0.size.width
@@ -100,7 +103,9 @@ struct WorkspaceView: View {
             if let volumeID = store.volumeTabID, let tab = store.tab(volumeID) {
                 TabVolumeCard(store: store, tab: tab)
             }
-            if store.miniPlayerVisible { MiniPlayerBar(store: store) }
+            if store.miniPlayerVisible {
+                MiniPlayerBar(store: store).padding(.bottom, SpaceBar.height)
+            }
             if store.trayVisible { AppTrayBar(store: store) }
             if let previewID = store.sidebarPreviewTabID, let tab = store.tab(previewID),
                 !store.contentAlreadyShows(previewID)
@@ -120,7 +125,7 @@ struct WorkspaceView: View {
                     }
                     .padding(.horizontal, 14).padding(.vertical, 9)
                     .background(.regularMaterial, in: Capsule())
-                    .padding(.bottom, 22)
+                    .padding(.bottom, SpaceBar.height + 22)
                     .accessibilityElement(children: .combine)
                 }
             }
@@ -280,7 +285,8 @@ struct WorkspaceView: View {
         let point = event.locationInWindow
         let width = sidebarWidth + ReplicaTheme.paneDividerThickness
         updateSidebarHover(
-            point.x >= 0 && point.x <= width && point.y >= 0 && point.y <= content.bounds.height)
+            point.x >= 0 && point.x <= width && point.y >= SpaceBar.height
+                && point.y <= content.bounds.height)
     }
 
     @ViewBuilder var content: some View {

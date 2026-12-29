@@ -3,8 +3,20 @@ import ArcReplicaCore
 import ArcReplicaDesign
 import SwiftUI
 
-extension SidebarView {
-    var sidebarFooter: some View {
+/// A window-wide row with a scrollable middle. The sidebar never owns its viewport.
+struct SpaceBar: View {
+    static let height: CGFloat = 40
+    let store: BrowserStore
+    let spaces: [Space]
+    let selectedID: UUID
+
+    init(store: BrowserStore) {
+        self.store = store
+        spaces = store.state.spaces
+        selectedID = store.state.currentSpaceID
+    }
+
+    var body: some View {
         HStack(spacing: 0) {
             Button {
                 store.perform(.library)
@@ -18,8 +30,9 @@ extension SidebarView {
                 ScrollViewReader { proxy in
                     ScrollView(.horizontal) {
                         HStack(spacing: 0) {
-                            ForEach(store.state.spaces) { space in
-                                spaceButton(space).id(space.id)
+                            ForEach(spaces) { space in
+                                SpaceIconButton(store: store, space: space, selected: space.id == selectedID)
+                                    .id(space.id)
                             }
                         }
                         .frame(minWidth: viewport.size.width)
@@ -27,16 +40,17 @@ extension SidebarView {
                     }
                     .scrollIndicators(.hidden)
                     .scrollBounceBehavior(.basedOnSize, axes: .horizontal)
-                    .onChange(of: store.state.currentSpaceID, initial: true) { _, id in
+                    .onChange(of: selectedID, initial: true) { _, id in
                         guard store.spaceStripShouldCenter() else { return }
                         proxy.scrollTo(id, anchor: .center)
                     }
                     .onChange(of: viewport.size.width) { _, _ in
                         guard store.spaceStripShouldCenterOnResize() else { return }
-                        proxy.scrollTo(store.state.currentSpaceID, anchor: .center)
+                        proxy.scrollTo(selectedID, anchor: .center)
                     }
                 }
             }
+            .frame(maxWidth: SpaceIconButton.width * CGFloat(max(4, spaces.count)))
             .frame(height: 32)
 
             Button {
@@ -49,16 +63,13 @@ extension SidebarView {
         }
         .buttonStyle(.plain)
         .foregroundStyle(Ink.tertiary)
-        .padding(.horizontal, 5).padding(.vertical, 5)
-    }
-
-    private func spaceButton(_ space: Space) -> some View {
-        SpaceIconButton(
-            store: store, space: space, selected: space.id == store.state.currentSpaceID)
+        .frame(height: Self.height)
+        .padding(.horizontal, 10)
     }
 }
 
 private struct SpaceIconButton: View {
+    static let width: CGFloat = 34
     let store: BrowserStore
     let space: Space
     let selected: Bool
@@ -70,7 +81,7 @@ private struct SpaceIconButton: View {
         } label: {
             icon
                 .opacity(selected ? 1 : resting ? 0.78 : 0.5)
-                .frame(width: 34, height: 32).contentShape(Rectangle())
+                .frame(width: Self.width, height: 32).contentShape(Rectangle())
         }
         .help(space.title).accessibilityLabel("切换到 \(space.title)")
         .accessibilityAddTraits(selected ? .isSelected : [])

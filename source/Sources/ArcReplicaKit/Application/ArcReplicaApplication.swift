@@ -16,6 +16,7 @@ import ArcReplicaCore
             || CommandLine.arguments.contains("--web-context-menu-only")
             || CommandLine.arguments.contains("--page-find-only")
             || CommandLine.arguments.contains("--website-automation-only")
+            || CommandLine.arguments.contains("--space-bar-only")
             || CommandLine.arguments.contains("--space-cookies-only"))
     }
 

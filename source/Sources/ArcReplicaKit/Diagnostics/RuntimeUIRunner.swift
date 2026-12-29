@@ -3280,6 +3280,91 @@ import WebKit
         })
     }
 
+    private static func checkSpaceBar(
+        store: BrowserStore, window: NSWindow, output: URL, record: (ArcVerificationCheck) -> Void
+    ) async throws {
+        let workspace = NSHostingView(rootView: WorkspaceView(store: store))
+        workspace.sizingOptions = []
+        window.contentView = workspace
+        let width = workspace.bounds.width
+        let preferred = ReplicaTheme.sidebarDefault
+        guard let other = store.state.spaces.first(where: { $0.id != store.state.currentSpaceID }) else {
+            throw StateError.invalid("Missing second Space")
+        }
+        // The hidden host exposes no SwiftUI buttons via AX. Read each glyph along its midline.
+        let bar = window.convertToScreen(NSRect(x: 0, y: 0, width: width, height: SpaceBar.height))
+        func positions() -> [Int] {
+            workspace.layoutSubtreeIfNeeded()
+            guard let band = strip(ofRow: bar, from: bar.minX, width: width, in: window),
+                let background = pixel(band, column: 0) else { return [] }
+            var starts: [Int] = []
+            var previous = -10
+            for x in 0..<Int(width) {
+                guard let color = pixel(band, column: x * band.pixelsWide / Int(width)),
+                    max(abs(color.r - background.r), abs(color.g - background.g)) > 0.07 else { continue }
+                if x - previous > 8 { starts.append(x) }
+                previous = x
+            }
+            return starts
+        }
+        func settled(_ expected: CGFloat) async -> Bool {
+            await IntegrationRunner.waitFor {
+                workspace.layoutSubtreeIfNeeded()
+                guard let edge = dividerEdge(in: window) else { return false }
+                return abs(edge - expected) < 1 && positions().count == 4
+            }
+        }
+        let ready = await settled(NSWorkspace.shared.isVoiceOverEnabled ? preferred : preferred / 2)
+        let initial = positions()
+        let centered = initial.count == 4 && initial[1] < Int(width / 2) && initial[2] > Int(width / 2)
+            && abs(initial[0] + initial[3] - Int(width)) < 16
+        var layout = ArcVerificationCheck(name: "Space controls sit at the bottom center of the window",
+            passed: ready && centered, observed: String(describing: initial))
+        if let bitmap = workspace.bitmapImageRepForCachingDisplay(in: workspace.bounds) {
+            workspace.cacheDisplay(in: workspace.bounds, to: bitmap)
+            if let png = bitmap.representation(using: .png, properties: [:]) {
+                try png.write(to: output.deletingLastPathComponent().appendingPathComponent("workspace.png"))
+                layout.artifacts = ["workspace.png"]
+            }
+        }
+        record(layout)
+        // Keyboard search uses the same expanded width as pointer dwell without moving the cursor.
+        store.typeTravelQuery = "a"
+        let expanded = await settled(preferred)
+        record(.init(name: "Expanding the sidebar keeps every Space control in place",
+            passed: expanded && centered && positions() == initial))
+        store.clearTypeTravel()
+        _ = store.perform(.toggleSidebar)
+        let hidden = await IntegrationRunner.waitFor {
+            workspace.layoutSubtreeIfNeeded()
+            return dividerEdge(in: window) == nil
+        }
+        let stable = hidden && centered && positions() == initial
+        let marker = SolidIcon.icon("FF3B30")
+        store.change { $0.setIcon(marker, for: .space(other.id)) }
+        store.switchSpace(other.id)
+        let switched = await IntegrationRunner.waitFor {
+            workspace.layoutSubtreeIfNeeded()
+            return hasRed(in: strip(ofRow: bar, from: bar.midX, width: 40, in: window))
+        }
+        record(.init(name: "The same bar updates when switching Spaces with the sidebar hidden",
+            passed: stable && switched && store.state.currentSpaceID == other.id && !store.state.sidebarVisible))
+
+        store.change { state in
+            for i in 1...40 { state.addSpace(title: "Space \(i)") }
+            state.setIcon(marker, for: .space(state.currentSpaceID))
+        }
+        let visible = await IntegrationRunner.waitFor {
+            let row = positions()
+            guard let left = row.first, let right = row.last, left < 40, right > Int(width) - 40 else {
+                return false
+            }
+            return hasRed(in: strip(ofRow: bar, from: bar.maxX - 80, width: 38, in: window))
+        }
+        record(.init(name: "An overflowing strip reveals its last Space between the two fixed buttons",
+            passed: visible && !window.isVisible, observed: String(describing: positions())))
+    }
+
     /// The resting sidebar uses half of the preferred width. Moving the real pointer into and out of
     /// the navigation strip checks the transition without overwriting the saved width preference.
     private static func checkSidebarHoverWidth(
@@ -4446,6 +4531,11 @@ import WebKit
                     try await checkFindIdle(store: store, window: delegate.window, check: check)
                 }
                 check("Find checks never present a window", !delegate.window.isVisible)
+                try VerificationFiles.write(checks, to: output)
+                return
+            }
+            if CommandLine.arguments.contains("--space-bar-only") {
+                try await checkSpaceBar(store: store, window: delegate.window, output: output, record: record)
                 try VerificationFiles.write(checks, to: output)
                 return
             }

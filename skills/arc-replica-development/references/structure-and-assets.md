@@ -37,11 +37,11 @@ Python 工具复用 [project.py](../../../tools/arcdev/project.py) 的路径、`
 - 应用图标的设计输入是 [AppIcon.json](../../../source/Sources/ArcReplicaDesign/Resources/Icons/AppIcon.json)。底色和字母颜色按 [应用图标颜色](../../arc-app-icon/SKILL.md) 改这一份。复用 `AppIconArtwork` 与 `ArcAssetTool`；`make assets` 导出 iconset、PNG、PDF、SVG，构建脚本再用 iconutil 生成 ICNS。修改源数据后重建，不分别编辑多个尺寸或已签名 app 内的生成文件。
 - 名称、版本等使用 [AppIdentity.json](../../../source/Sources/ArcReplicaDesign/Resources/AppIdentity.json)，界面与 Info.plist 共用。最低系统声明与 Package.swift 保持一致；品牌变更不应改变会话身份。系统符号在当前机器可用，不等于最低系统已经验收。
 
-## 侧栏底部布局
+## 窗口底部布局
 
-- 在 `SidebarFooter.swift` 调整底栏。左端「归档与历史」调用 `.library`，右端加号调用 `.newSpace`。两端保留等宽点击区域，中间的 Space 按钮组在可用宽度内居中。空间过多时仅中间区域横向滚动。图标何时因悬浮切换、何时把当前空间滚进可见区域，见 [Space 图标悬浮切换](../../arc-space-hover/SKILL.md)。[底栏实现](../../../source/Sources/ArcReplicaKit/Features/Sidebar/SidebarFooter.swift)
+- `WorkspaceView` 将 `SpaceBar` 放在侧栏与网页的共同下方，侧栏收窄、展开或隐藏时底栏位置保持不变。左端「归档与历史」调用 `.library`，右端加号调用 `.newSpace`。两端保留等宽点击区域，中间的 Space 按钮组在可用宽度内居中。空间过多时仅中间区域横向滚动。图标何时因悬浮切换、何时把当前空间滚进可见区域，见 [Space 图标悬浮切换](../../arc-space-hover/SKILL.md)。[底栏实现](../../../source/Sources/ArcReplicaKit/Features/Workspace/SpaceBar.swift)
 - 按每个 Space 的配置选图。原始 `arcIcon["icon"]` 为 `planet` 时使用带环行星。仅当 `arcIcon == nil` 且 `icon == "square.stack"` 时显示 8 pt 圆点。其他符号、表情和本地图片沿用 `NativeArcIcon`。用深浅标明当前空间，保留「切换到」辅助功能标签、选中状态和按 Space ID 操作的右键菜单。[资料库图形](../../../source/Sources/ArcReplicaDesign/Resources/Icons/SidebarLibrary.svg) · [行星图形](../../../source/Sources/ArcReplicaDesign/Resources/Icons/SidebarPlanet.svg)
-- 比对截图时，可用临时会话在 320 pt 侧栏放一个行星和两个默认圆点，选中末项，核对整组居中、圆点深浅和两端对齐。再用 220 pt 侧栏放 15 个 Space，检查选中末项时两端按钮仍完整可见。若系统窗口截屏失败，可在测试进程内用 `NSView.cacheDisplay(in:to:)` 导出实际底栏。交互回归从项目根目录运行 `make build` 和 `make workspace-ui-checks`，其中浏览和重开两个阶段覆盖切换 Space 与会话恢复。[工作区检查](../../../source/Sources/ArcReplicaKit/Diagnostics/IntegrationRunner+Workspace.swift)
+- 在项目根目录用 `/usr/bin/arch -arm64 make build` 构建，再用 `python3 tools/validate_runtime.py --space-bar` 检查隐藏窗口中的底栏坐标、隐藏侧栏后切换 Space 和横向溢出时的末项。报告附工作区截图。
 
 ## 顶部收藏格
 
@@ -52,7 +52,7 @@ Python 工具复用 [project.py](../../../tools/arcdev/project.py) 的路径、`
 ## 侧栏与分屏拖拽宽度
 
 - 左侧导航右缘和多分屏组的分隔条共用 [PaneDivider](../../../source/Sources/ArcReplicaKit/UI/Components/PaneDivider.swift)。按下时记下窗口坐标里的起点，拖动中只改界面，松手才写入 `BrowserState.sidebarWidth` 或 `widthFactors`，避免每移动一点就保存会话。分隔条跟着指针移动时，不能把 SwiftUI 手势的位移再叠加一次。双击侧栏分隔条恢复 `ReplicaTheme.sidebarDefault`；双击分屏分隔条把相邻两块均分。
-- 侧栏下限 220，保证底栏两端按钮还在。上限 480，给长标题留位置。窗口放不下时，显示宽度临时让出 `contentMinimumWidth`，不改已经保存的偏好；窗口重新变宽后仍读保存值。两标签分屏继续用系统 `HSplitView` / `VSplitView`，它自己就能拖。
+- 侧栏下限 220。上限 480，给长标题留位置。窗口放不下时，显示宽度临时让出 `contentMinimumWidth`，不改已经保存的偏好；窗口重新变宽后仍读保存值。两标签分屏继续用系统 `HSplitView` / `VSplitView`，它自己就能拖。
 - 标识是 `sidebar.resize`。验收在运行时界面检查里向这条分隔条投递拖拽和双击，核对保存的宽度和分隔条位置一起变化，并且不能拖过下限。[RuntimeUIRunner](../../../source/Sources/ArcReplicaKit/Diagnostics/RuntimeUIRunner.swift)
 
 ## 侧栏自定义图标

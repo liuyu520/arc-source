@@ -15,6 +15,7 @@ def main():
     mode.add_argument('--page-find', action='store_true', help='check page find in an isolated hidden WebKit window')
     mode.add_argument('--page-find-idle', action='store_true', help='also wait for the real three-minute Find timeout')
     mode.add_argument('--website-automation', action='store_true', help='check website workflows without showing a window')
+    mode.add_argument('--space-bar', action='store_true', help='check the bottom Space bar in a hidden workspace')
     mode.add_argument('--space-cookies', action='store_true', help='check Space cookie settings without showing a window')
     mode.add_argument('--static-cache', action='store_true', help='check static resource cache rules without showing a window')
     mode.add_argument('--page-activity', action='store_true', help='check page lifecycle without showing a window')
@@ -44,6 +45,9 @@ def main():
     elif args.website_automation:
         arguments = ('--website-automation-only',)
         name = 'website-automation-checks'
+    elif args.space_bar:
+        arguments = ('--space-bar-only',)
+        name = 'space-bar-checks'
     elif args.space_cookies:
         arguments = ('--space-cookies-only',)
         name = 'space-cookie-checks'

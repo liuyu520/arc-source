@@ -1,7 +1,7 @@
 ---
 name: arc-space-hover
 description: >
-  在 arc-replica 调整左下角 Space 图标的切换。
+  在 arc-replica 调整窗口底部 Space 图标的切换。
   用户说要点一下才切换、鼠标停下就要切换、扫过图标连着切、拖拽或菜单开着也切了、
   悬浮后图标滑走又切到旁边、悬停卡片盖住新 Space 时使用。
   只扩展现有的一次等待和同一个 switchSpace。不给资料库或加号加悬浮动作，
@@ -9,13 +9,13 @@ description: >
   用户没要求看到窗口时不要编译或打包。
 ---
 
-# 左下角 Space 悬浮切换
+# 窗口底部 Space 悬浮切换
 
-项目根目录是本文件所在目录的 `../..`。底栏左右按钮、行星和圆点怎么画，见 [侧栏底部布局](../arc-replica-development/references/structure-and-assets.md#侧栏底部布局)。切 Space 慢不慢，见 [Space 切换与命令栏延迟](../arc-replica-development/references/runtime-and-performance.md#space-切换与命令栏延迟)。本文件只规定指针怎样切换 Space。
+项目根目录是本文件所在目录的 `../..`。底栏左右按钮、行星和圆点怎么画，见 [窗口底部布局](../arc-replica-development/references/structure-and-assets.md#窗口底部布局)。切 Space 慢不慢，见 [Space 切换与命令栏延迟](../arc-replica-development/references/runtime-and-performance.md#space-切换与命令栏延迟)。本文件只规定指针怎样切换 Space。
 
 ## 只扩展现有的一次等待
 
-每个 Space 图标都走 [SpaceIconButton](../../source/Sources/ArcReplicaKit/Features/Sidebar/SidebarFooter.swift) → `scheduleSpaceHoverSwitch` → `switchSpace`。行星、音符、火箭、圆点和自定义图标是同一条路径，不要按图标各写一份。
+每个 Space 图标都走 [SpaceIconButton](../../source/Sources/ArcReplicaKit/Features/Workspace/SpaceBar.swift) → `scheduleSpaceHoverSwitch` → `switchSpace`。行星、音符、火箭、圆点和自定义图标是同一条路径，不要按图标各写一份。
 
 - 等待只写在 `scheduleSpaceHoverSwitch` 里的那一次 `Task.sleep`，现在是 200ms。不要再加一个定时器。未满就离开，或只是扫过，就取消上一次等待。
 - 点击仍是按钮动作，马上 `switchSpace`。已经是当前 Space 时不要再切一次。
@@ -37,7 +37,7 @@ description: >
 
 指针在这排图标上时，悬浮切换和其他切换都不要把当前图标滚到居中。静止的光标会落到旁边的图标上，200ms 后再切走。判断只在 `spaceStripShouldCenter` 和 `spaceStripShouldCenterOnResize`。
 
-首次显示、快捷键、菜单、同步，以及指针不在这排上时把侧栏拖窄，仍把当前 Space 滚进可见区域。
+首次显示、快捷键、菜单、同步，以及指针不在这排上时把窗口拖窄，仍把当前 Space 滚进可见区域。
 
 离开这排之后，先等 `setSpaceStripPointerInside` 里的那一小段时间，再认为指针已经离开。Space 切换会重绘侧栏，可能多报一帧离开；这段等待是为了不把图标滚走，也不要取消仍停在图标上的那次计时。
 
@@ -55,4 +55,4 @@ description: >
 
 ## 何时停
 
-用户说不要编译或不要打包时，改完这一次等待、底栏按钮和现有的居中判断就停。不要运行 `make build` 或 `make workspace-ui-checks`，也不要安装。没看过窗口就不要说悬浮已经顺。用户要求看窗口时，底栏回归仍用 [侧栏底部布局](../arc-replica-development/references/structure-and-assets.md#侧栏底部布局) 里的那两条命令。
+用户说不要编译或不要打包时，改完这一次等待、底栏按钮和现有的居中判断就停。不要运行 `make build` 或 `make workspace-ui-checks`，也不要安装。没看过窗口就不要说悬浮已经顺。底栏回归可用 [窗口底部布局](../arc-replica-development/references/structure-and-assets.md#窗口底部布局) 里的无头检查。

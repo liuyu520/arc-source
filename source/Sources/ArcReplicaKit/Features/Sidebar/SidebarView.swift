@@ -233,8 +233,6 @@ struct SidebarView: View, Equatable {
             if !store.typeTravelQuery.isEmpty {
                 typeTravelCapsule
             }
-            Spacer(minLength: 0)
-            sidebarFooter
         }
         .simultaneousGesture(
             TapGesture().onEnded {
@@ -780,9 +778,6 @@ struct SidebarView: View, Equatable {
             }
         }
         return true
-    }
-    func confirmDeleteSpace(_ space: Space) {
-        confirmSpaceDeletion(space, using: store)
     }
 }
 

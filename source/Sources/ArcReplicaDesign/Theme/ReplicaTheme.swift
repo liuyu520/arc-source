@@ -3,7 +3,6 @@ import Foundation
 /// Shared layout limits; imported themes and sidebar preferences still come from BrowserState.
 public enum ReplicaTheme {
     public static let sidebarDefault: CGFloat = 248
-    /// Keeps both footer buttons visible. See the sidebar footer layout notes.
     public static let sidebarMinimum: CGFloat = 220
     /// Long titles can use the extra room. A narrower window still reserves the content column.
     public static let sidebarMaximum: CGFloat = 480
