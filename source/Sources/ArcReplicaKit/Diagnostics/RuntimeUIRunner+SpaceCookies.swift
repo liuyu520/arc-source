@@ -26,6 +26,8 @@ extension RuntimeUIRunner {
         }
         guard await IntegrationRunner.waitFor({ first.web.url?.path == "/space-cookie" && !first.web.isLoading })
         else { throw StateError.invalid("Loopback website did not load") }
+        check("An unconfigured server uses shared Profile storage",
+            first.isolatedSpace == nil && !store.isolatesWebsite(URL(string: address)!, profileID: a.profileID))
 
         let settings = NSHostingView(rootView: Form { ProfileSettings(store: store) }.formStyle(.grouped))
         settings.frame = NSRect(x: 0, y: 0, width: 636, height: 480)
@@ -56,6 +58,13 @@ extension RuntimeUIRunner {
         }
         let sites = store.state.defaultProfile.effectiveSpaceCookieSites + [site]
         try await IntegrationRunner.navigation(first) { store.setSpaceCookieSites(sites, for: a.profileID) }
+        func isolated(_ url: String) -> Bool {
+            store.isolatesWebsite(URL(string: url)!, profileID: a.profileID)
+        }
+        check("The configured server matches only its scheme and actual host, regardless of port",
+            isolated(site.address) && isolated("http://user@\(site.host)/path")
+                && !isolated("https://\(site.host)/path") && !isolated("\(site.address).example/path")
+                && !isolated("\(site.address)@localhost/path"))
         check("Adding a site switches the open tab to its Space and prevents reuse elsewhere",
             first.isolatedSpace == a.id && !first.web.configuration.websiteDataStore.isPersistent
                 && store.openPlan(for: URL(string: tab.url)!, from: b.id).tabID == nil)

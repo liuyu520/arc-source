@@ -153,7 +153,7 @@ struct ProfileSettings: View {
         var body: some View {
             DisclosureGroup("按 Space 隔离 Cookie", isExpanded: $expanded) {
                 VStack(alignment: .leading, spacing: 9) {
-                    Text("这些网站在此 Profile 的每个 Space 中单独登录。修改后，受影响的页面会重新加载，已有 Cookie 会保留。")
+                    Text("名单内的网站在每个 Space 中单独登录，其他网站在此 Profile 内共享登录。修改后，受影响的页面会重新加载，已有 Cookie 会保留。")
                         .font(.caption).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                     ForEach(sites) { site in
                         HStack {
@@ -175,7 +175,7 @@ struct ProfileSettings: View {
                         }
                     }
                     HStack {
-                        TextField("隔离站点", text: $input, prompt: Text("https://example.com"))
+                        TextField("隔离站点", text: $input, prompt: Text("网站地址或服务器 IP"))
                             .labelsHidden().textFieldStyle(.roundedBorder).focused($focused)
                             .accessibilityLabel("隔离站点地址").onSubmit(submit)
                         Toggle("含子域", isOn: Binding(
@@ -203,7 +203,7 @@ struct ProfileSettings: View {
 
         private var hint: String {
             if duplicate { return "该地址已在名单中，可以直接编辑。" }
-            if input.isEmpty { return "省略协议时使用 HTTPS。端口和路径不影响匹配。" }
+            if input.isEmpty { return "默认使用 HTTPS。HTTP 服务器请加上 http://，端口和路径不影响匹配。" }
             guard let draft else { return "请输入有效的 HTTP 或 HTTPS 网站地址。" }
             return "将隔离 " + draft.address + (draft.includesSubdomains ? " 及其子域" : "")
         }

@@ -55,7 +55,7 @@ enum SettingsCategory: String, CaseIterable, Identifiable, Hashable {
         switch self {
         case .general: return "默认浏览器 导入 书签 本地会话 路径 引擎"
         case .appearance: return "Space 配色 背景色 主题 颜色"
-        case .profiles: return "Profile 新建 归档 时间 历史 条数 Cookie 隔离 站点 域名 子域 续期 登录"
+        case .profiles: return "Profile 新建 归档 时间 历史 条数 Cookie 隔离 站点 域名 子域 服务器 IP 续期 登录"
         case .tabs: return "保持打开 挂起 标签样式 网址 前缀 图标 实时文件夹 标记 Tag 启动 载入 文件夹 默认 折叠"
         case .search: return "搜索引擎 站点搜索 关键词 模板"
         case .routing: return "Air Traffic Control ATC Little Arc 小窗 外部链接 其他应用 全局快捷键 点击 自动归档 域名"

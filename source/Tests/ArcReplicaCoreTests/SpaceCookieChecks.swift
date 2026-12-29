@@ -2,23 +2,13 @@ import ArcReplicaCore
 import Foundation
 
 func runSpaceCookieChecks() throws {
-    let defaults = ["http://123.57.78.161", "https://chatgpt.com"]
+    let defaults = ["https://chatgpt.com"]
     let fresh = BrowserProfile(name: "Fresh")
     let freshSites = fresh.effectiveSpaceCookieSites
-    let defaultIP = freshSites.first { $0.address == "http://123.57.78.161" }
     let defaultChat = freshSites.first { $0.address == "https://chatgpt.com" }
 
     check("nil list uses exact defaults", fresh.spaceCookieSites == nil && freshSites.map(\.address) == defaults)
-    check(
-        "default IP ignores port path query and keeps scheme",
-        defaultIP?.matches(URL(string: "http://123.57.78.161:8080/a?b=1")!) == true
-            && defaultIP?.matches(URL(string: "https://123.57.78.161/")!) == false
-    )
-    check(
-        "default IP rejects host lookalikes",
-        defaultIP?.matches(URL(string: "http://123.57.78.162/")!) == false
-            && defaultIP?.matches(URL(string: "http://123.57.78.161.example.com/")!) == false
-    )
+    check("blank server input is ignored", SpaceCookieSite("") == nil && SpaceCookieSite("  \n") == nil)
     check(
         "default ChatGPT is exact and ignores port path query",
         defaultChat?.matches(URL(string: "https://chatgpt.com:443/c?x=1")!) == true
@@ -31,10 +21,7 @@ func runSpaceCookieChecks() throws {
         "case and trailing dot canonicalize",
         SpaceCookieSite("HTTPS://ChatGPT.com./path?q=1")?.address == "https://chatgpt.com"
     )
-    check(
-        "port path query dropped",
-        SpaceCookieSite("http://123.57.78.161:9090/admin?x=1")?.address == "http://123.57.78.161"
-    )
+    check("bare server IP uses HTTPS", SpaceCookieSite("192.0.2.10")?.address == "https://192.0.2.10")
 
     let exact = SpaceCookieSite("https://chatgpt.com")
     check(
@@ -84,19 +71,31 @@ func runSpaceCookieChecks() throws {
     var custom = BrowserProfile(name: "Custom")
     custom.spaceCookieSites = [
         SpaceCookieSite("HTTPS://Example.com./docs?x=1", includesSubdomains: true),
-        SpaceCookieSite("http://10.1.2.3:90/admin?q=1"),
+        SpaceCookieSite(" http://192.0.2.10:90/admin?q=1 ", includesSubdomains: true),
     ].compactMap { $0 }
     let customAgain = try JSONDecoder().decode(BrowserProfile.self, from: try JSONEncoder().encode(custom))
     let customSites = customAgain.effectiveSpaceCookieSites
     check(
         "custom roundtrip keeps canonical sites",
-        customAgain.spaceCookieSites?.map(\.address) == ["https://example.com", "http://10.1.2.3"]
+        customAgain.spaceCookieSites?.map(\.address) == ["https://example.com", "http://192.0.2.10"]
     )
     check(
         "custom roundtrip keeps subdomain and scheme rules",
         customSites.first?.matches(URL(string: "https://a.example.com/z")!) == true
             && customSites.first?.matches(URL(string: "https://notexample.com")!) == false
-            && customSites.last?.matches(URL(string: "https://10.1.2.3/admin")!) == false
+    )
+    let server = customSites.last
+    check(
+        "configured IP ignores port and path but keeps the scheme",
+        server?.matches(URL(string: "http://192.0.2.10:8080/a?b=1")!) == true
+            && server?.matches(URL(string: "https://192.0.2.10/")!) == false
+    )
+    check(
+        "configured IP rejects lookalikes and cannot include subdomains",
+        server?.includesSubdomains == false
+            && server?.matches(URL(string: "http://192.0.2.11/")!) == false
+            && server?.matches(URL(string: "http://192.0.2.10.example.com/")!) == false
+            && server?.matches(URL(string: "http://a.192.0.2.10/")!) == false
     )
 
     var alpha = BrowserProfile(name: "Alpha")
@@ -121,7 +120,4 @@ func runSpaceCookieChecks() throws {
     local.profiles[0].spaceCookieSites = [SpaceCookieSite("example.com")!,
         SpaceCookieSite("https://example.com:8443/path", includesSubdomains: true)!]
     check("A host cannot be added twice with different paths or subdomain options", !valid(local))
-    check("IP rules never match a hostname ending in the IP address",
-        SpaceCookieSite("http://127.0.0.1", includesSubdomains: true)?
-            .matches(URL(string: "http://a.127.0.0.1")!) == false)
 }

@@ -281,15 +281,12 @@ import WebKit
         check(
             "Production rule checks each site's scheme and exact host",
             [
-                "http://123.57.78.161", "http://123.57.78.161:8080/path",
-                "http://user@123.57.78.161/path",
                 "https://chatgpt.com", "https://chatgpt.com:8443/c/abc",
                 "https://ChatGPT.com/path", "HTTPS://chatgpt.com/path",
                 "https://user@chatgpt.com/", "https://chatgpt.com.",
             ].allSatisfy { store.isolatesWebsite(URL(string: $0)!, profileID: a.profileID) }
                 && [
-                    "https://123.57.78.161/path", "http://123.57.78.161.example/path",
-                    "http://123.57.78.161@localhost/path",
+                    shared.absoluteString,
                     "http://chatgpt.com/path", "https://www.chatgpt.com/path",
                     "https://chatgpt.com.example/path", "https://notchatgpt.com/path",
                     "https://chatgpt.com@localhost/path", "https://evil.com/chatgpt.com",

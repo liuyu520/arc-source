@@ -32,10 +32,34 @@ xcuserdata/
 # local session notes with machine paths; project docs live in docs/ and README.md
 最近的修改记录.md
 
-# local process samples; check JSON stays tracked
+# local process samples
 analysis/*-sample.txt
 git2
 git3
 
 # local agent workspace; skills is an absolute symlink back to this repo
 .claude/
+
+# Local UI reports with machine paths, including copies in dated test runs
+analysis/**/arc-follow-ui-checks.json
+analysis/**/arc-import-ui-checks.json
+analysis/**/arc-offline-import-checks.json
+analysis/**/cookie-lifetime-ui-checks.json
+analysis/**/download-reopen-checks.json
+analysis/**/download-shutdown-checks.json
+analysis/**/download-ui-checks.json
+analysis/**/integration-checks.json
+analysis/**/native-ui-checks.json
+analysis/**/relocated-app-checks.json
+analysis/**/runtime-ui-checks.json
+analysis/**/sidebar-hover-checks.json
+analysis/**/static-cache-checks.json
+analysis/**/tools-checks.json
+analysis/**/workspace-browse-checks.json
+analysis/**/workspace-reopen-checks.json
+
+# Console output from local core UI checks
+analysis/core-ui-*/cookie.stdout
+analysis/core-ui-*/downloads.stdout
+analysis/core-ui-*/downloads[0-9]*.stdout
+analysis/core-ui-*/runtime-rerun.stdout

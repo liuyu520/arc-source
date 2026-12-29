@@ -79,7 +79,7 @@ public struct SpaceCookieSite: Codable, Equatable, Sendable, Identifiable {
         return name == host || (includesSubdomains && name.hasSuffix("." + host))
     }
 
-    static let defaults = [SpaceCookieSite("http://123.57.78.161")!, SpaceCookieSite("https://chatgpt.com")!]
+    static let defaults = [SpaceCookieSite("https://chatgpt.com")].compactMap { $0 }
 }
 
 public struct BrowserProfile: Identifiable, Codable, Equatable, Sendable {
@@ -93,7 +93,8 @@ public struct BrowserProfile: Identifiable, Codable, Equatable, Sendable {
     public var historyLimitOverride: Int?
     /// nil uses the built-in sites; an explicit empty list disables renewal.
     public var loginCookieSites: [LoginCookieSite]?
-    /// Legacy profiles keep the original two sites. An explicit empty list stays empty.
+    /// A missing list uses the built-in sites. Server IPs require an explicit rule.
+    /// An empty list disables isolation for this Profile.
     public var spaceCookieSites: [SpaceCookieSite]?
     public var effectiveSpaceCookieSites: [SpaceCookieSite] { spaceCookieSites ?? SpaceCookieSite.defaults }
     /// nil leaves the built-in tracker list off. Each Profile compiles its own rule list.
