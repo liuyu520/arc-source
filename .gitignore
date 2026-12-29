@@ -36,3 +36,6 @@ xcuserdata/
 analysis/*-sample.txt
 git2
 git3
+
+# local agent workspace; skills is an absolute symlink back to this repo
+.claude/
